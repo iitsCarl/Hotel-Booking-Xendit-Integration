@@ -35,10 +35,6 @@ server {
     location /admin {
         try_files $uri $uri/ /admin/index.php?$query_string;
 
-        location ~ ^/admin/(.+)$ {
-            try_files $uri $uri/ /admin/index.php?$1&$query_string;
-        }
-
         location ~ \.php$ {
             include fastcgi_params;
             fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
@@ -47,6 +43,10 @@ server {
             # Or socket:
             # fastcgi_pass unix:/opt/homebrew/var/run/php-fpm.sock;
             # fastcgi_pass unix:/tmp/php-fpm.sock;
+        }
+
+        location ~ ^/admin/(.+)$ {
+            try_files $uri $uri/ /admin/index.php?$1&$query_string;
         }
     }
 
