@@ -5,8 +5,9 @@ server {
     listen 80;
     server_name localhost;
 
-    # Project root directory
-    root "/Users/carl/Downloads/Hotel System/Customized with Xendit/System";
+    # Set this to the project directory containing admin/, common/, and public/.
+    set $app_root "/absolute/path/to/your/project";
+    root $app_root/public;
     index index.php;
 
     charset utf-8;
@@ -22,6 +23,9 @@ server {
     location ~ ^/(?:config|setup/db\.sql|vendor)/ {
         deny all;
     }
+    location ~* ^/admin/assets/.*\.(?:cgi|fcgi|phtml|phar|php[0-9]?|pl|py|rb|sh)$ {
+        deny all;
+    }
 
     # Redirect /setup directly to the admin setup wizard
     location = /setup {
@@ -31,39 +35,46 @@ server {
         return 302 /admin/module=setup;
     }
 
-    # Admin panel
-    location /admin {
-        try_files $uri $uri/ /admin/index.php?$query_string;
-
-        location ~ \.php$ {
-            include fastcgi_params;
-            fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-            # Adjust fastcgi_pass to your PHP-FPM configuration:
-            fastcgi_pass 127.0.0.1:9000;
-            # Or socket:
-            # fastcgi_pass unix:/opt/homebrew/var/run/php-fpm.sock;
-            # fastcgi_pass unix:/tmp/php-fpm.sock;
-        }
-
-        location ~ ^/admin/(.+)$ {
-            try_files $uri $uri/ /admin/index.php?$1&$query_string;
-        }
+    # Admin files are outside the public document root; expose only their assets.
+    location /admin/assets/ {
+        alias $app_root/admin/assets/;
+        expires max;
+        access_log off;
     }
 
-    # Public assets & front controller
+    location = /admin {
+        return 302 /admin/module=dashboard;
+    }
+    location = /admin/ {
+        return 302 /admin/module=dashboard;
+    }
+    location ~ ^/admin/(?!assets/)(.+)$ {
+        try_files $uri $uri/ /index.php?$1&$query_string;
+    }
+
+    # Keep admin assets on the alias above; other static files are under public/.
+    location ~* ^/(?!admin/assets/).+\.(?:css|js|jpg|jpeg|gif|png|ico|gz|svg|svgz|ttf|otf|woff|woff2|eot|mp4|ogg|ogv|webm|webp|zip|swf|map|mjs)$ {
+        access_log off;
+        expires max;
+    }
+
+    # Public assets & front controller; public/index.php dispatches /admin to admin/.
     location / {
-        # Check static files in public/ first, then fall back to root dispatcher
-        try_files /public$uri $uri $uri/ /index.php?$query_string;
+        try_files $uri $uri/ /index.php?$query_string;
     }
 
-    # PHP handling for root / public
-    location ~ \.php$ {
+    # Only the public front controller is directly executable.
+    location = /index.php {
         include fastcgi_params;
-        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_param SCRIPT_FILENAME $document_root/index.php;
         # Adjust fastcgi_pass to your PHP-FPM configuration:
         fastcgi_pass 127.0.0.1:9000;
         # Or socket:
         # fastcgi_pass unix:/opt/homebrew/var/run/php-fpm.sock;
         # fastcgi_pass unix:/tmp/php-fpm.sock;
+    }
+
+    location ~ \.php$ {
+        return 404;
     }
 }
