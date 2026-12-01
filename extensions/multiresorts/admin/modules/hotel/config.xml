@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_HOTELS]" name="hotel" multi="1" library="0" dashboard="1" icon="hotel" ranking="1" home="1" main="0" validation="1" dates="1" release="0">
+	<medias max="30" resizing="1">
+		<big maxw="1920" maxh="1280"/>
+		<medium maxw="800" maxh="600"/>
+		<small maxw="400" maxh="300"/>
+	</medias>
+	<list order="rank">
+		<filter label="[MR_DESTINATION]" name="id_destination">
+			<options table="pm_destination" fieldlabel="name" fieldvalue="id" order="name"/>
+		</filter>
+		<col label="[TITLE]" name="title" type="none"/>
+		<col label="[MR_DESTINATION]" name="id_destination" table="pm_destination" fieldvalue="name" fieldref="id"/>
+		<col label="[MR_STARS]" name="class" type="numeric"/>
+		<col label="[MR_HOTEL_OWNERS]" name="users" table="pm_user" fieldref="id" fieldvalue="firstname lastname (login)"/>
+	</list>
+	<form>
+		<field multi="1" label="[TITLE]" name="title" type="text" required="1" unique="0" validation="none"/>
+		<field multi="1" label="[SUBTITLE]" name="subtitle" type="text" required="0" unique="0" validation="none"/>
+		<field multi="1" label="[TITLE_TAG]" name="title_tag" type="text" required="0" unique="0" validation="none" comment="[TITLE_TAG_NOTICE]"/>
+		<field multi="1" label="[ALIAS]" name="alias" type="alias" required="1" unique="1" validation="none" comment="[MR_HOTEL_ALIAS_NOTICE]"/>
+		<field multi="1" label="[DESCRIPTION]" name="descr" type="textarea" editor="0" required="0" unique="0" validation="none" comment="[DESCRIPTION_NOTICE]"/>
+		<field multi="1" label="[MAIN_TEXT]" name="text" type="textarea" editor="1" required="0" unique="0" validation="none"/>
+		<field multi="1" label="[MR_VIDEO]" name="video" type="text" required="0" unique="0" validation="none" comment="[MR_VIDEO_NOTICE]"/>
+		<field multi="0" label="[MR_DESTINATION]" name="id_destination" type="select" required="0" unique="0" validation="none">
+			<options table="pm_destination" fieldlabel="name" fieldvalue="id" order="name"/>
+		</field>
+		<field multi="0" label="[MR_STARS]" name="class" type="select" required="0" unique="0" validation="none">
+			<options>
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_FACILITIES]" name="facilities" type="multiselect" required="0" unique="0" validation="none">
+			<options table="pm_facility" fieldlabel="name" fieldvalue="id" order="name"/>
+		</field>
+		<field multi="0" label="[MR_THEMES]" name="tags" type="multiselect" required="0" unique="0" validation="none" comment="[MR_THEMES_NOTICE]">
+			<options table="pm_tag" fieldlabel="value" fieldvalue="id" order="value"/>
+		</field>
+		<field multi="0" label="[MR_CONTACT_DETAILS]" name="contact_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[ADDRESS]" name="address" type="text" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[LATITUDE]" name="lat" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[LONGITUDE]" name="lng" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[EMAIL]" name="email" type="text" required="0" unique="0" validation="mail"/>
+		<field multi="0" label="[PHONE]" name="phone" type="text" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_WEBSITE]" name="web" type="text" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_CHECK_IN]" name="check_in" type="text" required="0" unique="0" validation="none" comment="[MR_CHECK_TIME_NOTICE]"/>
+		<field multi="0" label="[MR_CHECK_OUT]" name="check_out" type="text" required="0" unique="0" validation="none" comment="[MR_CHECK_TIME_NOTICE]"/>
+		<field multi="0" label="[MR_BOOKING_MODE]" name="booking_mode" type="select" required="1" unique="0" validation="none" comment="[MR_BOOKING_MODE_NOTICE]">
+			<options>
+				<option value="instant">[MR_BOOKING_MODE_INSTANT]</option>
+				<option value="request">[MR_BOOKING_MODE_REQUEST]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_HOTEL_REQUESTS]" name="availability_requests" type="select" required="0" unique="0" validation="none" comment="[MR_HOTEL_REQUESTS_NOTICE]">
+			<options>
+				<option value="1">[YES_OPTION]</option>
+				<option value="0">[NO_OPTION]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_ONLINE_CANCELLATION]" name="online_cancellation" type="select" required="0" unique="0" validation="none" comment="[MR_HOTEL_ONLINE_CANCELLATION_NOTICE]">
+			<options>
+				<option value="1">[YES_OPTION]</option>
+				<option value="0">[NO_OPTION]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_HOTEL_REVIEWS]" name="reviews" type="select" required="0" unique="0" validation="none" comment="[MR_HOTEL_REVIEWS_NOTICE]">
+			<options>
+				<option value="1">[YES_OPTION]</option>
+				<option value="0">[NO_OPTION]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_STANDARD_CANCELLATION]" name="standard_cancellation" type="select" required="0" unique="0" validation="none" comment="[MR_HOTEL_STANDARD_CANCELLATION_NOTICE]">
+			<options>
+				<option value="none">[MR_STANDARD_CANCELLATION_NONE]</option>
+				<option value="0">[MR_CANCEL_DAYS_0]</option>
+				<option value="1">[MR_CANCEL_DAYS_1]</option>
+				<option value="2">[MR_CANCEL_DAYS_2]</option>
+				<option value="3">[MR_CANCEL_DAYS_3]</option>
+				<option value="5">[MR_CANCEL_DAYS_5]</option>
+				<option value="7">[MR_CANCEL_DAYS_7]</option>
+				<option value="10">[MR_CANCEL_DAYS_10]</option>
+				<option value="14">[MR_CANCEL_DAYS_14]</option>
+				<option value="21">[MR_CANCEL_DAYS_21]</option>
+				<option value="30">[MR_CANCEL_DAYS_30]</option>
+			</options>
+		</field>
+		<field multi="0" label="[ROBOTS]" name="robots" type="radio" required="0" unique="0" validation="none">
+			<options>
+				<option value="index,follow">index,follow</option>
+				<option value="noindex,nofollow">noindex,nofollow</option>
+			</options>
+		</field>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="add,edit,upload"/>
+		<user type="hotel" permissions="view,edit,upload"/>
+	</roles>
+</module>

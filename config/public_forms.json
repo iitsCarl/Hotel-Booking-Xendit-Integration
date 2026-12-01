@@ -1,0 +1,13 @@
+{
+    "contact": {
+        "module": "message",
+        "fields": [
+            "name",
+            "address",
+            "phone",
+            "email",
+            "subject",
+            "msg"
+        ]
+    }
+}

@@ -1,0 +1,69 @@
+# Example Nginx configuration for Pandao CMS
+# Place inside your nginx http {} block, or in /opt/homebrew/etc/nginx/servers/ or /etc/nginx/sites-available/
+
+server {
+    listen 80;
+    server_name localhost;
+
+    # Project root directory
+    root "/Users/carl/Downloads/Hotel System/Customized with Xendit/System";
+    index index.php;
+
+    charset utf-8;
+    client_max_body_size 64M;
+
+    # Security: deny access to sensitive files and hidden dotfiles
+    location ~* \.(?:env|ini|log|sql|bak|conf)$ {
+        deny all;
+    }
+    location ~ /\.(?!well-known).* {
+        deny all;
+    }
+    location ~ ^/(?:config|setup/db\.sql|vendor)/ {
+        deny all;
+    }
+
+    # Redirect /setup directly to the admin setup wizard
+    location = /setup {
+        return 302 /admin/module=setup;
+    }
+    location = /setup/ {
+        return 302 /admin/module=setup;
+    }
+
+    # Admin panel
+    location /admin {
+        try_files $uri $uri/ /admin/index.php?$query_string;
+
+        location ~ ^/admin/(.+)$ {
+            try_files $uri $uri/ /admin/index.php?$1&$query_string;
+        }
+
+        location ~ \.php$ {
+            include fastcgi_params;
+            fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+            # Adjust fastcgi_pass to your PHP-FPM configuration:
+            fastcgi_pass 127.0.0.1:9000;
+            # Or socket:
+            # fastcgi_pass unix:/opt/homebrew/var/run/php-fpm.sock;
+            # fastcgi_pass unix:/tmp/php-fpm.sock;
+        }
+    }
+
+    # Public assets & front controller
+    location / {
+        # Check static files in public/ first, then fall back to root dispatcher
+        try_files /public$uri $uri $uri/ /index.php?$query_string;
+    }
+
+    # PHP handling for root / public
+    location ~ \.php$ {
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        # Adjust fastcgi_pass to your PHP-FPM configuration:
+        fastcgi_pass 127.0.0.1:9000;
+        # Or socket:
+        # fastcgi_pass unix:/opt/homebrew/var/run/php-fpm.sock;
+        # fastcgi_pass unix:/tmp/php-fpm.sock;
+    }
+}

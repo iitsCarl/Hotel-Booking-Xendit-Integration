@@ -1,0 +1,66 @@
+/* Panda Multi Resorts administration: icon picker of the facilities. */
+
+.mr-icon-picker {
+    margin-top: .75rem;
+    padding: .75rem;
+    max-height: 22rem;
+    overflow-y: auto;
+    border: 1px solid var(--bs-border-color, #dee2e6);
+    border-radius: .5rem;
+    background: var(--bs-body-bg, #fff);
+}
+
+.mr-icon-picker__group {
+    margin: .5rem 0 .35rem;
+    color: var(--bs-secondary-color, #6c757d);
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.mr-icon-picker__group:first-child {
+    margin-top: 0;
+}
+
+.mr-icon-picker__icons {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr));
+    gap: .35rem;
+}
+
+.mr-icon-picker__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.75rem;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: .4rem;
+    background: var(--bs-tertiary-bg, #f8f9fa);
+    color: var(--bs-body-color, #212529);
+    font-size: 1.15rem;
+    cursor: pointer;
+}
+
+.mr-icon-picker__icon:hover {
+    border-color: var(--bs-primary, #0d6efd);
+}
+
+.mr-icon-picker__icon.is-active {
+    border-color: var(--bs-primary, #0d6efd);
+    background: var(--bs-primary, #0d6efd);
+    color: #fff;
+}
+
+.mr-icon-picker__icon i,
+.mr-icon-cell i {
+    font-family: "Multiresorts Icons";
+    font-style: normal;
+    font-weight: normal;
+}
+
+.mr-icon-cell i {
+    width: 1.25em;
+    color: var(--bs-primary, #0d6efd);
+}

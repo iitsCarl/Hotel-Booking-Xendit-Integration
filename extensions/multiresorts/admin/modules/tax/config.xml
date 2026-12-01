@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_TAXES]" name="tax" multi="1" library="0" dashboard="0" icon="receipt" ranking="1" home="0" main="0" validation="1" dates="0" release="0">
+	<medias max="0" resizing="1">
+		<big maxw="400" maxh="400"/>
+		<medium maxw="200" maxh="200"/>
+		<small maxw="100" maxh="100"/>
+	</medias>
+	<list order="rank">
+		<col label="[NAME]" name="name" type="none"/>
+		<col label="[TYPE]" name="type" type="none"/>
+		<col label="[VALUE]" name="value" type="numeric"/>
+	</list>
+	<form>
+		<field multi="1" label="[NAME]" name="name" type="text" required="1" unique="0" validation="none" comment="[MR_TAX_NAME_NOTICE]"/>
+		<field multi="0" label="[TYPE]" name="type" type="radio" required="1" unique="0" validation="none">
+			<options>
+				<option value="vat">[MR_TAX_VAT]</option>
+				<option value="percent">[MR_TAX_PERCENT]</option>
+				<option value="person_night">[MR_TAX_PERSON_NIGHT]</option>
+				<option value="night">[MR_TAX_NIGHT]</option>
+				<option value="stay">[MR_TAX_STAY]</option>
+			</options>
+		</field>
+		<field multi="0" label="[VALUE]" name="value" type="text" required="1" unique="0" validation="numeric" comment="[MR_TAX_VALUE_NOTICE]"/>
+		<field multi="0" label="[MR_MIN_AGE]" name="min_age" type="text" required="0" unique="0" validation="numeric" comment="[MR_TAX_MIN_AGE_NOTICE]"/>
+		<field multi="0" label="[MR_HOTELS]" name="hotels" type="multiselect" required="0" unique="0" validation="none" comment="[MR_ALL_HOTELS_NOTICE]">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</field>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="no_access"/>
+		<user type="hotel" permissions="all"/>
+	</roles>
+</module>

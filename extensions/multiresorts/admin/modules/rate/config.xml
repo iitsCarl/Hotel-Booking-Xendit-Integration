@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_RATES]" name="rate" multi="0" library="0" dashboard="0" icon="coins" ranking="0" home="0" main="0" validation="1" dates="0" release="0">
+	<medias max="0" resizing="1">
+		<big maxw="400" maxh="400"/>
+		<medium maxw="200" maxh="200"/>
+		<small maxw="100" maxh="100"/>
+	</medias>
+	<list order="start_date">
+		<filter label="[MR_HOTEL]" name="id_hotel">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</filter>
+		<filter label="[MR_ROOM]" name="id_room">
+			<options table="pm_room" fieldlabel="title" fieldvalue="id" order="title"/>
+		</filter>
+		<col label="[MR_ROOM]" name="id_room" table="pm_room" fieldvalue="title" fieldref="id"/>
+		<col label="[START_DATE]" name="start_date" type="date"/>
+		<col label="[END_DATE]" name="end_date" type="date"/>
+		<col label="[PRICE]" name="price" type="price"/>
+		<col label="[MR_BASE_OCCUPANCY]" name="people" type="numeric"/>
+	</list>
+	<form>
+		<field multi="0" label="[MR_HOTEL]" name="id_hotel" type="select" required="1" unique="0" validation="none">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</field>
+		<field multi="0" label="[MR_ROOM]" name="id_room" type="select" required="1" unique="0" validation="none">
+			<options table="pm_room" fieldlabel="title" fieldvalue="id" order="title" optfilter="id_hotel" filtername="id_hotel"/>
+		</field>
+		<field multi="0" label="[START_DATE]" name="start_date" type="date" required="1" unique="0" validation="none" comment="[MR_RATE_START_NOTICE]"/>
+		<field multi="0" label="[END_DATE]" name="end_date" type="date" required="1" unique="0" validation="none" comment="[MR_RATE_END_NOTICE]"/>
+		<field multi="0" label="[MR_PRICE_PER_NIGHT]" name="price" type="text" required="1" unique="0" validation="numeric" comment="[MR_PRICE_PER_NIGHT_NOTICE]"/>
+		<field multi="0" label="[MR_BASE_OCCUPANCY]" name="people" type="text" required="1" unique="0" validation="numeric" comment="[MR_BASE_OCCUPANCY_NOTICE]"/>
+		<field multi="0" label="[MR_EXTRA_ADULT]" name="price_extra_adult" type="text" required="0" unique="0" validation="numeric" comment="[MR_EXTRA_ADULT_NOTICE]"/>
+		<field multi="0" label="[MR_EXTRA_CHILD]" name="price_extra_child" type="text" required="0" unique="0" validation="numeric" comment="[MR_EXTRA_CHILD_NOTICE]"/>
+		<field multi="0" label="[MR_WEEKDAY_PRICES]" name="weekday_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MONDAY]" name="price_1" type="text" required="0" unique="0" validation="numeric" comment="[MR_WEEKDAY_PRICE_NOTICE]"/>
+		<field multi="0" label="[TUESDAY]" name="price_2" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[WEDNESDAY]" name="price_3" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[THURSDAY]" name="price_4" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[FRIDAY]" name="price_5" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[SATURDAY]" name="price_6" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[SUNDAY]" name="price_7" type="text" required="0" unique="0" validation="numeric"/>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="no_access"/>
+		<user type="hotel" permissions="view,add,edit,delete"/>
+	</roles>
+</module>

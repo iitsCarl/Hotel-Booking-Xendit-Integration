@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_ACTIVITY_SESSIONS]" name="hotel_activity_session" multi="0" library="0" dashboard="0" icon="clock" ranking="0" home="0" main="0" validation="1" dates="0" release="0">
+	<medias max="0" resizing="1">
+		<big maxw="400" maxh="400"/>
+		<medium maxw="200" maxh="200"/>
+		<small maxw="100" maxh="100"/>
+	</medias>
+	<list order="start_date DESC">
+		<filter label="[MR_ACTIVITY]" name="id_activity">
+			<options table="pm_hotel_activity" fieldlabel="title" fieldvalue="id" order="title"/>
+		</filter>
+		<col label="[MR_ACTIVITY]" name="id_activity" table="pm_hotel_activity" fieldvalue="title" fieldref="id"/>
+		<col label="[MR_SESSION_FROM]" name="start_date" type="date"/>
+		<col label="[MR_SESSION_UNTIL]" name="end_date" type="date"/>
+		<col label="[MR_SESSION_TIMES]" name="times" type="none"/>
+	</list>
+	<form>
+		<field multi="0" label="[MR_ACTIVITY]" name="id_activity" type="select" required="1" unique="0" validation="none">
+			<options table="pm_hotel_activity" fieldlabel="title" fieldvalue="id" order="title"/>
+		</field>
+		<field multi="0" label="[MR_SESSION_FROM]" name="start_date" type="date" required="1" unique="0" validation="none"/>
+		<field multi="0" label="[MR_SESSION_UNTIL]" name="end_date" type="date" required="1" unique="0" validation="none"/>
+		<field multi="0" label="[MR_SESSION_DAYS]" name="days" type="checkbox" required="0" unique="0" validation="none" comment="[MR_SESSION_DAYS_NOTICE]">
+			<options>
+				<option value="1">[MONDAY_ABBR]</option>
+				<option value="2">[TUESDAY_ABBR]</option>
+				<option value="3">[WEDNESDAY_ABBR]</option>
+				<option value="4">[THURSDAY_ABBR]</option>
+				<option value="5">[FRIDAY_ABBR]</option>
+				<option value="6">[SATURDAY_ABBR]</option>
+				<option value="7">[SUNDAY_ABBR]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_SESSION_TIMES]" name="times" type="text" required="1" unique="0" validation="none" comment="[MR_SESSION_TIMES_NOTICE]"/>
+		<field multi="0" label="[MR_SESSION_OVERRIDES]" name="overrides_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_ACTIVITY_PRICE_ADULT]" name="price" type="text" required="0" unique="0" validation="numeric" comment="[MR_SESSION_INHERIT_NOTICE]"/>
+		<field multi="0" label="[MR_ACTIVITY_PRICE_CHILD]" name="price_child" type="text" required="0" unique="0" validation="numeric" comment="[MR_SESSION_INHERIT_NOTICE]"/>
+		<field multi="0" label="[MR_ACTIVITY_CAPACITY]" name="max_people" type="text" required="0" unique="0" validation="numeric" comment="[MR_SESSION_INHERIT_NOTICE]"/>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="add,edit"/>
+		<user type="hotel" permissions="all"/>
+	</roles>
+</module>

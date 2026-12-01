@@ -1,0 +1,187 @@
+/* Panda Multi Resorts - booking form of the administration. */
+
+.mr-booking-edit {
+    --mr-line: #e7e7ee;
+    --mr-muted: #8a8d99;
+    --mr-danger: #c0392b;
+    --mr-success: #1e9e62;
+}
+
+.mr-edit-line {
+    align-items: start;
+    border-top: 1px solid var(--mr-line);
+    display: grid;
+    gap: .5rem .75rem;
+    padding: .75rem 0;
+}
+
+.mr-edit-line:first-child {
+    border-top: 0;
+    padding-top: 0;
+}
+
+/* A room on two rows: room, number and offer, then guests and price. */
+.mr-edit-line--room {
+    grid-template-areas:
+        "type type unit plan remove"
+        "adults ages ages amount .";
+    grid-template-columns: 5.5rem minmax(6rem, 1fr) minmax(7rem, 1fr) minmax(9rem, 1.3fr) auto;
+}
+
+.mr-edit-line--room > .mr-edit-field:nth-of-type(1) { grid-area: type; }
+.mr-edit-line--room > .mr-edit-field:nth-of-type(2) { grid-area: unit; }
+.mr-edit-line--room > .mr-edit-field:nth-of-type(3) { grid-area: plan; }
+.mr-edit-line--room > .mr-edit-field:nth-of-type(4) { grid-area: adults; }
+.mr-edit-line--room > .mr-edit-field:nth-of-type(5) { grid-area: ages; }
+.mr-edit-line--room > .mr-edit-field:nth-of-type(6) { grid-area: amount; }
+.mr-edit-line--room > .mr-edit-remove { grid-area: remove; }
+
+.mr-edit-line--service {
+    grid-template-columns: minmax(10rem, 2fr) 4.5rem minmax(8rem, 1fr) auto;
+}
+
+.mr-edit-line--activity {
+    align-items: center;
+    grid-template-columns: minmax(10rem, 2fr) minmax(8rem, 1fr) auto;
+}
+
+/* An activity added on two rows: activity and session, then participants and price. */
+.mr-edit-line--activity[data-mr-activity-line] {
+    align-items: start;
+    grid-template-areas:
+        "type type session session remove"
+        "adults children amount . .";
+    grid-template-columns: 5.5rem 5.5rem minmax(9rem, 1fr) minmax(6rem, 1fr) auto;
+}
+
+.mr-edit-line--activity[data-mr-activity-line] > .mr-edit-field:nth-of-type(1) { grid-area: type; }
+.mr-edit-line--activity[data-mr-activity-line] > .mr-edit-field:nth-of-type(2) { grid-area: session; }
+.mr-edit-line--activity[data-mr-activity-line] > .mr-edit-field:nth-of-type(3) { grid-area: adults; }
+.mr-edit-line--activity[data-mr-activity-line] > .mr-edit-field:nth-of-type(4) { grid-area: children; }
+.mr-edit-line--activity[data-mr-activity-line] > .mr-edit-field:nth-of-type(5) { grid-area: amount; }
+.mr-edit-line--activity[data-mr-activity-line] > .mr-edit-remove { grid-area: remove; }
+
+.mr-edit-field .form-label {
+    color: var(--mr-muted);
+    font-size: .75rem;
+    margin-bottom: .2rem;
+}
+
+.mr-edit-remove {
+    margin-top: 1.35rem;
+}
+
+.mr-edit-hint {
+    color: var(--mr-muted);
+    font-size: .72rem;
+    margin-top: .2rem;
+    min-height: 1rem;
+}
+
+.mr-edit-hint .fa-check {
+    color: var(--mr-success);
+}
+
+.mr-edit-hint .btn-link {
+    font-size: .72rem;
+}
+
+/* An amount left empty shows the price at the rates, in grey italics. */
+.mr-booking-edit [data-mr-amount]::placeholder {
+    color: #9a9dab;
+    font-style: italic;
+    opacity: 1;
+}
+
+@media (max-width: 575.98px) {
+    .mr-edit-line--room {
+        grid-template-areas:
+            "type type"
+            "unit plan"
+            "adults ages"
+            "amount amount"
+            "remove remove";
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .mr-edit-line--service {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .mr-edit-line--activity[data-mr-activity-line] {
+        grid-template-areas:
+            "type type"
+            "session session"
+            "adults children"
+            "amount amount"
+            "remove remove";
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .mr-edit-field--type {
+        grid-column: 1 / -1;
+    }
+
+    .mr-edit-remove {
+        grid-column: 1 / -1;
+        justify-self: end;
+        margin-top: 0;
+    }
+}
+
+/* Amounts */
+
+.mr-edit-aside {
+    position: sticky;
+    top: 1rem;
+}
+
+.mr-edit-sum__row {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    padding: .2rem 0;
+}
+
+.mr-edit-sum__row > span:last-child {
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.mr-edit-sum__row.is-total {
+    border-top: 1px solid var(--mr-line);
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-top: .35rem;
+    padding-top: .5rem;
+}
+
+.mr-edit-sum__row.is-muted {
+    color: var(--mr-muted);
+    font-size: .82rem;
+}
+
+.mr-edit-sum__row.is-discount > span:last-child {
+    color: var(--mr-success);
+}
+
+.mr-edit-sum__row.is-balance {
+    font-weight: 600;
+}
+
+.mr-edit-sum__row.is-overpaid {
+    color: var(--mr-danger);
+    font-weight: 600;
+}
+
+.mr-edit.is-busy [data-mr-summary] {
+    opacity: .55;
+    transition: opacity .15s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mr-edit.is-busy [data-mr-summary] {
+        transition: none;
+    }
+}

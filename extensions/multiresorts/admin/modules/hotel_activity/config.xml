@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_ACTIVITIES]" name="hotel_activity" multi="1" library="0" dashboard="0" icon="person-hiking" ranking="1" home="0" main="0" validation="1" dates="0" release="0">
+	<medias max="10" resizing="1">
+		<big maxw="1920" maxh="1280"/>
+		<medium maxw="800" maxh="600"/>
+		<small maxw="400" maxh="300"/>
+	</medias>
+	<list order="rank">
+		<col label="[TITLE]" name="title" type="none"/>
+		<col label="[MR_PRICE]" name="price" type="price"/>
+		<col label="[MR_ACTIVITY_CAPACITY]" name="max_people" type="none"/>
+	</list>
+	<form>
+		<field multi="1" label="[TITLE]" name="title" type="text" required="1" unique="0" validation="none"/>
+		<field multi="1" label="[SUBTITLE]" name="subtitle" type="text" required="0" unique="0" validation="none"/>
+		<field multi="1" label="[ALIAS]" name="alias" type="alias" required="1" unique="1" validation="none" comment="[MR_ACTIVITY_ALIAS_NOTICE]"/>
+		<field multi="1" label="[DESCRIPTION]" name="descr" type="textarea" editor="0" required="0" unique="0" validation="none" comment="[MR_ACTIVITY_DESCR_NOTICE]"/>
+		<field multi="1" label="[MAIN_TEXT]" name="text" type="textarea" editor="1" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_HOTELS]" name="hotels" type="multiselect" required="0" unique="0" validation="none" comment="[MR_ACTIVITY_HOTELS_NOTICE]">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</field>
+		<field multi="0" label="[MR_ACTIVITY_STAY_ONLY]" name="stay_only" type="checkbox" required="0" unique="0" validation="none" comment="[MR_ACTIVITY_STAY_ONLY_NOTICE]">
+			<options>
+				<option value="1">[YES_OPTION]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_PRICE]" name="price_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_ACTIVITY_PRICE_ADULT]" name="price" type="text" required="1" unique="0" validation="numeric" comment="{currency} ([MR_INCL_VAT])"/>
+		<field multi="0" label="[MR_ACTIVITY_PRICE_CHILD]" name="price_child" type="text" required="0" unique="0" validation="numeric" comment="[MR_ACTIVITY_PRICE_CHILD_NOTICE]"/>
+		<field multi="0" label="[MR_VAT_RATE]" name="vat_rate" type="text" required="0" unique="0" validation="numeric" comment="[MR_VAT_RATE_NOTICE]"/>
+		<field multi="0" label="[MR_ACTIVITY_SESSION_SEPARATOR]" name="session_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_ACTIVITY_DURATION]" name="duration" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[MR_ACTIVITY_DURATION_UNIT]" name="duration_unit" type="select" required="1" unique="0" validation="none">
+			<options>
+				<option value="minutes">[MR_MINUTES]</option>
+				<option value="hours">[MR_HOURS]</option>
+				<option value="days">[MR_DAYS]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_ACTIVITY_CAPACITY]" name="max_people" type="text" required="1" unique="0" validation="numeric" comment="[MR_ACTIVITY_CAPACITY_NOTICE]"/>
+		<field multi="1" label="[MR_ACTIVITY_MEETING_POINT]" name="meeting_point" type="text" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[LATITUDE]" name="lat" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[LONGITUDE]" name="lng" type="text" required="0" unique="0" validation="numeric"/>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="add,edit,upload"/>
+		<user type="hotel" permissions="view,add,edit,delete,upload"/>
+	</roles>
+</module>

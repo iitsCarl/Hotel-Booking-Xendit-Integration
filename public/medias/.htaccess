@@ -1,0 +1,28 @@
+Options -Indexes
+
+<FilesMatch "\.(?:cgi|fcgi|phtml|phar|php[0-9]?|pl|py|rb|sh)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+
+# Replacing a media keeps its filename. URLs versioned by
+# FileUtils::publicFileUrl() (?v=<mtime>) change on replacement and can be
+# cached for a year; unversioned URLs (images inserted in rich text, language
+# flags) are revalidated daily so that a replacement reaches visitors.
+<IfModule mod_expires.c>
+    ExpiresActive Off
+</IfModule>
+<IfModule mod_headers.c>
+    <FilesMatch "\.(?:avif|gif|ico|jpe?g|mov|mp4|pdf|png|svg|webm|webp)$">
+        Header set Cache-Control "public, max-age=86400"
+        Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{QUERY_STRING} =~ /(?:^|&)v=[0-9]+(?:&|$)/"
+    </FilesMatch>
+</IfModule>

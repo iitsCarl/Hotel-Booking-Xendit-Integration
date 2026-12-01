@@ -1,0 +1,38 @@
+{
+    "name": "multiresorts",
+    "title": "Panda Resort",
+    "description": "Booking engine for a hotel, resort or guest house: rooms, rates, availabilities, online booking and payments.",
+    "version": "9.4.1",
+    "requires": {
+        "pandao": "^8.0",
+        "php": ">=8.2"
+    },
+    "multilingual": true,
+    "admin": {
+        "title": "Panda Resort",
+        "icon": "hotel",
+        "menu": [
+            "[MR_MENU_BOOKINGS]",
+            "booking",
+            "availability_request",
+            "hotel_review",
+            "[MR_MENU_CATALOGUE]",
+            "hotel",
+            "room",
+            "facility",
+            "[MR_MENU_PRICING]",
+            "rate",
+            "rate_plan",
+            "tax",
+            "exchange_rate",
+            "[MR_MENU_EXTRAS]",
+            "service",
+            "coupon",
+            "hotel_activity",
+            "hotel_activity_session",
+            "[MR_MENU_TOOLS]",
+            "legacy_import"
+        ]
+    },
+    "edition": "resort"
+}

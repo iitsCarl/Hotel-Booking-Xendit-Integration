@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_BOOKINGS]" name="booking" multi="0" library="0" dashboard="0" icon="calendar-check" ranking="0" home="0" main="0" validation="0" dates="0" release="0">
+	<medias max="0" resizing="1">
+		<big maxw="400" maxh="400"/>
+		<medium maxw="200" maxh="200"/>
+		<small maxw="100" maxh="100"/>
+	</medias>
+	<list order="add_date DESC">
+		<filter label="[MR_HOTEL]" name="id_hotel">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</filter>
+		<filter label="[MR_STATUS]" name="status">
+			<options>
+				<option value="pending">[MR_STATUS_PENDING]</option>
+				<option value="awaiting_payment">[MR_STATUS_AWAITING_PAYMENT]</option>
+				<option value="confirmed">[MR_STATUS_CONFIRMED]</option>
+				<option value="cancelled">[MR_STATUS_CANCELLED]</option>
+			</options>
+		</filter>
+		<filter label="[MR_SOURCE]" name="source">
+			<options>
+				<option value="website">[MR_SOURCE_WEBSITE]</option>
+				<option value="phone">[MR_SOURCE_PHONE]</option>
+				<option value="email">[MR_SOURCE_EMAIL]</option>
+				<option value="walk_in">[MR_SOURCE_WALK_IN]</option>
+				<option value="agency">[MR_SOURCE_AGENCY]</option>
+				<option value="other">[MR_SOURCE_OTHER]</option>
+				<option value="airbnb">[MR_SOURCE_AIRBNB]</option>
+				<option value="booking">[MR_SOURCE_BOOKING]</option>
+				<option value="vrbo">[MR_SOURCE_VRBO]</option>
+				<option value="google">[MR_SOURCE_GOOGLE]</option>
+				<option value="ical">[MR_SOURCE_ICAL]</option>
+			</options>
+		</filter>
+		<col label="[MR_REFERENCE]" name="reference" type="none" link="module=booking&amp;view=form&amp;id={id}"/>
+		<col label="[MR_HOTEL]" name="id_hotel" table="pm_hotel" fieldvalue="title" fieldref="id"/>
+		<col label="[MR_GUEST]" name="lastname" type="none"/>
+		<col label="[MR_SOURCE]" name="source" type="case">
+			<values>
+				<value case="website">[MR_SOURCE_WEBSITE]</value>
+				<value case="phone">[MR_SOURCE_PHONE]</value>
+				<value case="email">[MR_SOURCE_EMAIL]</value>
+				<value case="walk_in">[MR_SOURCE_WALK_IN]</value>
+				<value case="agency">[MR_SOURCE_AGENCY]</value>
+				<value case="other">[MR_SOURCE_OTHER]</value>
+				<value case="airbnb">[MR_SOURCE_AIRBNB]</value>
+				<value case="booking">[MR_SOURCE_BOOKING]</value>
+				<value case="vrbo">[MR_SOURCE_VRBO]</value>
+				<value case="google">[MR_SOURCE_GOOGLE]</value>
+				<value case="ical">[MR_SOURCE_ICAL]</value>
+			</values>
+		</col>
+		<col label="[MR_ARRIVAL]" name="arrival" type="date"/>
+		<col label="[MR_DEPARTURE]" name="departure" type="date"/>
+		<col label="[MR_TOTAL]" name="total" type="price"/>
+		<col label="[MR_STATUS]" name="status" type="case">
+			<values>
+				<value case="pending">[MR_STATUS_PENDING]</value>
+				<value case="awaiting_payment">[MR_STATUS_AWAITING_PAYMENT]</value>
+				<value case="confirmed">[MR_STATUS_CONFIRMED]</value>
+				<value case="cancelled">[MR_STATUS_CANCELLED]</value>
+			</values>
+		</col>
+	</list>
+	<form>
+		<field multi="0" label="[MR_REFERENCE]" name="reference" type="text" required="0" unique="0" validation="none"/>
+	</form>
+	<roles>
+		<user type="administrator" permissions="view,edit"/>
+		<user type="manager" permissions="view,edit"/>
+		<user type="editor" permissions="no_access"/>
+		<user type="hotel" permissions="view,edit"/>
+	</roles>
+</module>

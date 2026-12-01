@@ -1,0 +1,72 @@
+/* Calendars of a hotel shared with the platforms (module=hotel&view=calendars). */
+
+.mr-calendars details > summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.mr-calendars details > summary::-webkit-details-marker {
+    display: none;
+}
+
+.mr-calendar-unit + .mr-calendar-unit {
+    border-top: 1px solid #e9ecef;
+    margin-top: .75rem;
+    padding-top: .75rem;
+}
+
+/* The room and its button to connect a platform on one line; the form opens below. */
+.mr-calendar-unit-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem;
+    margin-bottom: .5rem;
+}
+
+.mr-calendar-unit-head .mr-calendar-add[open] {
+    order: 1;
+}
+
+.mr-calendar {
+    border: 1px solid #dee2e6;
+    border-radius: .5rem;
+    padding: .75rem;
+    margin-bottom: .75rem;
+    background: #fff;
+}
+
+.mr-calendar .form-control[readonly] {
+    background: #f8f9fa;
+    font-size: .8rem;
+}
+
+.mr-calendar-more[open],
+.mr-calendar-add[open] {
+    flex-basis: 100%;
+}
+
+.mr-calendar-panel {
+    margin-top: .5rem;
+    padding: .75rem;
+    border-radius: .5rem;
+    background: #f8f9fa;
+}
+
+.mr-state-success {
+    color: #146c43;
+}
+
+.mr-state-warning {
+    color: #9a5b00;
+    font-weight: 600;
+}
+
+.mr-state-danger {
+    color: #b02a37;
+    font-weight: 600;
+}
+
+.mr-state-muted {
+    color: #6c757d;
+}

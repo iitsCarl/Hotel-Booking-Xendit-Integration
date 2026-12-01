@@ -1,0 +1,141 @@
+/* Card "Complete your booking" at the bottom of the pages of the site, whatever the theme. */
+
+.mr-cart-reminder {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 1040;
+    display: flex;
+    gap: .75rem;
+    align-items: flex-start;
+    width: 22rem;
+    max-width: calc(100vw - 2rem);
+    padding: .85rem 2.25rem .85rem .85rem;
+    border-radius: .75rem;
+    background: #fff;
+    color: #1f2433;
+    box-shadow: 0 .5rem 1.75rem rgba(20, 24, 40, .22);
+    font-size: .9rem;
+    line-height: 1.35;
+    animation: mr-cart-reminder-in .25s ease-out;
+}
+
+.mr-cart-reminder[hidden] {
+    display: none;
+}
+
+@keyframes mr-cart-reminder-in {
+    from {
+        opacity: 0;
+        transform: translateY(.75rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mr-cart-reminder {
+        animation: none;
+    }
+}
+
+.mr-cart-reminder__image {
+    flex: none;
+    width: 64px;
+    height: 64px;
+    border-radius: .5rem;
+    object-fit: cover;
+}
+
+.mr-cart-reminder__body {
+    flex: 1;
+    min-width: 0;
+}
+
+.mr-cart-reminder p {
+    margin: 0 0 .25rem;
+}
+
+.mr-cart-reminder__title {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.mr-cart-reminder__stay {
+    color: #4a5063;
+}
+
+/* The hotel, the dates, then the nights and rooms, each on its line. */
+.mr-cart-reminder__stay strong,
+.mr-cart-reminder__stay span {
+    display: block;
+}
+
+.mr-cart-reminder__footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem .75rem;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: .35rem !important;
+}
+
+.mr-cart-reminder__total {
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.mr-cart-reminder__gone {
+    color: #a3342b;
+}
+
+.mr-cart-reminder__action {
+    display: inline-block;
+    padding: .4rem .9rem;
+    border-radius: .4rem;
+    background: #2f5bd3;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.mr-cart-reminder__action:hover,
+.mr-cart-reminder__action:focus-visible {
+    background: #2349b0;
+    color: #fff;
+}
+
+.mr-cart-reminder__close {
+    position: absolute;
+    top: .35rem;
+    right: .45rem;
+    width: 1.75rem;
+    height: 1.75rem;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #6b7185;
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.mr-cart-reminder__close:hover,
+.mr-cart-reminder__close:focus-visible {
+    background: #eef0f5;
+    color: #1f2433;
+}
+
+/* On a phone, a band along the bottom of the screen, without the picture. */
+@media (max-width: 575.98px) {
+    .mr-cart-reminder {
+        right: .5rem;
+        bottom: .5rem;
+        left: .5rem;
+        width: auto;
+        max-width: none;
+        padding: .7rem 2.25rem .7rem .85rem;
+    }
+
+    .mr-cart-reminder__image {
+        display: none;
+    }
+}

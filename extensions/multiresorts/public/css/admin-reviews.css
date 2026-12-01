@@ -1,0 +1,15 @@
+/* Reviews of the hotels (module=hotel_review). */
+
+/* A rating: gold, as the platforms show it (the stars of a hotel category are not). */
+.mr-review-stars {
+    color: #e0a100;
+    white-space: nowrap;
+}
+
+.mr-review-admin.is-new {
+    border-left: 4px solid #ffc107;
+}
+
+.mr-review-admin blockquote {
+    white-space: normal;
+}

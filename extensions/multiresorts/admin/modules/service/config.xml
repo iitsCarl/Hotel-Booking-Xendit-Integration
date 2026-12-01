@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_SERVICES]" name="service" multi="1" library="0" dashboard="0" icon="bell-concierge" ranking="1" home="0" main="0" validation="1" dates="0" release="0">
+	<medias max="0" resizing="1">
+		<big maxw="400" maxh="400"/>
+		<medium maxw="200" maxh="200"/>
+		<small maxw="100" maxh="100"/>
+	</medias>
+	<list order="rank">
+		<filter label="[MR_HOTEL]" name="id_hotel">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</filter>
+		<col label="[TITLE]" name="title" type="none"/>
+		<col label="[MR_HOTEL]" name="id_hotel" table="pm_hotel" fieldvalue="title" fieldref="id"/>
+		<col label="[MR_PRICE]" name="price" type="price"/>
+		<col label="[MR_SERVICE_MANDATORY]" name="mandatory" type="case">
+			<values>
+				<value case="1">[YES_OPTION]</value>
+			</values>
+		</col>
+	</list>
+	<form>
+		<field multi="1" label="[TITLE]" name="title" type="text" required="1" unique="0" validation="none"/>
+		<field multi="1" label="[DESCRIPTION]" name="descr" type="textarea" editor="0" required="0" unique="0" validation="none" comment="[MR_SERVICE_DESCR_NOTICE]"/>
+		<field multi="0" label="[MR_HOTEL]" name="id_hotel" type="select" required="1" unique="0" validation="none">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</field>
+		<field multi="0" label="[MR_ROOMS]" name="rooms" type="multiselect" required="0" unique="0" validation="none" comment="[MR_ALL_ROOMS_NOTICE]">
+			<options table="pm_room" fieldlabel="title" fieldvalue="id" order="title" optfilter="id_hotel" filtername="id_hotel"/>
+		</field>
+		<field multi="0" label="[MR_PRICE]" name="price_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_PRICE]" name="price" type="text" required="1" unique="0" validation="numeric" comment="{currency} ([MR_INCL_VAT])"/>
+		<field multi="0" label="[MR_SERVICE_BASIS]" name="basis" type="radio" required="1" unique="0" validation="none">
+			<options>
+				<option value="stay">[MR_SERVICE_PER_STAY]</option>
+				<option value="night">[MR_SERVICE_PER_NIGHT]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_SERVICE_TARGET]" name="target" type="select" required="1" unique="0" validation="none" comment="[MR_SERVICE_TARGET_NOTICE]">
+			<options>
+				<option value="booking">[MR_SERVICE_FOR_BOOKING]</option>
+				<option value="room">[MR_SERVICE_FOR_ROOM]</option>
+				<option value="person">[MR_SERVICE_FOR_PERSON]</option>
+				<option value="adult">[MR_SERVICE_FOR_ADULT]</option>
+				<option value="child">[MR_SERVICE_FOR_CHILD]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_VAT_RATE]" name="vat_rate" type="text" required="0" unique="0" validation="numeric" comment="[MR_VAT_RATE_NOTICE]"/>
+		<field multi="0" label="[MR_CONDITIONS]" name="conditions_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_SERVICE_MANDATORY]" name="mandatory" type="checkbox" required="0" unique="0" validation="none" comment="[MR_SERVICE_MANDATORY_NOTICE]">
+			<options>
+				<option value="1">[YES_OPTION]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_SERVICE_MAX_QUANTITY]" name="max_quantity" type="text" required="0" unique="0" validation="numeric" comment="[MR_SERVICE_MAX_QUANTITY_NOTICE]"/>
+		<field multi="0" label="[MR_SERVICE_START]" name="start_date" type="date" required="0" unique="0" validation="none" comment="[MR_SERVICE_DATES_NOTICE]"/>
+		<field multi="0" label="[MR_SERVICE_END]" name="end_date" type="date" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[ICON]" name="icon" type="select" required="0" unique="0" validation="none" comment="[MR_ICON_NOTICE]">
+			<options>
+				<option value="check">check</option>
+				<option value="bell-concierge">bell-concierge</option>
+				<option value="wifi">wifi</option>
+				<option value="square-parking">square-parking</option>
+				<option value="car">car</option>
+				<option value="charging-station">charging-station</option>
+				<option value="plane-departure">plane-departure</option>
+				<option value="taxi">taxi</option>
+				<option value="elevator">elevator</option>
+				<option value="wheelchair">wheelchair</option>
+				<option value="baby">baby</option>
+				<option value="baby-carriage">baby-carriage</option>
+				<option value="children">children</option>
+				<option value="paw">paw</option>
+				<option value="dog">dog</option>
+				<option value="ban">ban</option>
+				<option value="ban-smoking">ban-smoking</option>
+				<option value="smoking">smoking</option>
+				<option value="suitcase-rolling">suitcase-rolling</option>
+				<option value="key">key</option>
+				<option value="vault">vault</option>
+				<option value="shirt">shirt</option>
+				<option value="clothes-hanger">clothes-hanger</option>
+				<option value="washing-machine">washing-machine</option>
+				<option value="broom">broom</option>
+				<option value="clock">clock</option>
+				<option value="globe">globe</option>
+				<option value="language">language</option>
+				<option value="credit-card">credit-card</option>
+				<option value="money-bill-wave">money-bill-wave</option>
+				<option value="print">print</option>
+				<option value="briefcase">briefcase</option>
+				<option value="handshake">handshake</option>
+				<option value="shield-halved">shield-halved</option>
+				<option value="kit-medical">kit-medical</option>
+				<option value="utensils">utensils</option>
+				<option value="mug-hot">mug-hot</option>
+				<option value="mug-saucer">mug-saucer</option>
+				<option value="croissant">croissant</option>
+				<option value="champagne-glasses">champagne-glasses</option>
+				<option value="martini-glass">martini-glass</option>
+				<option value="wine-glass">wine-glass</option>
+				<option value="beer-mug">beer-mug</option>
+				<option value="bowl-food">bowl-food</option>
+				<option value="burger">burger</option>
+				<option value="pizza-slice">pizza-slice</option>
+				<option value="fish">fish</option>
+				<option value="ice-cream">ice-cream</option>
+				<option value="cake-candles">cake-candles</option>
+				<option value="kitchen-set">kitchen-set</option>
+				<option value="fire-burner">fire-burner</option>
+				<option value="microwave">microwave</option>
+				<option value="refrigerator">refrigerator</option>
+				<option value="coffee-pot">coffee-pot</option>
+				<option value="bed">bed</option>
+				<option value="couch">couch</option>
+				<option value="bath">bath</option>
+				<option value="shower">shower</option>
+				<option value="toilet">toilet</option>
+				<option value="sink">sink</option>
+				<option value="soap">soap</option>
+				<option value="hair-dryer">hair-dryer</option>
+				<option value="tv">tv</option>
+				<option value="satellite-dish">satellite-dish</option>
+				<option value="radio">radio</option>
+				<option value="speaker">speaker</option>
+				<option value="compact-disc">compact-disc</option>
+				<option value="phone">phone</option>
+				<option value="snowflake">snowflake</option>
+				<option value="fan">fan</option>
+				<option value="temperature-half">temperature-half</option>
+				<option value="fireplace">fireplace</option>
+				<option value="door-open">door-open</option>
+				<option value="door-closed">door-closed</option>
+				<option value="window-frame">window-frame</option>
+				<option value="lamp">lamp</option>
+				<option value="plug">plug</option>
+				<option value="laptop">laptop</option>
+				<option value="volume-xmark">volume-xmark</option>
+				<option value="ruler-combined">ruler-combined</option>
+				<option value="house">house</option>
+				<option value="building">building</option>
+				<option value="hotel">hotel</option>
+				<option value="tree-city">tree-city</option>
+				<option value="mountain-city">mountain-city</option>
+				<option value="binoculars">binoculars</option>
+				<option value="water-ladder">water-ladder</option>
+				<option value="person-swimming">person-swimming</option>
+				<option value="hot-tub-person">hot-tub-person</option>
+				<option value="spa">spa</option>
+				<option value="dumbbell">dumbbell</option>
+				<option value="person-running">person-running</option>
+				<option value="bicycle">bicycle</option>
+				<option value="person-hiking">person-hiking</option>
+				<option value="golf-ball-tee">golf-ball-tee</option>
+				<option value="volleyball">volleyball</option>
+				<option value="table-tennis-paddle-ball">table-tennis-paddle-ball</option>
+				<option value="futbol">futbol</option>
+				<option value="basketball">basketball</option>
+				<option value="person-skiing">person-skiing</option>
+				<option value="sailboat">sailboat</option>
+				<option value="ship">ship</option>
+				<option value="umbrella-beach">umbrella-beach</option>
+				<option value="sun">sun</option>
+				<option value="tree-palm">tree-palm</option>
+				<option value="tree">tree</option>
+				<option value="mountain">mountain</option>
+				<option value="water">water</option>
+				<option value="music">music</option>
+				<option value="guitar">guitar</option>
+				<option value="gamepad">gamepad</option>
+				<option value="dice">dice</option>
+				<option value="chess">chess</option>
+				<option value="book">book</option>
+				<option value="film">film</option>
+				<option value="masks-theater">masks-theater</option>
+				<option value="camera">camera</option>
+				<option value="horse">horse</option>
+				<option value="fish-fins">fish-fins</option>
+				<option value="mask-snorkel">mask-snorkel</option>
+				<option value="campfire">campfire</option>
+				<option value="tent">tent</option>
+			</options>
+		</field>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="no_access"/>
+		<user type="hotel" permissions="all"/>
+	</roles>
+</module>

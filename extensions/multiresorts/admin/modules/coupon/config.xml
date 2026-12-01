@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_COUPONS]" name="coupon" multi="0" library="0" dashboard="0" icon="ticket" ranking="0" home="0" main="0" validation="1" dates="0" release="0">
+	<medias max="0" resizing="1">
+		<big maxw="400" maxh="400"/>
+		<medium maxw="200" maxh="200"/>
+		<small maxw="100" maxh="100"/>
+	</medias>
+	<list order="id DESC">
+		<filter label="[MR_HOTEL]" name="id_hotel">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</filter>
+		<col label="[MR_COUPON_CODE]" name="code" type="none"/>
+		<col label="[TITLE]" name="title" type="none"/>
+		<col label="[MR_HOTEL]" name="id_hotel" table="pm_hotel" fieldvalue="title" fieldref="id"/>
+		<col label="[MR_COUPON_VALUE]" name="value" type="numeric"/>
+		<col label="[MR_COUPON_VALID_UNTIL]" name="valid_until" type="date"/>
+	</list>
+	<form>
+		<field multi="0" label="[MR_COUPON_CODE]" name="code" type="text" required="1" unique="1" validation="none" comment="[MR_COUPON_CODE_NOTICE]"/>
+		<field multi="0" label="[TITLE]" name="title" type="text" required="0" unique="0" validation="none" comment="[MR_COUPON_TITLE_NOTICE]"/>
+		<field multi="0" label="[MR_HOTEL]" name="id_hotel" type="select" required="0" unique="0" validation="none" comment="[MR_COUPON_HOTEL_NOTICE]">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</field>
+		<field multi="0" label="[MR_ROOMS]" name="rooms" type="multiselect" required="0" unique="0" validation="none" comment="[MR_ALL_ROOMS_NOTICE]">
+			<options table="pm_room" fieldlabel="title" fieldvalue="id" order="title" optfilter="id_hotel" filtername="id_hotel"/>
+		</field>
+		<field multi="0" label="[MR_COUPON_DISCOUNT_SEPARATOR]" name="discount_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_COUPON_TYPE]" name="discount_type" type="radio" required="1" unique="0" validation="none">
+			<options>
+				<option value="percent">[MR_COUPON_PERCENT]</option>
+				<option value="fixed">[MR_COUPON_FIXED]</option>
+			</options>
+		</field>
+		<field multi="0" label="[MR_COUPON_VALUE]" name="value" type="text" required="1" unique="0" validation="numeric" comment="[MR_COUPON_VALUE_NOTICE]"/>
+		<field multi="0" label="[MR_CONDITIONS]" name="conditions_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_COUPON_VALID_FROM]" name="valid_from" type="date" required="0" unique="0" validation="none" comment="[MR_COUPON_VALID_NOTICE]"/>
+		<field multi="0" label="[MR_COUPON_VALID_UNTIL]" name="valid_until" type="date" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_COUPON_STAY_FROM]" name="stay_from" type="date" required="0" unique="0" validation="none" comment="[MR_COUPON_STAY_NOTICE]"/>
+		<field multi="0" label="[MR_COUPON_STAY_UNTIL]" name="stay_until" type="date" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_MIN_NIGHTS]" name="min_nights" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[MR_COUPON_MIN_AMOUNT]" name="min_amount" type="text" required="0" unique="0" validation="numeric" comment="{currency} ([MR_COUPON_MIN_AMOUNT_NOTICE])"/>
+		<field multi="0" label="[MR_COUPON_MAX_USES]" name="max_uses" type="text" required="0" unique="0" validation="numeric" comment="[MR_COUPON_MAX_USES_NOTICE]"/>
+		<field multi="0" label="[MR_COUPON_ONCE]" name="once_per_guest" type="checkbox" required="0" unique="0" validation="none">
+			<options>
+				<option value="1">[YES_OPTION]</option>
+			</options>
+		</field>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="no_access"/>
+		<user type="hotel" permissions="all"/>
+	</roles>
+</module>

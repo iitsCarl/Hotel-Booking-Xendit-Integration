@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_ROOMS]" name="room" multi="1" library="0" dashboard="1" icon="bed" ranking="1" home="1" main="0" validation="1" dates="1" release="0">
+	<medias max="30" resizing="1">
+		<big maxw="1920" maxh="1280"/>
+		<medium maxw="800" maxh="600"/>
+		<small maxw="400" maxh="300"/>
+	</medias>
+	<list order="rank">
+		<filter label="[MR_HOTEL]" name="id_hotel">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</filter>
+		<col label="[TITLE]" name="title" type="none"/>
+		<col label="[MR_HOTEL]" name="id_hotel" table="pm_hotel" fieldvalue="title" fieldref="id"/>
+		<col label="[MR_STOCK]" name="stock" type="numeric"/>
+		<col label="[MR_PRICE_FROM]" name="price" type="price"/>
+	</list>
+	<form>
+		<field multi="0" label="[MR_HOTEL]" name="id_hotel" type="select" required="1" unique="0" validation="none">
+			<options table="pm_hotel" fieldlabel="title" fieldvalue="id" order="title"/>
+		</field>
+		<field multi="1" label="[TITLE]" name="title" type="text" required="1" unique="0" validation="none"/>
+		<field multi="1" label="[SUBTITLE]" name="subtitle" type="text" required="0" unique="0" validation="none"/>
+		<field multi="1" label="[ALIAS]" name="alias" type="alias" required="1" unique="1" unique_with="id_hotel" validation="none" comment="[MR_ROOM_ALIAS_NOTICE]"/>
+		<field multi="1" label="[DESCRIPTION]" name="descr" type="textarea" editor="0" required="0" unique="0" validation="none"/>
+		<field multi="1" label="[MAIN_TEXT]" name="text" type="textarea" editor="1" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_OCCUPANCY]" name="occupancy_separator" type="separator" required="0" unique="0" validation="none"/>
+		<field multi="0" label="[MR_MAX_ADULTS]" name="max_adults" type="text" required="1" unique="0" validation="numeric"/>
+		<field multi="0" label="[MR_MAX_CHILDREN]" name="max_children" type="text" required="1" unique="0" validation="numeric"/>
+		<field multi="0" label="[MR_MAX_PEOPLE]" name="max_people" type="text" required="1" unique="0" validation="numeric"/>
+		<field multi="0" label="[MR_MIN_PEOPLE]" name="min_people" type="text" required="1" unique="0" validation="numeric"/>
+		<field multi="0" label="[MR_STOCK]" name="stock" type="text" required="1" unique="0" validation="numeric" comment="[MR_STOCK_NOTICE]"/>
+		<field multi="0" label="[MR_UNIT_NAMES]" name="unit_names" type="textarea" editor="0" required="0" unique="0" validation="none" comment="[MR_UNIT_NAMES_NOTICE]"/>
+		<field multi="0" label="[MR_PRICE_FROM]" name="price" type="text" required="0" unique="0" validation="numeric" comment="[MR_PRICE_FROM_NOTICE]"/>
+		<field multi="0" label="[MR_SIZE]" name="size" type="text" required="0" unique="0" validation="numeric"/>
+		<field multi="0" label="[MR_FACILITIES]" name="facilities" type="multiselect" required="0" unique="0" validation="none">
+			<options table="pm_facility" fieldlabel="name" fieldvalue="id" order="name"/>
+		</field>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="add,edit,upload"/>
+		<user type="hotel" permissions="view,add,edit,upload"/>
+	</roles>
+</module>

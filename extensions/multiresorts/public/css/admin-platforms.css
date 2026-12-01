@@ -1,0 +1,19 @@
+/* Badges of the platforms a room calendar is shared with (calendars, planning, booking sheet). */
+
+.mr-platform {
+    background: #5b6270;
+    border-radius: .25rem;
+    color: #fff;
+    display: inline-block;
+    font-size: .75rem;
+    font-weight: 600;
+    line-height: 1.5;
+    padding: .1rem .45rem;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.mr-platform-airbnb { background: #e31c5f; }
+.mr-platform-booking { background: #003580; }
+.mr-platform-vrbo { background: #245abc; }
+.mr-platform-google { background: #188038; }

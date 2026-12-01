@@ -1,0 +1,101 @@
+Options -Indexes
+AddDefaultCharset UTF-8
+FileETag None
+
+# Images in WebP and AVIF, whose type some servers do not know yet: they left
+# without any Content-Type, and their expiry below did not apply.
+<IfModule mod_mime.c>
+    AddType image/webp .webp
+    AddType image/avif .avif
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml font/ttf font/woff font/woff2
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 0 seconds"
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType application/xhtml+xml "access plus 0 seconds"
+    ExpiresByType application/xml "access plus 5 minutes"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/avif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType video/mp4 "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header merge Vary Accept-Encoding
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set X-Permitted-Cross-Domain-Policies "none"
+    # Template (assets/) and shared (common/) files are referenced with a
+    # ?v= version. Media files have their own policy in medias/.htaccess.
+    <FilesMatch "\.(?:ico|jpg|jpeg|png|gif|css|js|woff|woff2|ttf|svg|webp|avif|mp4)$">
+        Header set Cache-Control "public, max-age=31536000"
+    </FilesMatch>
+    <FilesMatch "\.(?:html|htm)$">
+        Header set Cache-Control "no-store"
+    </FilesMatch>
+    <FilesMatch "\.(?:ttf|ttc|otf|eot|woff|woff2)$">
+        Header set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+</IfModule>
+
+<FilesMatch "(?:^\.|\.(?:env|ini|log|sql))$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteCond %{REQUEST_METHOD} !^(?:GET|HEAD|POST|OPTIONS)$ [NC]
+    RewriteRule ^ - [R=405,L]
+
+    # Public base path of the site, read by the application as DOCBASE and
+    # used by the redirects below. It comes from the .htaccess of the root,
+    # which sees the address asked, through each rewrite (REDIRECT_BASE); a
+    # site whose document root is this folder computes it here.
+    RewriteCond %{ENV:REDIRECT_BASE} ^(/.*)$
+    RewriteRule ^ - [E=BASE:%1]
+    RewriteCond %{ENV:BASE} ^$
+    RewriteCond %{REQUEST_URI}::$1 ^(.*/)(.*)::\2$
+    RewriteRule ^(.*)$ - [E=BASE:%1]
+
+    # Child themes may override only selected files. Serve missing assets from
+    # the default theme while keeping the public URL unchanged.
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^assets/(.+)$ assets-default/$1 [L]
+
+    # Canonical URLs have no trailing slash ("/fr/" -> "/fr") and never
+    # expose the front controller: an address asked for index.php, not the
+    # rewrite to it below.
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+)/$ %{ENV:BASE}$1 [R=301,L]
+    RewriteCond %{THE_REQUEST} ^\S+\s[^?\s]*index\.php[?\s]
+    RewriteRule ^(.*/)?index\.php$ %{ENV:BASE}$1 [R=301,L]
+
+    # The front controller reads the address asked (REQUEST_URI): nothing
+    # follows index.php. PHP run as CGI or FastCGI with cgi.fix_pathinfo=0
+    # refuses a path after it ("No input file specified").
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [L,QSA]
+</IfModule>

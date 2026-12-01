@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: {ADMIN_PATH}
+Sitemap: {SITEMAP_URL}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[MR_REVIEWS_TITLE]" name="hotel_review" multi="0" library="0" dashboard="0" icon="star" ranking="0" home="0" main="0" validation="0" dates="0" release="0">
+	<medias max="0" resizing="0">
+		<big maxw="400" maxh="400"/>
+		<medium maxw="200" maxh="200"/>
+		<small maxw="100" maxh="100"/>
+	</medias>
+	<list order="add_date DESC">
+		<col label="[MR_REVIEW_NAME]" name="name" type="none"/>
+		<col label="[MR_OWNER_STATUS]" name="status" type="none"/>
+	</list>
+	<form>
+		<field multi="0" label="[MR_REVIEW_NAME]" name="name" type="text" required="1" unique="0" validation="none"/>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="no_access"/>
+		<user type="hotel" permissions="view,edit"/>
+	</roles>
+</module>

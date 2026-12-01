@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module title="[FORMS]" name="form" multi="1" library="0" dashboard="0" icon="list-check" ranking="1" home="0" main="0" validation="1" dates="1" release="0">
+	<medias max="0" resizing="0">
+		<big maxw="0" maxh="0"/>
+		<medium maxw="0" maxh="0"/>
+		<small maxw="0" maxh="0"/>
+	</medias>
+	<list order="rank">
+		<col label="[TITLE]" name="title" type="none"/>
+		<col label="[FORM_IDENTIFIER]" name="slug" type="none"/>
+	</list>
+	<form>
+		<field multi="1" label="[TITLE]" name="title" type="text" required="1" unique="0" validation="none"/>
+		<field multi="0" label="[FORM_IDENTIFIER]" name="slug" type="alias" required="1" unique="1" validation="none" comment="[FORM_IDENTIFIER_NOTICE]"/>
+		<field multi="0" label="[RECIPIENTS]" name="recipients" type="textarea" editor="0" required="0" unique="0" validation="none" comment="[FORM_RECIPIENTS_NOTICE]"/>
+		<field multi="0" label="[STORE_SUBMISSIONS]" name="store_submissions" type="radio" required="1" unique="0" validation="none">
+			<options>
+				<option value="1">[YES_OPTION]</option>
+				<option value="0">[NO_OPTION]</option>
+			</options>
+		</field>
+		<field multi="1" label="[EMAIL_SUBJECT]" name="email_subject" type="text" required="0" unique="0" validation="none"/>
+		<field multi="1" label="[SUBMIT_LABEL]" name="submit_label" type="text" required="1" unique="0" validation="none"/>
+		<field multi="1" label="[SUCCESS_MESSAGE]" name="success_message" type="textarea" editor="0" required="1" unique="0" validation="none"/>
+		<table label="[FORM_FIELDS]" name="form_field" fieldref="id_form" multi="1">
+			<field multi="0" label="[POSITION]" name="rank" type="text" required="1" unique="0" validation="numeric"/>
+			<field multi="0" label="[FIELD_NAME]" name="name" type="hidden" required="1" unique="1" unique_with="id_form" validation="none"/>
+			<field multi="1" label="[FIELD_LABEL]" name="label" type="text" required="1" unique="1" unique_with="id_form" validation="none"/>
+			<field multi="0" label="[FIELD_TYPE]" name="type" type="select" required="1" unique="0" validation="none">
+				<options>
+					<option value="text">[FIELD_TEXT]</option>
+					<option value="email">[EMAIL]</option>
+					<option value="tel">[FIELD_TELEPHONE]</option>
+					<option value="number">[FIELD_NUMBER]</option>
+					<option value="date">[DATE]</option>
+					<option value="textarea">[FIELD_TEXTAREA]</option>
+					<option value="select">[FIELD_SELECT]</option>
+					<option value="checkbox">[FIELD_CHECKBOX]</option>
+					<option value="radio">[FIELD_RADIO]</option>
+				</options>
+			</field>
+			<field multi="1" label="[PLACEHOLDER]" name="placeholder" type="text" required="0" unique="0" validation="none"/>
+			<field multi="0" label="[REQUIRED]" name="required" type="radio" required="1" unique="0" validation="none">
+				<options>
+					<option value="1">[YES_OPTION]</option>
+					<option value="0">[NO_OPTION]</option>
+				</options>
+			</field>
+			<field multi="1" label="[FORM_FIELD_OPTIONS]" name="options" type="textarea" editor="0" required="0" unique="0" validation="none"/>
+		</table>
+	</form>
+	<roles>
+		<user type="administrator" permissions="all"/>
+		<user type="manager" permissions="all"/>
+		<user type="editor" permissions="no_access"/>
+	</roles>
+</module>

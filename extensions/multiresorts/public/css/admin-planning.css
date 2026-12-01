@@ -1,0 +1,516 @@
+/* Panda Multi Resorts - booking planning of the administration. */
+
+.mr-planning-screen {
+    --mr-accent: var(--main-color, #8075ff);
+    --mr-line: #e7e7ee;
+    --mr-line-strong: #d5d6e0;
+    --mr-weekend: #f7f7fb;
+    --mr-today: rgba(128, 117, 255, .09);
+    --mr-muted: #8a8d99;
+    --mr-danger: #c0392b;
+    --mr-danger-soft: #fdecea;
+    --mr-tone-confirmed: #3b6fd8;
+    --mr-tone-inhouse: #1e9e62;
+    --mr-tone-departed: #a3a8b5;
+    --mr-tone-request: #e59b12;
+    --mr-tone-awaiting: #8e5bd6;
+    --mr-tone-external: #5b6270;
+}
+
+/* Front desk: arrivals and departures of the day */
+
+.mr-desk {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr auto;
+}
+
+.mr-desk__list,
+.mr-desk__count {
+    background: #fff;
+    border: 1px solid var(--mr-line);
+    border-radius: .5rem;
+    padding: .75rem 1rem;
+}
+
+.mr-desk__count {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 8rem;
+    text-align: center;
+}
+
+.mr-desk__count strong {
+    font-size: 1.75rem;
+    line-height: 1;
+}
+
+.mr-desk__item {
+    align-items: center;
+    border-top: 1px solid var(--mr-line);
+    display: flex;
+    gap: .6rem;
+    padding: .45rem 0;
+}
+
+.mr-desk__item:first-child {
+    border-top: 0;
+}
+
+@media (max-width: 991.98px) {
+    .mr-desk {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Legend */
+
+.mr-pl-dot {
+    border-radius: 50%;
+    display: inline-block;
+    flex: none;
+    height: .7rem;
+    vertical-align: -.05rem;
+    width: .7rem;
+}
+
+.mr-pl-dot.is-confirmed { background: var(--mr-tone-confirmed); }
+.mr-pl-dot.is-inhouse { background: var(--mr-tone-inhouse); }
+.mr-pl-dot.is-departed { background: var(--mr-tone-departed); }
+.mr-pl-dot.is-request { background: var(--mr-tone-request); }
+.mr-pl-dot.is-awaiting { background: var(--mr-tone-awaiting); }
+
+.mr-pl-legend .list-inline-item {
+    margin-right: 1rem;
+}
+
+/* Grid: a label column and one column per day */
+
+.mr-planning {
+    --mr-day: 2.6rem;
+    --mr-label: 11rem;
+    position: relative;
+}
+
+.mr-planning.is-14 { --mr-day: 4.5rem; }
+.mr-planning.is-60 { --mr-day: 2rem; }
+
+@media (max-width: 767.98px) {
+    .mr-planning { --mr-label: 7.5rem; }
+    .mr-planning.is-14 { --mr-day: 3rem; }
+}
+
+.mr-planning__scroll {
+    background: #fff;
+    border: 1px solid var(--mr-line);
+    border-radius: .5rem;
+    max-height: calc(100vh - 12rem);
+    min-height: 20rem;
+    overflow: auto;
+}
+
+.mr-planning__grid {
+    display: grid;
+    font-size: .78rem;
+    grid-template-columns: var(--mr-label) repeat(var(--mr-days), var(--mr-day));
+    min-width: min-content;
+    position: relative;
+}
+
+.mr-pl-col {
+    border-left: 1px solid var(--mr-line);
+    grid-row: 1 / -1;
+    z-index: 0;
+}
+
+.mr-pl-col.is-weekend { background: var(--mr-weekend); }
+.mr-pl-col.is-today { background: var(--mr-today); }
+
+.mr-pl-corner,
+.mr-pl-label {
+    background: #fff;
+    border-right: 1px solid var(--mr-line-strong);
+    grid-column: 1;
+    left: 0;
+    position: sticky;
+    z-index: 3;
+}
+
+.mr-pl-corner {
+    border-bottom: 1px solid var(--mr-line-strong);
+    top: 0;
+    z-index: 5;
+}
+
+.mr-pl-month,
+.mr-pl-day {
+    background: #fff;
+    position: sticky;
+    z-index: 4;
+}
+
+.mr-pl-month {
+    border-left: 1px solid var(--mr-line);
+    font-weight: 600;
+    height: 1.6rem;
+    overflow: hidden;
+    padding: .25rem .4rem;
+    top: 0;
+    white-space: nowrap;
+}
+
+.mr-pl-month span {
+    left: calc(var(--mr-label) + .4rem);
+    position: sticky;
+}
+
+.mr-pl-day {
+    border-bottom: 1px solid var(--mr-line-strong);
+    border-left: 1px solid var(--mr-line);
+    display: flex;
+    flex-direction: column;
+    height: 2.4rem;
+    justify-content: center;
+    line-height: 1.1;
+    text-align: center;
+    top: 1.6rem;
+}
+
+.mr-pl-day.is-weekend { background: var(--mr-weekend); }
+
+.mr-pl-day__weekday {
+    color: var(--mr-muted);
+    font-size: .68rem;
+    text-transform: capitalize;
+}
+
+.mr-pl-day__number {
+    font-weight: 600;
+}
+
+.mr-pl-day.is-today {
+    background: var(--mr-accent);
+    color: #fff;
+}
+
+.mr-pl-day.is-today .mr-pl-day__weekday {
+    color: rgba(255, 255, 255, .8);
+}
+
+.mr-pl-label {
+    align-items: center;
+    border-bottom: 1px solid var(--mr-line);
+    display: flex;
+    gap: .35rem;
+    min-height: 2.2rem;
+    padding: .25rem .6rem;
+}
+
+.mr-pl-label--stat {
+    color: var(--mr-muted);
+    font-size: .72rem;
+    min-height: 1.8rem;
+}
+
+.mr-pl-label--type {
+    background: #f4f4f8;
+    border-top: 1px solid var(--mr-line-strong);
+    font-weight: 600;
+    min-height: 2rem;
+}
+
+.mr-pl-label__text {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.mr-pl-label__edit {
+    color: var(--mr-muted);
+    opacity: 0;
+}
+
+.mr-pl-label--type:hover .mr-pl-label__edit,
+.mr-pl-label__edit:focus {
+    opacity: 1;
+}
+
+.mr-pl-label--unit {
+    padding-left: 1.2rem;
+}
+
+.mr-pl-label--unplaced {
+    color: var(--mr-danger);
+    font-size: .72rem;
+    padding-left: 1.2rem;
+}
+
+.mr-pl-rowbg {
+    border-bottom: 1px solid var(--mr-line);
+    grid-column: 2 / -1;
+    min-height: 2.2rem;
+    z-index: 1;
+}
+
+.mr-pl-rowbg--type {
+    background: rgba(244, 244, 248, .75);
+    border-top: 1px solid var(--mr-line-strong);
+    min-height: 2rem;
+}
+
+.mr-pl-rowbg--unplaced {
+    background: repeating-linear-gradient(135deg, rgba(253, 236, 234, .55), rgba(253, 236, 234, .55) 6px, transparent 6px, transparent 12px);
+}
+
+.mr-pl-rowbg.is-drop-ok {
+    background: rgba(30, 158, 98, .12);
+    box-shadow: inset 0 0 0 2px var(--mr-tone-inhouse);
+}
+
+.mr-pl-rowbg.is-drop-no {
+    background: var(--mr-danger-soft);
+}
+
+/* Day figures */
+
+.mr-pl-stat,
+.mr-pl-moves,
+.mr-pl-left {
+    align-items: center;
+    border-bottom: 1px solid var(--mr-line);
+    display: flex;
+    justify-content: center;
+    z-index: 2;
+}
+
+.mr-pl-stat {
+    font-weight: 600;
+    min-height: 1.8rem;
+}
+
+.mr-pl-stat small {
+    font-size: .6rem;
+    font-weight: 400;
+}
+
+.mr-pl-stat.is-none { color: var(--mr-muted); }
+.mr-pl-stat.is-low { color: var(--mr-muted); }
+.mr-pl-stat.is-mid { background: rgba(59, 111, 216, .1); }
+.mr-pl-stat.is-high { background: rgba(229, 155, 18, .16); }
+.mr-pl-stat.is-full { background: rgba(192, 57, 43, .14); color: var(--mr-danger); }
+
+.mr-pl-moves {
+    flex-direction: column;
+    font-size: .68rem;
+    line-height: 1.05;
+    min-height: 1.8rem;
+}
+
+.mr-pl-moves .is-in { color: var(--mr-tone-inhouse); }
+.mr-pl-moves .is-in::before { content: "↘"; }
+.mr-pl-moves .is-out { color: var(--mr-muted); }
+.mr-pl-moves .is-out::before { content: "↗"; }
+.mr-pl-moves .is-zero { visibility: hidden; }
+
+.mr-pl-left {
+    color: var(--mr-tone-inhouse);
+    font-weight: 600;
+    min-height: 2rem;
+}
+
+.mr-pl-left.is-full { color: var(--mr-muted); }
+.mr-pl-left.is-over { background: var(--mr-danger-soft); color: var(--mr-danger); }
+.mr-pl-left.is-closed { background: repeating-linear-gradient(135deg, #eef0f4, #eef0f4 4px, transparent 4px, transparent 8px); }
+
+/* Bookings */
+
+.mr-pl-bar {
+    align-items: center;
+    align-self: center;
+    background: var(--mr-tone);
+    border-radius: 999px;
+    box-shadow: 0 1px 2px rgba(20, 20, 40, .18);
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    gap: .25rem;
+    height: 1.6rem;
+    margin: 0 calc(var(--mr-day) / 2 + 1px);
+    min-width: 0;
+    overflow: hidden;
+    padding: 0 .55rem;
+    position: relative;
+    text-decoration: none;
+    z-index: 2;
+}
+
+/* On a touch screen, a long press takes a booking: neither menu nor text selection. */
+.mr-pl-bar,
+.mr-pl-rowbg {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.mr-pl-bar:hover,
+.mr-pl-bar:focus-visible {
+    color: #fff;
+    filter: brightness(1.08);
+    outline: 2px solid rgba(20, 20, 40, .35);
+    outline-offset: 1px;
+    z-index: 3;
+}
+
+.mr-pl-bar.is-cut-start {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+    margin-left: 0;
+}
+
+.mr-pl-bar.is-cut-end {
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+    margin-right: 0;
+}
+
+.mr-pl-bar.is-confirmed { --mr-tone: var(--mr-tone-confirmed); }
+.mr-pl-bar.is-inhouse { --mr-tone: var(--mr-tone-inhouse); }
+.mr-pl-bar.is-departed { --mr-tone: var(--mr-tone-departed); }
+.mr-pl-bar.is-request {
+    --mr-tone: var(--mr-tone-request);
+    background: repeating-linear-gradient(135deg, var(--mr-tone-request), var(--mr-tone-request) 8px, #eaa93a 8px, #eaa93a 16px);
+}
+.mr-pl-bar.is-awaiting {
+    --mr-tone: var(--mr-tone-awaiting);
+    background: repeating-linear-gradient(135deg, var(--mr-tone-awaiting), var(--mr-tone-awaiting) 8px, #9d71dd 8px, #9d71dd 16px);
+}
+
+/* Stays imported from a platform, in its colour; a white inner edge tells them from the bookings of the hotel. */
+.mr-pl-bar.is-external {
+    --mr-tone: var(--mr-tone-external);
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .6), 0 1px 2px rgba(20, 20, 40, .18);
+    cursor: default;
+}
+.mr-pl-bar.is-external.is-airbnb { --mr-tone: #e31c5f; }
+.mr-pl-bar.is-external.is-booking { --mr-tone: #003580; }
+.mr-pl-bar.is-external.is-vrbo { --mr-tone: #245abc; }
+.mr-pl-bar.is-external.is-google { --mr-tone: #188038; }
+.mr-pl-dot.is-external { background: var(--mr-tone-external); }
+
+/* A booking whose room is taken by another stay. */
+.mr-pl-bar.is-conflict {
+    outline: 2px solid var(--mr-danger);
+    outline-offset: 1px;
+}
+
+.mr-pl-bar__conflict {
+    flex: none;
+}
+
+
+.mr-pl-bar__name {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.mr-pl-bar__due {
+    background: #fff;
+    border-radius: 50%;
+    color: var(--mr-danger);
+    flex: none;
+    font-size: .65rem;
+    padding: .15rem;
+}
+
+.mr-pl-bar.is-dragging {
+    opacity: .45;
+}
+
+/* Tooltip and messages */
+
+.mr-pl-tip {
+    background: #1f2130;
+    border-radius: .45rem;
+    box-shadow: 0 6px 20px rgba(20, 20, 40, .25);
+    color: #fff;
+    font-size: .8rem;
+    line-height: 1.4;
+    max-width: 18rem;
+    padding: .6rem .75rem;
+    pointer-events: none;
+    position: fixed;
+    z-index: 1080;
+}
+
+.mr-pl-tip strong {
+    display: block;
+    font-size: .88rem;
+}
+
+.mr-pl-tip .mr-pl-tip__muted {
+    color: rgba(255, 255, 255, .7);
+}
+
+.mr-pl-tip .mr-pl-tip__due {
+    color: #ffb3a8;
+    font-weight: 600;
+}
+
+.mr-pl-toast {
+    background: #1f2130;
+    border-radius: .45rem;
+    bottom: 1.5rem;
+    box-shadow: 0 6px 20px rgba(20, 20, 40, .25);
+    color: #fff;
+    left: 50%;
+    padding: .6rem 1rem;
+    position: fixed;
+    transform: translateX(-50%);
+    z-index: 1080;
+}
+
+.mr-pl-toast.is-error {
+    background: var(--mr-danger);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .mr-pl-bar {
+        transition: filter .12s ease;
+    }
+}
+
+/* Days chosen for a new booking */
+
+.mr-pl-rowbg[data-drop] {
+    cursor: crosshair;
+}
+
+.mr-pl-selection {
+    align-self: stretch;
+    background: rgba(128, 117, 255, .18);
+    border: 2px solid var(--mr-accent);
+    border-radius: .35rem;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.mr-pl-selection.is-taken {
+    background: var(--mr-danger-soft);
+    border-color: var(--mr-danger);
+}
+
+.mr-pl-pick {
+    position: fixed;
+    z-index: 1080;
+}
+
+.mr-pl-pick .btn {
+    box-shadow: 0 6px 20px rgba(20, 20, 40, .25);
+    white-space: nowrap;
+}

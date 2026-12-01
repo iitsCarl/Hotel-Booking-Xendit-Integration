@@ -1,0 +1,479 @@
+/* Panda Multi Resorts - rates screen of the administration. */
+
+.mr-rates {
+    --mr-accent: var(--main-color, #8075ff);
+    --mr-accent-soft: rgba(128, 117, 255, .14);
+    --mr-line: #e7e7ee;
+    --mr-weekend: #f7f7fb;
+    --mr-past: #fafafa;
+    --mr-muted: #8a8d99;
+    --mr-danger: #c0392b;
+    --mr-danger-soft: #fdecea;
+    --mr-warning-soft: #fff4de;
+    --mr-success-soft: #e6f6ee;
+}
+
+/* Calendar */
+
+.mr-calendar-card {
+    overflow: hidden;
+}
+
+.mr-calendar-scroll {
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.mr-calendar {
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: .78rem;
+    user-select: none;
+    min-width: 100%;
+}
+
+.mr-calendar th,
+.mr-calendar td {
+    border-bottom: 1px solid var(--mr-line);
+    border-right: 1px solid var(--mr-line);
+    padding: .3rem .2rem;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.mr-calendar thead th {
+    background: #fff;
+    font-weight: 500;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.mr-calendar .mr-room-col {
+    background: #fff;
+    left: 0;
+    max-width: 13rem;
+    min-width: 11rem;
+    padding: .4rem .75rem;
+    position: sticky;
+    text-align: left;
+    white-space: normal;
+    z-index: 3;
+}
+
+.mr-calendar tbody .mr-room-col,
+.mr-calendar .mr-day {
+    cursor: pointer;
+}
+
+.mr-calendar tbody .mr-room-col:hover,
+.mr-calendar .mr-day:hover {
+    color: var(--mr-accent);
+}
+
+.mr-room-title {
+    display: block;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.mr-room-meta {
+    color: var(--mr-muted);
+    display: block;
+    font-size: .7rem;
+}
+
+.mr-day {
+    min-width: 3.3rem;
+}
+
+.mr-dow {
+    color: var(--mr-muted);
+    display: block;
+    font-size: .68rem;
+    text-transform: capitalize;
+}
+
+.mr-dom {
+    display: block;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.mr-day.is-today .mr-dom {
+    background: var(--mr-accent);
+    border-radius: 1rem;
+    color: #fff;
+    display: inline-block;
+    min-width: 1.6rem;
+}
+
+.mr-cell {
+    background: #fff;
+    cursor: cell;
+    height: 3.6rem;
+    min-width: 3.3rem;
+    position: relative;
+}
+
+.mr-calendar .is-weekend {
+    background: var(--mr-weekend);
+}
+
+.mr-cell.is-past {
+    background: var(--mr-past);
+    color: var(--mr-muted);
+}
+
+.mr-cell.is-today {
+    box-shadow: inset 2px 0 0 var(--mr-accent);
+}
+
+.mr-price {
+    display: block;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.mr-cell.no-rate .mr-price {
+    color: #c3c5cf;
+    font-weight: 400;
+}
+
+.mr-left {
+    color: var(--mr-muted);
+    display: block;
+    font-size: .68rem;
+}
+
+.mr-left.is-reduced {
+    color: #b7791f;
+    font-weight: 600;
+}
+
+.mr-flags {
+    display: flex;
+    gap: .2rem;
+    justify-content: center;
+    min-height: .9rem;
+}
+
+.mr-flag {
+    background: var(--mr-accent-soft);
+    border-radius: .3rem;
+    color: #4b3fd6;
+    font-size: .64rem;
+    font-weight: 600;
+    line-height: .9rem;
+    padding: 0 .25rem;
+}
+
+.mr-flag-no {
+    color: var(--mr-danger);
+    font-size: .7rem;
+}
+
+.mr-cell.is-stop,
+.mr-swatch.is-stop {
+    background: repeating-linear-gradient(135deg, var(--mr-danger-soft), var(--mr-danger-soft) 5px, #fff 5px, #fff 10px);
+}
+
+.mr-cell.is-full,
+.mr-swatch.is-full {
+    background: repeating-linear-gradient(135deg, #eceef3, #eceef3 5px, #f8f9fb 5px, #f8f9fb 10px);
+}
+
+.mr-cell.is-full .mr-left {
+    color: var(--mr-danger);
+    font-weight: 600;
+}
+
+.mr-cell.is-selected {
+    background: var(--mr-accent-soft);
+    box-shadow: inset 0 0 0 1px var(--mr-accent);
+}
+
+.mr-swatch {
+    border: 1px solid var(--mr-line);
+    border-radius: .2rem;
+    display: inline-block;
+    height: .8rem;
+    vertical-align: -2px;
+    width: 1.2rem;
+}
+
+.mr-legend .list-inline-item {
+    margin-right: 1rem;
+}
+
+/* Year strip */
+
+.mr-year {
+    overflow-x: auto;
+}
+
+.mr-year-row {
+    align-items: center;
+    display: flex;
+    min-width: 44rem;
+}
+
+.mr-year-row + .mr-year-row {
+    border-top: 1px solid var(--mr-line);
+}
+
+.mr-year-room {
+    flex: 0 0 11rem;
+    font-weight: 600;
+    overflow: hidden;
+    padding-right: .75rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.mr-year-track {
+    flex: 1 1 auto;
+    height: 2.4rem;
+    position: relative;
+}
+
+.mr-year-head .mr-year-track {
+    height: 1.4rem;
+}
+
+.mr-year-month {
+    color: var(--mr-muted);
+    font-size: .72rem;
+    padding-left: .2rem;
+    position: absolute;
+    top: 0;
+}
+
+.mr-year-grid {
+    border-left: 1px dashed var(--mr-line);
+    bottom: 0;
+    position: absolute;
+    top: 0;
+}
+
+.mr-year-today {
+    border-left: 2px solid var(--mr-danger);
+    bottom: 0;
+    position: absolute;
+    top: 0;
+    z-index: 2;
+}
+
+.mr-bar {
+    background: var(--mr-accent);
+    border: 1px solid #fff;
+    border-radius: .35rem;
+    bottom: .35rem;
+    color: #fff;
+    font-size: .72rem;
+    font-weight: 600;
+    min-width: 4px;
+    overflow: hidden;
+    padding: 0 .2rem;
+    position: absolute;
+    text-align: left;
+    text-overflow: ellipsis;
+    top: .35rem;
+    white-space: nowrap;
+}
+
+.mr-bar:hover,
+.mr-bar:focus-visible {
+    background: #5b4ff0;
+    z-index: 1;
+}
+
+.mr-bar.is-past {
+    background: #b9b5f5;
+}
+
+/* Lists */
+
+.mr-season .card-header {
+    padding: .55rem 1rem;
+}
+
+.mr-season-room {
+    flex: 0 0 14rem;
+    max-width: 14rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.mr-season-price {
+    flex: 0 0 6rem;
+}
+
+.mr-dates {
+    min-width: 12rem;
+}
+
+.mr-chip {
+    font-weight: 500;
+}
+
+.mr-chip-info {
+    background: var(--mr-accent-soft);
+    color: #4b3fd6;
+}
+
+.mr-chip-warning {
+    background: var(--mr-warning-soft);
+    color: #8a5a00;
+}
+
+.mr-chip-danger {
+    background: var(--mr-danger-soft);
+    color: var(--mr-danger);
+}
+
+.mr-chip-success {
+    background: var(--mr-success-soft);
+    color: #1d7a4b;
+}
+
+.mr-rates .mr-season.is-past,
+.mr-rates .mr-dated.is-past {
+    display: none !important;
+}
+
+.mr-rates.mr-show-history .mr-season.is-past,
+.mr-rates.mr-show-history .mr-dated.is-past {
+    display: flex !important;
+    opacity: .6;
+}
+
+.mr-rates.mr-show-history .mr-season.is-past {
+    display: block !important;
+}
+
+.mr-rates:not(.mr-show-history) .mr-past-only,
+.mr-rates.mr-show-history .mr-past-only-note {
+    display: none;
+}
+
+/* Occupancy */
+
+.mr-profile .card-header {
+    padding: .6rem 1rem;
+}
+
+.mr-brackets {
+    display: grid;
+    gap: .35rem;
+}
+
+.mr-bracket {
+    align-items: center;
+    display: grid;
+    gap: .35rem;
+    grid-template-columns: 4rem auto 4rem auto minmax(6rem, 1fr) auto;
+}
+
+/* Side panel */
+
+.mr-panel {
+    width: min(30rem, 100vw);
+}
+
+.mr-section {
+    border: 1px solid var(--mr-line);
+    border-radius: .6rem;
+    margin-bottom: .75rem;
+    padding: .7rem .85rem;
+    transition: border-color .15s, background-color .15s;
+}
+
+.mr-section.is-on {
+    background: rgba(128, 117, 255, .05);
+    border-color: var(--mr-accent);
+}
+
+.mr-section-toggle {
+    margin-bottom: .5rem;
+}
+
+.mr-section:not(.is-on) .mr-section-body {
+    opacity: .72;
+}
+
+.mr-weekdays {
+    display: grid;
+    gap: .35rem;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.mr-weekdays label span {
+    color: var(--mr-muted);
+    display: block;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.mr-weekdays input {
+    padding-left: .3rem;
+    padding-right: .3rem;
+    text-align: center;
+}
+
+.mr-existing-item {
+    align-items: center;
+    border-top: 1px solid var(--mr-line);
+    display: flex;
+    gap: .5rem;
+    padding: .45rem 0;
+}
+
+.mr-rates [aria-busy="true"],
+.is-busy {
+    cursor: progress;
+    opacity: .6;
+}
+
+/* Confirmation message after a reload */
+
+.mr-toast {
+    background: #1f2333;
+    border-radius: .6rem;
+    bottom: 1.5rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .2);
+    color: #fff;
+    opacity: 0;
+    padding: .7rem 1.1rem;
+    position: fixed;
+    right: 1.5rem;
+    transform: translateY(1rem);
+    transition: opacity .3s, transform .3s;
+    z-index: 1080;
+}
+
+.mr-toast.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+@media (max-width: 575.98px) {
+    .mr-calendar .mr-room-col {
+        min-width: 7.5rem;
+    }
+
+    .mr-bracket {
+        grid-template-columns: 3.5rem auto 3.5rem auto minmax(5rem, 1fr) auto;
+    }
+
+    .mr-weekdays {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .mr-season-room {
+        flex-basis: 100%;
+        max-width: none;
+    }
+}

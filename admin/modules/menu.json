@@ -1,0 +1,25 @@
+{
+    "menu": [
+        "[MENU_GROUP_CONTENT]",
+        "page",
+        "article",
+        "slide",
+        "widget",
+        "popup",
+        "menu",
+        "media",
+        "tag",
+        "[MENU_GROUP_COMMUNICATION]",
+        "comment",
+        "message",
+        "form",
+        "email_content",
+        "[MENU_GROUP_CONFIGURATION]",
+        "text",
+        "social",
+        "lang",
+        "location",
+        "currency",
+        "user"
+    ]
+}
