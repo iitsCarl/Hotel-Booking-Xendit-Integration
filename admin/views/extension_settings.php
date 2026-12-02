@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -8,7 +8,7 @@ debug_backtrace() || die('Direct access not permitted');
  * Settings of an extension, drawn from the tabs and fields it declares
  * (ExtensionRegistry::settings()).
  *
- * @var \Pandao\Common\Core\Extensions\SettingsSchema $settingsSchema
+ * @var \DevCarl\Common\Core\Extensions\SettingsSchema $settingsSchema
  * @var array<string,mixed> $settingsValues
  * @var array<string,string> $settingsErrors
  */

@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 /**
  * JSON-LD for the rendered page. Blog articles already carry BlogPosting

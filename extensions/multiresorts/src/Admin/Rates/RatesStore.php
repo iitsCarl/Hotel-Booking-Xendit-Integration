@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Rates;
+namespace DevCarl\Extensions\Multiresorts\Admin\Rates;
 
 use PDO;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * Reads and writes of the rates screen: rate periods, restrictions, closings

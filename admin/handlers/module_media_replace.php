@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Admin\Models\AdminContext;
-use Pandao\Admin\Models\ModuleModel;
-use Pandao\Common\Services\RateLimiter;
+use DevCarl\Admin\Models\AdminContext;
+use DevCarl\Admin\Models\ModuleModel;
+use DevCarl\Common\Services\RateLimiter;
 
 if (!defined('PMS_ROUTED_HANDLER')) {
     http_response_code(404);

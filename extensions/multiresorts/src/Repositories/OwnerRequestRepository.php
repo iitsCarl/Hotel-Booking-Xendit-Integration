@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Repositories;
+namespace DevCarl\Extensions\Multiresorts\Repositories;
 
 use PDO;
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Extensions\Multiresorts\Account\OwnerApplication;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Extensions\Multiresorts\Account\OwnerApplication;
 
 /**
  * Applications of hotel owners (pm_owner_request) and the draft hotel

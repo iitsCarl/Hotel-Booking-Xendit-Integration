@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Reviews;
+namespace DevCarl\Extensions\Multiresorts\Reviews;
 
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * Reviews of the hotels, left by their guests after a stay booked on the

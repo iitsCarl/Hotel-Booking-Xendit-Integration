@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Payments\PaymentMethod;
-use Pandao\Extensions\Multiresorts\Pricing\Activity;
-use Pandao\Extensions\Multiresorts\Pricing\ExtraService;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Pricing\Tax;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentMethod;
+use DevCarl\Extensions\Multiresorts\Pricing\Activity;
+use DevCarl\Extensions\Multiresorts\Pricing\ExtraService;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Pricing\Tax;
 
 /**
  * A booking as the hotel edits it in the administration: the form read and

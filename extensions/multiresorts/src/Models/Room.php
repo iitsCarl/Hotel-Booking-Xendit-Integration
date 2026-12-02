@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Models;
+namespace DevCarl\Extensions\Multiresorts\Models;
 
-use Pandao\Models\Content;
+use DevCarl\Models\Content;
 
 /**
  * Room type of a hotel. Its images are the medias of the room module.

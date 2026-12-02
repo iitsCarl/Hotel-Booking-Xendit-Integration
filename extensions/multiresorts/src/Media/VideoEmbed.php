@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Media;
+namespace DevCarl\Extensions\Multiresorts\Media;
 
 /**
  * Player of a YouTube or Vimeo video, from the address a user pastes: the

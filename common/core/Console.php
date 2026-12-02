@@ -1,21 +1,21 @@
 <?php
 
-namespace Pandao\Common\Core;
+namespace DevCarl\Common\Core;
 
-use Pandao\Common\Core\Extensions\CronRunner;
-use Pandao\Common\Core\Extensions\ExtensionException;
-use Pandao\Common\Core\Extensions\ExtensionManager;
-use Pandao\Common\Services\DemoVisitors;
-use Pandao\Common\Services\Import\Version7Importer;
-use Pandao\Common\Services\OptionStore;
+use DevCarl\Common\Core\Extensions\CronRunner;
+use DevCarl\Common\Core\Extensions\ExtensionException;
+use DevCarl\Common\Core\Extensions\ExtensionManager;
+use DevCarl\Common\Services\DemoVisitors;
+use DevCarl\Common\Services\Import\Version7Importer;
+use DevCarl\Common\Services\OptionStore;
 
 /**
- * Commands of bin/pandao, for deployments and scheduled tasks.
+ * Commands of bin/devcarl, for deployments and scheduled tasks.
  */
 final class Console
 {
     private const HELP = <<<'TXT'
-Usage: php bin/pandao <command> [arguments]
+Usage: php bin/devcarl <command> [arguments]
 
   extension:list               List the extensions and their status
   extension:enable <name>      Install or update an extension, then enable it
@@ -24,8 +24,8 @@ Usage: php bin/pandao <command> [arguments]
   extension:disable <name>     Stop loading an extension (its data is kept)
   cron                         Run the scheduled tasks that are due (every minute)
   demo:reset                   Public demo only: remove what its visitors created (every night)
-  import:v7 <folder>           What a Pandao CMS 7 site installed in a folder holds, for its import
-  import:v7 <folder> --run     Replace the content of this site by that of the Pandao CMS 7 site
+  import:v7 <folder>           What a DevCarl CMS 7 site installed in a folder holds, for its import
+  import:v7 <folder> --run     Replace the content of this site by that of the DevCarl CMS 7 site
 
 TXT;
 
@@ -163,13 +163,13 @@ TXT;
     }
 
     /**
-     * Import of a Pandao CMS 7 site installed in a folder: what it holds, then, with --run, every step of the
+     * Import of a DevCarl CMS 7 site installed in a folder: what it holds, then, with --run, every step of the
      * import. Refused on a public demo.
      */
     private function importVersion7(string $path, bool $run): int
     {
         if ($path === '' || $path === '--run') {
-            fwrite($this->err, "Missing folder of the Pandao CMS 7 site.\n");
+            fwrite($this->err, "Missing folder of the DevCarl CMS 7 site.\n");
             return 1;
         }
         if (!$this->db instanceof \PDO || (defined('PMS_DEMO') && PMS_DEMO == 1)) {

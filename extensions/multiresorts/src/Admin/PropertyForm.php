@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
-use Pandao\Admin\Controllers\FormController;
-use Pandao\Admin\Models\AdminContext;
-use Pandao\Extensions\Multiresorts\Edition;
+use DevCarl\Admin\Controllers\FormController;
+use DevCarl\Admin\Models\AdminContext;
+use DevCarl\Extensions\Multiresorts\Edition;
 
 /**
  * The form of a module whose items belong to a property (room, offer, service, tax…). In Multi Resorts, the form
- * of Pandao CMS as it is. In Panda Resort, the field of the property is hidden and holds the property, the owners
+ * of DevCarl CMS as it is. In Panda Resort, the field of the property is hidden and holds the property, the owners
  * are not offered (one property has none), and the form of the property loses the fields of several properties
  * (SingleProperty).
  */

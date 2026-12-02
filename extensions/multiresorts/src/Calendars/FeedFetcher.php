@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
 /**
  * Downloads the feed of a platform from the address typed by the hotel.

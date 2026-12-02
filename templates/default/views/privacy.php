@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Core\Extensions\Hooks;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Core\Extensions\Hooks;
+use DevCarl\Common\Utils\UrlUtils;
 
 //-----------------------------------
 // Privacy policy: the text of the page, then the processing of the loaded

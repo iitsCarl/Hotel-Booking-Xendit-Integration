@@ -1,18 +1,18 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts;
+namespace DevCarl\Extensions\Multiresorts;
 
-use Pandao\Common\Utils\FileUtils;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Core\Services\AssetsManager;
-use Pandao\Extensions\Multiresorts\Currency\ExchangeRateStore;
-use Pandao\Extensions\Multiresorts\Currency\ExchangeRates;
-use Pandao\Extensions\Multiresorts\Models\Facility;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Reviews\ReviewRules;
-use Pandao\Services\SiteContext;
+use DevCarl\Common\Utils\FileUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Core\Services\AssetsManager;
+use DevCarl\Extensions\Multiresorts\Currency\ExchangeRateStore;
+use DevCarl\Extensions\Multiresorts\Currency\ExchangeRates;
+use DevCarl\Extensions\Multiresorts\Models\Facility;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Reviews\ReviewRules;
+use DevCarl\Services\SiteContext;
 
 /**
  * Small helpers shared by the front views. Every method returns escaped HTML
@@ -342,7 +342,7 @@ final class ViewHelper
     /**
      * Whether one of the activities of a page may be booked alone.
      *
-     * @param array<int,\Pandao\Extensions\Multiresorts\Models\HotelActivity> $activities
+     * @param array<int,\DevCarl\Extensions\Multiresorts\Models\HotelActivity> $activities
      */
     public static function anyStandalone(array $activities): bool
     {
@@ -415,7 +415,7 @@ final class ViewHelper
             '<a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">' . HtmlUtils::escape(self::text('MR_RECAPTCHA_TERMS', 'terms of service')) . '</a>'
         );
 
-        return '<input type="hidden" name="' . \Pandao\Extensions\Multiresorts\Booking\BookingRecaptcha::FIELD . '" value="">'
+        return '<input type="hidden" name="' . \DevCarl\Extensions\Multiresorts\Booking\BookingRecaptcha::FIELD . '" value="">'
             . '<p class="mr-recaptcha-notice">' . $notice . '</p>';
     }
 }

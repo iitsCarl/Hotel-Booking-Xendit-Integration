@@ -10,9 +10,9 @@ $listDeleteMessage = $listTrashEnabled
     );
 $moduleListingJs = PMS_ADMIN_FOLDER . '/assets/js/module-listing.js';
 ?>
-<script defer src="<?php echo \Pandao\Common\Utils\HtmlUtils::url(DOCBASE . $moduleListingJs . '?v=' . (int) @filemtime(SYSBASE . $moduleListingJs)); ?>"></script>
+<script defer src="<?php echo \DevCarl\Common\Utils\HtmlUtils::url(DOCBASE . $moduleListingJs . '?v=' . (int) @filemtime(SYSBASE . $moduleListingJs)); ?>"></script>
 <script>
-    window.PandaoAdminList = Object.freeze({
+    window.DevCarlAdminList = Object.freeze({
         module: <?php echo json_encode(MODULE, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,
         deleteMessage: <?php echo json_encode($listDeleteMessage, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
     });
@@ -20,7 +20,7 @@ $moduleListingJs = PMS_ADMIN_FOLDER . '/assets/js/module-listing.js';
     $(function(){
         'use strict';
 
-        const listConfig = window.PandaoAdminList;
+        const listConfig = window.DevCarlAdminList;
 
         $('select.select-url').on('change', function(){
             if ($(this).val() !== '') {
@@ -122,7 +122,7 @@ if(RANKING){ ?>
     <script>
         $(function(){
             'use strict';
-            const listConfig = window.PandaoAdminList;
+            const listConfig = window.DevCarlAdminList;
             <?php
             if($_SESSION['user']['type'] == "administrator"){ ?>
                 $('#listing_base').tableDnD({

@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Pricing;
+namespace DevCarl\Extensions\Multiresorts\Pricing;
 
 /**
  * Service added to a stay (breakfast, cleaning, towels, pet, parking…). Its

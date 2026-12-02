@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Core\Services\AssetsManager;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Core\Services\AssetsManager;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 AssetsManager::addCss(DOCBASE . 'assets/vendor/owl-carousel/owl.carousel-2.3.4.min.css');
 AssetsManager::addCss(DOCBASE . 'assets/vendor/owl-carousel/owl.theme.default-2.3.4.min.css');

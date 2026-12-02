@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Payments;
+namespace DevCarl\Extensions\Multiresorts\Payments;
 
 /**
  * Ways a guest pays a booking.
@@ -32,7 +32,7 @@ final class PaymentMethod
 
     /**
      * Add a way to pay online brought by a module outside the extension (in
-     * Pandao Booking, the payment pages of WooCommerce): it is then offered,
+     * DevCarl Booking, the payment pages of WooCommerce): it is then offered,
      * held and reminded as Stripe and PayPal are.
      */
     public static function add(string $method): void

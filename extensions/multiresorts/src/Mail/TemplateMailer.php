@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Mail;
+namespace DevCarl\Extensions\Multiresorts\Mail;
 
 use PDO;
-use Pandao\Common\Utils\MailUtils;
+use DevCarl\Common\Utils\MailUtils;
 
 /**
  * E-mail from a template of pm_email_content, in a language (else in the

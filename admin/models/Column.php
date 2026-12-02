@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 /**
  * Class of the columns displayed in the listing of a module

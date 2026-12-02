@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Maps;
+namespace DevCarl\Extensions\Multiresorts\Maps;
 
 /**
  * Pins of the hotels on a map: which hotels are placed, and what their pin

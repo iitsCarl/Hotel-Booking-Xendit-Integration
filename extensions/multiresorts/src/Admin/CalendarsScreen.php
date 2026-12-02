@@ -1,19 +1,19 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Booking\RoomUnits;
-use Pandao\Extensions\Multiresorts\Calendars\CalendarImporter;
-use Pandao\Extensions\Multiresorts\Calendars\CalendarInput;
-use Pandao\Extensions\Multiresorts\Controllers\CalendarFeed;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\CalendarRepository;
-use Pandao\Extensions\Multiresorts\Repositories\PlanningRepository;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Booking\RoomUnits;
+use DevCarl\Extensions\Multiresorts\Calendars\CalendarImporter;
+use DevCarl\Extensions\Multiresorts\Calendars\CalendarInput;
+use DevCarl\Extensions\Multiresorts\Controllers\CalendarFeed;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\CalendarRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\PlanningRepository;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * Calendars of a hotel shared with the platforms (module=hotel&view=calendars):

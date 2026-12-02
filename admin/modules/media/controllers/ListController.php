@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Admin\Modules\Media\Controllers;
+namespace DevCarl\Admin\Modules\Media\Controllers;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
 
 class ListController extends ModuleController
 {

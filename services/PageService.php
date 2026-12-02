@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Models\Page;
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Models\Page;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\DbUtils;
 use PDO;
 
 class PageService

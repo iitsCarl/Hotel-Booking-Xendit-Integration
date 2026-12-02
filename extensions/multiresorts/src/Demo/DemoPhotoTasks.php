@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Demo;
+namespace DevCarl\Extensions\Multiresorts\Demo;
 
 use PDO;
 
 /**
- * Scheduled task (php bin/pandao cron, every minute): the photos of the demo
+ * Scheduled task (php bin/devcarl cron, every minute): the photos of the demo
  * content, copied as they are when the extension was enabled, written at the
  * sizes of their module with their WebP copies, a few at each run. The site
  * shows them from the start, heavier until then. Nothing to do once the queue

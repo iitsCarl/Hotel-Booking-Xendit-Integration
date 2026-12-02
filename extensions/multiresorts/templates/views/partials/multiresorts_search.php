@@ -1,10 +1,10 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Booking\SearchRequest;
-use Pandao\Extensions\Multiresorts\Controllers\HotelsController;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\SearchRequest;
+use DevCarl\Extensions\Multiresorts\Controllers\HotelsController;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 

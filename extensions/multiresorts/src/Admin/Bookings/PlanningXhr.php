@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Bookings;
+namespace DevCarl\Extensions\Multiresorts\Admin\Bookings;
 
-use Pandao\Admin\Models\AdminContext;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Repositories\PlanningRepository;
+use DevCarl\Admin\Models\AdminContext;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Repositories\PlanningRepository;
 
 /**
  * Moves of the planning (POST /{admin}/xhr/mr_planning, JSON body): a room

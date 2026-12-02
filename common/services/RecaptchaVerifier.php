@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Common\Services;
+namespace DevCarl\Common\Services;
 
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 class RecaptchaVerifier
 {
@@ -47,7 +47,7 @@ class RecaptchaVerifier
             CURLOPT_TIMEOUT => 5,
             CURLOPT_FOLLOWLOCATION => false,
             CURLOPT_HTTPHEADER => ['Content-Type: application/x-www-form-urlencoded'],
-            CURLOPT_USERAGENT => 'PandaoCMS-reCAPTCHA/1.0'
+            CURLOPT_USERAGENT => 'DevCarlCMS-reCAPTCHA/1.0'
         ];
         if (defined('CURLOPT_PROTOCOLS') && defined('CURLPROTO_HTTPS')) {
             $options[CURLOPT_PROTOCOLS] = CURLPROTO_HTTPS;

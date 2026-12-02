@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Extensions\Multiresorts\Payments\PaymentService;
-use Pandao\Extensions\Multiresorts\Payments\StripeGateway;
-use Pandao\Extensions\Multiresorts\Payments\XenditGateway;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentService;
+use DevCarl\Extensions\Multiresorts\Payments\StripeGateway;
+use DevCarl\Extensions\Multiresorts\Payments\XenditGateway;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * Notifications of the payment providers (system routes, without session nor

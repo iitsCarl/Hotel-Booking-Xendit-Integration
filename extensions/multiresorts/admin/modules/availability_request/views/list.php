@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Booking\AvailabilityRequests;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\AvailabilityRequests;
 
 debug_backtrace() || die('Direct access not permitted');
 

@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\Activity;
+use DevCarl\Extensions\Multiresorts\Pricing\Activity;
 
 /**
  * Activities chosen for a stay: the session of each, its price for the

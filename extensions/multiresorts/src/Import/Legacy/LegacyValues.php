@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Import\Legacy;
+namespace DevCarl\Extensions\Multiresorts\Import\Legacy;
 
-use Pandao\Extensions\Multiresorts\IconCatalog;
+use DevCarl\Extensions\Multiresorts\IconCatalog;
 
 /**
  * Values of the legacy Panda Multi Resorts and Panda Resort converted to

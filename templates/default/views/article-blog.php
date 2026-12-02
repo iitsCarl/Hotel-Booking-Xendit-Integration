@@ -1,10 +1,10 @@
 <?php
 
-use Pandao\Core\Services\AssetsManager;
-use Pandao\Common\Utils\DateUtils;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Core\Services\AssetsManager;
+use DevCarl\Common\Utils\DateUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 //-----------------------------------
 // CSS / JS used in this model

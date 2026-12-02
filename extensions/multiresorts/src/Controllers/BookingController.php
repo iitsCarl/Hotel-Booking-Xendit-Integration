@@ -1,41 +1,41 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Common\Models\UsersModel;
-use Pandao\Common\Services\AuthHandler;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\DemoVisitors;
-use Pandao\Common\Services\RateLimiter;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Controllers\PageController;
-use Pandao\Extensions\Multiresorts\Booking\GuestCancellation;
-use Pandao\Extensions\Multiresorts\Booking\BookingRecaptcha;
-use Pandao\Extensions\Multiresorts\Booking\BookingMailer;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Booking\BookingService;
-use Pandao\Extensions\Multiresorts\Booking\Cart;
-use Pandao\Extensions\Multiresorts\Booking\CartQuote;
-use Pandao\Extensions\Multiresorts\Booking\CheckoutView;
-use Pandao\Extensions\Multiresorts\Booking\CustomerDetails;
-use Pandao\Extensions\Multiresorts\Booking\SearchRequest;
-use Pandao\Extensions\Multiresorts\Booking\SelectionInput;
-use Pandao\Extensions\Multiresorts\Booking\SelectionService;
-use Pandao\Extensions\Multiresorts\Payments\PaymentException;
-use Pandao\Extensions\Multiresorts\Payments\PaymentMethod;
-use Pandao\Extensions\Multiresorts\Payments\PaymentRedirect;
-use Pandao\Extensions\Multiresorts\Payments\PaymentService;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\AccountRepository;
-use Pandao\Extensions\Multiresorts\Repositories\ActivityRepository;
-use Pandao\Extensions\Multiresorts\Repositories\PricingRepository;
-use Pandao\Extensions\Multiresorts\Repositories\BookingRepository;
-use Pandao\Extensions\Multiresorts\Repositories\CatalogRepository;
-use Pandao\Extensions\Multiresorts\Repositories\ReviewRepository;
-use Pandao\Extensions\Multiresorts\Reviews\ReviewMailer;
-use Pandao\Extensions\Multiresorts\Reviews\ReviewRules;
-use Pandao\Extensions\Multiresorts\Settings;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Models\UsersModel;
+use DevCarl\Common\Services\AuthHandler;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\DemoVisitors;
+use DevCarl\Common\Services\RateLimiter;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Controllers\PageController;
+use DevCarl\Extensions\Multiresorts\Booking\GuestCancellation;
+use DevCarl\Extensions\Multiresorts\Booking\BookingRecaptcha;
+use DevCarl\Extensions\Multiresorts\Booking\BookingMailer;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Booking\BookingService;
+use DevCarl\Extensions\Multiresorts\Booking\Cart;
+use DevCarl\Extensions\Multiresorts\Booking\CartQuote;
+use DevCarl\Extensions\Multiresorts\Booking\CheckoutView;
+use DevCarl\Extensions\Multiresorts\Booking\CustomerDetails;
+use DevCarl\Extensions\Multiresorts\Booking\SearchRequest;
+use DevCarl\Extensions\Multiresorts\Booking\SelectionInput;
+use DevCarl\Extensions\Multiresorts\Booking\SelectionService;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentException;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentMethod;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentRedirect;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentService;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\AccountRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\ActivityRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\PricingRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\BookingRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\CatalogRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\ReviewRepository;
+use DevCarl\Extensions\Multiresorts\Reviews\ReviewMailer;
+use DevCarl\Extensions\Multiresorts\Reviews\ReviewRules;
+use DevCarl\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
  * Booking page (page model multiresorts_booking): the rooms chosen, the guest
@@ -57,7 +57,7 @@ final class BookingController extends PageController
     private const REVIEW_KEY = 'mr_booking_review';
     /** Attempts of an address on the reviews: unknown bookings and reviews saved. */
     private const REVIEW_RATE = 'booking-review';
-    /** Page model of the "My account" page of Pandao CMS. */
+    /** Page model of the "My account" page of DevCarl CMS. */
     private const ACCOUNT_PAGE_MODEL = 'signup';
     /** Origin of the page of a booking opened from the bookings of My account (?from=account). */
     public const FROM_ACCOUNT = 'account';

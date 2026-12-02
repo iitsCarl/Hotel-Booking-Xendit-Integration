@@ -1,15 +1,15 @@
 <?php
 
-namespace Pandao\Common\Core\Extensions;
+namespace DevCarl\Common\Core\Extensions;
 
-use Pandao\Common\Core\Version;
+use DevCarl\Common\Core\Version;
 
 /**
  * Validated description of an extension, read from extensions/{name}/extension.json.
  *
  * The directory name is the extension identifier. Its classes live under
- * extensions/{name}/src/ in the namespace Pandao\Extensions\{StudlyName}\ and
- * its entry point is the class Pandao\Extensions\{StudlyName}\Extension.
+ * extensions/{name}/src/ in the namespace DevCarl\Extensions\{StudlyName}\ and
+ * its entry point is the class DevCarl\Extensions\{StudlyName}\Extension.
  */
 final class ExtensionManifest
 {
@@ -26,7 +26,7 @@ final class ExtensionManifest
     public $version;
     /** @var string Absolute directory, with a trailing slash. */
     public $path;
-    /** @var array<string,string> Platform ("pandao" or "php") => version constraint. */
+    /** @var array<string,string> Platform ("devcarl" or "php") => version constraint. */
     public $requires;
     /**
      * Section of the extension in the administration menu: its title (plain
@@ -47,7 +47,7 @@ final class ExtensionManifest
     public const ICON_PATTERN = '/^[a-z0-9]+(?:-[a-z0-9]+)*$/';
     public const MENU_ENTRY_PATTERN = '/^(?:[a-z][a-z0-9_]*|\[[A-Z0-9_]+\])$/';
 
-    private const PLATFORMS = ['pandao', 'php'];
+    private const PLATFORMS = ['devcarl', 'php'];
 
     private function __construct(string $name, string $title, string $description, string $version, string $path, array $requires, array $admin, bool $multilingual)
     {
@@ -152,7 +152,7 @@ final class ExtensionManifest
      */
     public function unmetRequirements(string $coreVersion = Version::CORE, string $phpVersion = PHP_VERSION): array
     {
-        $installed = ['pandao' => $coreVersion, 'php' => $phpVersion];
+        $installed = ['devcarl' => $coreVersion, 'php' => $phpVersion];
         $unmet = [];
         foreach ($this->requires as $platform => $constraint) {
             if (!VersionConstraint::satisfies($installed[$platform], $constraint)) {
@@ -164,7 +164,7 @@ final class ExtensionManifest
     }
 
     /**
-     * Namespace prefix relative to "Pandao\", as expected by the autoloader.
+     * Namespace prefix relative to "DevCarl\", as expected by the autoloader.
      */
     public function namespacePrefix(): string
     {
@@ -173,7 +173,7 @@ final class ExtensionManifest
 
     public function className(): string
     {
-        return 'Pandao\\' . $this->namespacePrefix() . 'Extension';
+        return 'DevCarl\\' . $this->namespacePrefix() . 'Extension';
     }
 
     public function sourcePath(): string

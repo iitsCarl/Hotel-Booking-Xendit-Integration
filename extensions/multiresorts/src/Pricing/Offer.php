@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Pricing;
+namespace DevCarl\Extensions\Multiresorts\Pricing;
 
 /**
  * Price of a stay in a room for one rate plan. Amounts are in cents; the room

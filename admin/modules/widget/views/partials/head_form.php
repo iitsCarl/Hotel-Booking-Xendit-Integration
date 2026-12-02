@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Services\WidgetCatalog;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Services\WidgetCatalog;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -39,6 +39,6 @@ $jsonFlags = JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT
 $widgetFormScript = PMS_ADMIN_FOLDER . '/modules/widget/assets/js/form.js';
 ?>
 <script>
-    window.PandaoWidgetAdmin = <?php echo json_encode($widgetAdminConfig, $jsonFlags) ?: '{}'; ?>;
+    window.DevCarlWidgetAdmin = <?php echo json_encode($widgetAdminConfig, $jsonFlags) ?: '{}'; ?>;
 </script>
 <script defer src="<?php echo HtmlUtils::url(DOCBASE . $widgetFormScript . '?v=' . (int) @filemtime(SYSBASE . $widgetFormScript)); ?>"></script>

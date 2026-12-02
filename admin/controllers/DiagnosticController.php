@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Admin\Controllers;
+namespace DevCarl\Admin\Controllers;
 
-use Pandao\Admin\Services\DiagnosticService;
-use Pandao\Common\Core\Extensions\CronFallback;
-use Pandao\Common\Core\Extensions\CronRunner;
-use Pandao\Common\Core\Extensions\ExtensionManager;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\OptionStore;
-use Pandao\Common\Utils\DateUtils;
+use DevCarl\Admin\Services\DiagnosticService;
+use DevCarl\Common\Core\Extensions\CronFallback;
+use DevCarl\Common\Core\Extensions\CronRunner;
+use DevCarl\Common\Core\Extensions\ExtensionManager;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\OptionStore;
+use DevCarl\Common\Utils\DateUtils;
 
 /**
  * Diagnostic of the site, for the administrators: the synchronisation (the
@@ -72,7 +72,7 @@ class DiagnosticController extends Controller
     }
 
     /**
-     * Run every automatic task now, under the lock of "bin/pandao cron".
+     * Run every automatic task now, under the lock of "bin/devcarl cron".
      */
     private function runTasks(): void
     {

@@ -12,8 +12,8 @@ if (preg_match('~/(?:' . preg_quote(PMS_ADMIN_FOLDER, '~') . ')(?:/.*)?$~i', $re
 
 require_once '../common/core/Autoloader.php';
 
-use Pandao\Common\Core\Bootstrap;
-use Pandao\Core\Router;
+use DevCarl\Common\Core\Bootstrap;
+use DevCarl\Core\Router;
 
 define('ADMIN', false);
 

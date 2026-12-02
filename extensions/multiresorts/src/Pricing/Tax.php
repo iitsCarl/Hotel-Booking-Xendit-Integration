@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Pricing;
+namespace DevCarl\Extensions\Multiresorts\Pricing;
 
 /**
  * Tax or mandatory fee of a hotel.

@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Models\Hotel;
-use Pandao\Extensions\Multiresorts\Payments\PaymentConfig;
-use Pandao\Extensions\Multiresorts\Payments\PaymentMethod;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\BookingRepository;
-use Pandao\Extensions\Multiresorts\Repositories\PricingRepository;
+use DevCarl\Extensions\Multiresorts\Models\Hotel;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentConfig;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentMethod;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\BookingRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\PricingRepository;
 
 /**
  * Turns a booking cart into a booking. Prices and availability are computed

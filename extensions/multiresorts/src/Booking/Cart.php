@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * Rooms chosen by a visitor before booking, kept in the session: one hotel,

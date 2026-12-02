@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
 /**
  * A calendar feed that cannot be used: unreachable, refused, truncated or not

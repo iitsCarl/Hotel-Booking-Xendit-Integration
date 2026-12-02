@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Pricing;
+namespace DevCarl\Extensions\Multiresorts\Pricing;
 
 /**
  * Result of a search for one room type: whether it can host the stay and the

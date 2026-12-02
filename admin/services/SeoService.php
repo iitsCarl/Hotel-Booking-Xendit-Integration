@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Admin\Services;
+namespace DevCarl\Admin\Services;
 
 use PDO;
 

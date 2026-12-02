@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
 /**
  * Platforms a room calendar is connected to, recognised from the address of

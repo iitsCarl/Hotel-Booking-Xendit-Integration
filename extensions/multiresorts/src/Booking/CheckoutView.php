@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\ActivityRepository;
-use Pandao\Extensions\Multiresorts\Repositories\CatalogRepository;
-use Pandao\Extensions\Multiresorts\Repositories\PricingRepository;
-use Pandao\Extensions\Multiresorts\Settings;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\ActivityRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\CatalogRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\PricingRepository;
+use DevCarl\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
  * Values of the booking form: the rooms chosen and their current prices, the

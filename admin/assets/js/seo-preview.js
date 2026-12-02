@@ -69,11 +69,11 @@
         const sequence = ++requestSequence;
         const body = new FormData();
         body.set('module', moduleName);
-        body.set('csrf_token', window.PandaoAdmin?.csrfToken || '');
+        body.set('csrf_token', window.DevCarlAdmin?.csrfToken || '');
         body.set('item_id', preview.dataset.itemId || '0');
         body.set('language_id', language);
         Object.entries(values(language)).forEach(([name, value]) => body.set(name, value));
-        fetch((window.PandaoAdmin?.baseUrl || '') + '/xhr/seo_check', {
+        fetch((window.DevCarlAdmin?.baseUrl || '') + '/xhr/seo_check', {
             method: 'POST', credentials: 'same-origin', body,
             headers: {'X-Requested-With': 'XMLHttpRequest'}
         }).then(response => response.json().then(data => {

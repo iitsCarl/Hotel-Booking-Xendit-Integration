@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * Reads the events of an iCalendar feed (RFC 5545) as nights taken.

@@ -225,22 +225,22 @@ const editorConfig = {
 // Initialisation sur tes textareas (identique à ta base)
 $(function(){
   'use strict';
-  window.PandaoEditors = window.PandaoEditors instanceof Map ? window.PandaoEditors : new Map();
+  window.DevCarlEditors = window.DevCarlEditors instanceof Map ? window.DevCarlEditors : new Map();
   if($('textarea[data-editor="1"]').length){
     $('textarea[data-editor="1"]').each(function(index, elm){
 
       ClassicEditor.create(document.querySelector('#'+elm.id), editorConfig)
       .then(editor => {
-        window.PandaoEditors.set(elm.id, editor);
+        window.DevCarlEditors.set(elm.id, editor);
 
-        if (window.PandaoMediaLibrary) {
+        if (window.DevCarlMediaLibrary) {
           const button = document.createElement('button');
           button.type = 'button';
           button.className = 'ck ck-button';
-          button.textContent = window.PandaoAdmin.messages.mediaLibraryTitle;
-          button.title = window.PandaoAdmin.messages.mediaLibraryTitle;
+          button.textContent = window.DevCarlAdmin.messages.mediaLibraryTitle;
+          button.title = window.DevCarlAdmin.messages.mediaLibraryTitle;
           button.addEventListener('click', () => {
-            window.PandaoMediaLibrary.open({ type: 'all' }).then(media => {
+            window.DevCarlMediaLibrary.open({ type: 'all' }).then(media => {
               if (media && media.url) {
                 if (media.type === 'image') {
                   editor.execute('insertImage', { source: media.optimized_url || media.url });
@@ -265,14 +265,14 @@ $(function(){
               const file = await loader.file;
               const data = new FormData();
               data.append('upload', file);
-              data.append('csrf_token', window.PandaoAdmin.csrfToken);
-              data.append('module', window.PandaoAdmin.module);
+              data.append('csrf_token', window.DevCarlAdmin.csrfToken);
+              data.append('module', window.DevCarlAdmin.module);
 
-              const response = await fetch(window.PandaoAdmin.baseUrl + '/xhr/uploader', {
+              const response = await fetch(window.DevCarlAdmin.baseUrl + '/xhr/uploader', {
                 method: 'POST',
                 body: data,
                 headers: {
-                  'X-CSRF-Token': window.PandaoAdmin.csrfToken,
+                  'X-CSRF-Token': window.DevCarlAdmin.csrfToken,
                   'X-Requested-With': 'XMLHttpRequest'
                 }
               });
@@ -316,14 +316,14 @@ $(function(){
           const deletedImages = [...previousImages].filter(src => !currentImages.has(src));
 
           deletedImages.forEach(src => {
-            fetch(window.PandaoAdmin.baseUrl + '/xhr/remover', {
+            fetch(window.DevCarlAdmin.baseUrl + '/xhr/remover', {
               method: 'POST',
               headers: {
                 'Content-Type': 'application/json',
                 'X-Requested-With': 'XMLHttpRequest',
-                'X-CSRF-Token': window.PandaoAdmin.csrfToken
+                'X-CSRF-Token': window.DevCarlAdmin.csrfToken
               },
-              body: JSON.stringify({ filePath: src, module: window.PandaoAdmin.module })
+              body: JSON.stringify({ filePath: src, module: window.DevCarlAdmin.module })
             })
             .then(r => r.json())
             .then(result => {

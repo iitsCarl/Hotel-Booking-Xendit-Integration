@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Services\BrandingService;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Services\BrandingService;
 
 debug_backtrace() || die ('Direct access not permitted');
 $branding = BrandingService::current();

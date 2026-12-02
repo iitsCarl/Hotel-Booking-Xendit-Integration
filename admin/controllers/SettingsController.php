@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Admin\Controllers;
+namespace DevCarl\Admin\Controllers;
 
-use Pandao\Admin\Models\SettingsModel;
-use Pandao\Admin\Models\DTO\SettingsFormData;
-use Pandao\Admin\Services\SettingsValidator;
-use Pandao\Common\Services\BrandingService;
-use Pandao\Common\Services\Csrf;
+use DevCarl\Admin\Models\SettingsModel;
+use DevCarl\Admin\Models\DTO\SettingsFormData;
+use DevCarl\Admin\Services\SettingsValidator;
+use DevCarl\Common\Services\BrandingService;
+use DevCarl\Common\Services\Csrf;
 
 class SettingsController extends Controller
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
 class Module
 {

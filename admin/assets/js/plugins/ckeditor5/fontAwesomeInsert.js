@@ -182,7 +182,7 @@ class FontAwesomeGridView extends View {
         i.setAttribute('aria-hidden', 'true');
         // Anti-"carrés" : force la police des icônes dans l’UI de CK
         i.style.cssText = `
-          font-family: "Pandao Icons",Arial,Helvetica,sans-serif;
+          font-family: "DevCarl Icons",Arial,Helvetica,sans-serif;
           font-weight: normal;
           font-style: normal;
           -webkit-font-smoothing: antialiased;

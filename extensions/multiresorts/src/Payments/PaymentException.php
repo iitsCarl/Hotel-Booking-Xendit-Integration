@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Payments;
+namespace DevCarl\Extensions\Multiresorts\Payments;
 
 /**
  * A payment provider could not be reached or refused a call. The message is

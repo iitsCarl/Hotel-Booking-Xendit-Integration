@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\Offer;
-use Pandao\Extensions\Multiresorts\Pricing\RoomQuote;
+use DevCarl\Extensions\Multiresorts\Pricing\Offer;
+use DevCarl\Extensions\Multiresorts\Pricing\RoomQuote;
 
 /**
  * Line of a priced cart: the room chosen, its current offer, or the reason

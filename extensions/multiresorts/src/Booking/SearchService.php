@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\PriceCalculator;
-use Pandao\Extensions\Multiresorts\Pricing\RoomQuote;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\PricingRepository;
+use DevCarl\Extensions\Multiresorts\Pricing\PriceCalculator;
+use DevCarl\Extensions\Multiresorts\Pricing\RoomQuote;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\PricingRepository;
 
 /**
  * Prices stays in the rooms of a hotel from the rules stored in the

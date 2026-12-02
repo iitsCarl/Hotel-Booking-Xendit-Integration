@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Repositories;
+namespace DevCarl\Extensions\Multiresorts\Repositories;
 
 use PDO;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
 
 /**
  * Calendars shared with the platforms (pm_room_calendar), the events read

@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Utils;
+namespace DevCarl\Common\Utils;
 
 /**
  * Class DateUtils

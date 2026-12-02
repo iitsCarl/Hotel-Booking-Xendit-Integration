@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Models;
+namespace DevCarl\Models;
 
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\DbUtils;
 
 class Location
 {

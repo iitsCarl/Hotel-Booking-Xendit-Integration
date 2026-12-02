@@ -1,9 +1,9 @@
 <?php
 //-----------------------------------
 // CSS / JS used in this model
-use Pandao\Core\Services\AssetsManager;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Core\Services\AssetsManager;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 AssetsManager::addCss(DOCBASE . 'assets/js/plugins/lazyloader/lazyloader.css');
 AssetsManager::addJs(DOCBASE . 'assets/js/plugins/lazyloader/lazyloader.js');

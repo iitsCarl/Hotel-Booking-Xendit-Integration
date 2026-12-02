@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Setup\Controllers;
+namespace DevCarl\Setup\Controllers;
 
-use Pandao\Common\Services\Csrf;
-use Pandao\Admin\Controllers\Controller;
-use Pandao\Common\Core\Extensions\BundledExtensions;
-use Pandao\Common\Core\Database;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Admin\Controllers\Controller;
+use DevCarl\Common\Core\Extensions\BundledExtensions;
+use DevCarl\Common\Core\Database;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 class SetupController extends Controller
 {
@@ -66,10 +66,10 @@ class SetupController extends Controller
 
         if ($this->pms_db !== false && DbUtils::dbTablePrefixExists($this->pms_db, "pm_")) {
             $this->installed = true;
-            $_SESSION['msg_notice'][] = "It seems that Pandao CMS is already installed.<br>Remove your former tables from your database to make a fresh install.";
+            $_SESSION['msg_notice'][] = "It seems that DevCarl CMS is already installed.<br>Remove your former tables from your database to make a fresh install.";
         }
         if ($this->pms_db === false && file_exists($this->config_file)) {
-            $_SESSION['msg_notice'][] = "It seems that a configuration file exists, but Pandao CMS is unable to connect to the database using settings in the file config/config.php. You can retry to make an installation here.";
+            $_SESSION['msg_notice'][] = "It seems that a configuration file exists, but DevCarl CMS is unable to connect to the database using settings in the file config/config.php. You can retry to make an installation here.";
         }
 
         // Handle installation form

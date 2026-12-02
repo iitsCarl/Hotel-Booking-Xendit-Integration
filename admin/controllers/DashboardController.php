@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Admin\Controllers;
+namespace DevCarl\Admin\Controllers;
 
-use Pandao\Admin\Services\DashboardService;
-use Pandao\Admin\Services\DiagnosticService;
-use Pandao\Common\Core\Extensions\ExtensionManager;
-use Pandao\Common\Core\Extensions\TaskHealth;
+use DevCarl\Admin\Services\DashboardService;
+use DevCarl\Admin\Services\DiagnosticService;
+use DevCarl\Common\Core\Extensions\ExtensionManager;
+use DevCarl\Common\Core\Extensions\TaskHealth;
 
 class DashboardController extends Controller
 {

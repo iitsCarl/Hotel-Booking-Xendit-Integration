@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Widgets;
+namespace DevCarl\Extensions\Multiresorts\Widgets;
 
 /**
  * Items of a featured block of the home page: those marked "Home" in the

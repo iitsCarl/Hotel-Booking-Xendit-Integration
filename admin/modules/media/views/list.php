@@ -3,7 +3,7 @@ $jsonFlags = JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_
 ?>
 
 <script>
-window.PandaoAdmin = Object.freeze({
+window.DevCarlAdmin = Object.freeze({
     baseUrl: <?php echo json_encode(DOCBASE . PMS_ADMIN_FOLDER, $jsonFlags); ?>,
     csrfToken: <?php echo json_encode($csrf_token, $jsonFlags); ?>,
     module: 'media',

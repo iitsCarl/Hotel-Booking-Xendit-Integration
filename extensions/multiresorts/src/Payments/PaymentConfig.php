@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Payments;
+namespace DevCarl\Extensions\Multiresorts\Payments;
 
 /**
  * Payment settings in force for a hotel: those of the site (extension

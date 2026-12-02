@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Account;
+namespace DevCarl\Extensions\Multiresorts\Account;
 
 /**
  * What the extension keeps for a customer account that its owner deletes
- * (hook account.deleting of Pandao CMS): the details of the customer area
+ * (hook account.deleting of DevCarl CMS): the details of the customer area
  * and the applications of owner are erased; the bookings and the requests
  * when full, which the hotels must keep, lose their link to the account.
  */

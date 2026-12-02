@@ -1,11 +1,11 @@
 <?php
 
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die ("Direct access not permitted");
 
-$siteContext = Pandao\Services\SiteContext::get();
+$siteContext = DevCarl\Services\SiteContext::get();
 $languages = $siteContext->languages;
 $currencies = $siteContext->currencies;
 $returnPath = (string) parse_url($_SERVER['REQUEST_URI'] ?? DOCBASE, PHP_URL_PATH);

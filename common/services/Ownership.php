@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Common\Services;
+namespace DevCarl\Common\Services;
 
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\DbUtils;
 
 /**
  * Items a user owns in the administration, for the roles limited to their

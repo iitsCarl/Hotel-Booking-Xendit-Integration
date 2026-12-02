@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Models;
+namespace DevCarl\Extensions\Multiresorts\Models;
 
-use Pandao\Extensions\Multiresorts\Pricing\Activity;
-use Pandao\Models\ContentItem;
+use DevCarl\Extensions\Multiresorts\Pricing\Activity;
+use DevCarl\Models\ContentItem;
 
 /**
  * Activity displayed at /{lang}/{activities-page}/{activity-alias}. Its

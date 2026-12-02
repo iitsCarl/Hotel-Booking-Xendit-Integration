@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 /**
  * Search of the site: the published pages and articles of the language of the

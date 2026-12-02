@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Rates;
+namespace DevCarl\Extensions\Multiresorts\Admin\Rates;
 
 /**
  * Dates and amounts of the rates screen in the language of the

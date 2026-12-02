@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Maps;
+namespace DevCarl\Extensions\Multiresorts\Maps;
 
 /**
  * Background of the maps (tiles) and its credit, from the settings. An empty

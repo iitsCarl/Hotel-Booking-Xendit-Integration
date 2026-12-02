@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Payments;
+namespace DevCarl\Extensions\Multiresorts\Payments;
 
 /**
  * Payments through an Xendit hosted invoice. Xendit accepts the payment

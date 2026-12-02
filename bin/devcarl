@@ -1,7 +1,7 @@
 #!/usr/bin/env php
 <?php
 
-// Command line tool of Pandao CMS: php bin/pandao help
+// Command line tool of DevCarl CMS: php bin/devcarl help
 
 if (PHP_SAPI !== 'cli') {
     http_response_code(404);
@@ -10,7 +10,7 @@ if (PHP_SAPI !== 'cli') {
 
 $root = str_replace('\\', '/', dirname(__DIR__));
 if (!is_file($root . '/config/config.php')) {
-    fwrite(STDERR, "Pandao CMS is not installed: config/config.php is missing.\n");
+    fwrite(STDERR, "DevCarl CMS is not installed: config/config.php is missing.\n");
     exit(1);
 }
 
@@ -34,20 +34,20 @@ if (is_file($root . '/vendor/autoload.php')) {
     require_once $root . '/vendor/autoload.php';
 }
 
-$db = new Pandao\Common\Core\Database(PMS_DB_HOST, PMS_DB_NAME, PMS_DB_PORT, PMS_DB_USER, PMS_DB_PASS);
+$db = new DevCarl\Common\Core\Database(PMS_DB_HOST, PMS_DB_NAME, PMS_DB_PORT, PMS_DB_USER, PMS_DB_PASS);
 if (!$db->isConnected) {
     fwrite(STDERR, "Unable to connect to the database.\n");
     exit(1);
 }
 
-$manager = new Pandao\Common\Core\Extensions\ExtensionManager($db);
+$manager = new DevCarl\Common\Core\Extensions\ExtensionManager($db);
 $manager->boot();
 
-$console = new Pandao\Common\Core\Console(
+$console = new DevCarl\Common\Core\Console(
     $db,
     $manager,
     STDOUT,
     STDERR,
-    Pandao\Common\Core\Extensions\CronFallback::lockFile()
+    DevCarl\Common\Core\Extensions\CronFallback::lockFile()
 );
 exit($console->run($argv));

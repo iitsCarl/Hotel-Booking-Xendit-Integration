@@ -1,18 +1,18 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Demo;
+namespace DevCarl\Extensions\Multiresorts\Demo;
 
 /**
  * The brand of the demo ("Multi Resorts.", its light version, its favicon and
  * the banner of its e-mails, demo/branding) in place of the placeholder logo
- * of Pandao CMS, on a new site only (NewSite). A site that already has one
+ * of DevCarl CMS, on a new site only (NewSite). A site that already has one
  * of its own images of brand (public/branding/) keeps them all: the two
  * brands never mix. The administration replaces or removes the demo brand in
  * its settings.
  */
 final class DemoBranding
 {
-    /** Files of the branding of Pandao CMS (BrandingService). */
+    /** Files of the branding of DevCarl CMS (BrandingService). */
     public const FILES = ['logo.png', 'footer-logo.png', 'favicon.png', 'header-mail.png'];
 
     /**

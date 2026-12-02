@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
-use Pandao\Common\Services\Ownership;
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Common\Services\Ownership;
+use DevCarl\Common\Utils\DbUtils;
 use PDO;
 
 /**

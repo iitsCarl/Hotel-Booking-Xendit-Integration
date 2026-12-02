@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
-use Pandao\Admin\Models\AdminContext;
-use Pandao\Common\Services\OptionStore;
-use Pandao\Extensions\Multiresorts\Import\Legacy\ImportReport;
-use Pandao\Extensions\Multiresorts\Import\Legacy\ImportWriter;
-use Pandao\Extensions\Multiresorts\Import\Legacy\LegacyImporter;
-use Pandao\Extensions\Multiresorts\Import\Legacy\LegacySource;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Admin\Models\AdminContext;
+use DevCarl\Common\Services\OptionStore;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\ImportReport;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\ImportWriter;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\LegacyImporter;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\LegacySource;
+use DevCarl\Extensions\Multiresorts\Settings;
 use PDO;
 use RuntimeException;
 

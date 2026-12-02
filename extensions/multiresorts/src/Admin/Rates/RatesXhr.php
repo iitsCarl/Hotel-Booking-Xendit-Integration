@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Rates;
+namespace DevCarl\Extensions\Multiresorts\Admin\Rates;
 
-use Pandao\Admin\Models\AdminContext;
+use DevCarl\Admin\Models\AdminContext;
 
 /**
  * Writes of the rates screen (POST /{admin}/xhr/mr_rates, JSON body). The

@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Admin\Models\DTO;
+namespace DevCarl\Admin\Models\DTO;
 
 final class ModuleFormData
 {

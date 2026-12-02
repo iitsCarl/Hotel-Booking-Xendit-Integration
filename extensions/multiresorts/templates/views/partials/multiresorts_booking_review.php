@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Reviews\ReviewRules;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Reviews\ReviewRules;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -12,7 +12,7 @@ debug_backtrace() || die('Direct access not permitted');
  * or delete it. Themes may override this partial.
  *
  * @var array $booking
- * @var \Pandao\Extensions\Multiresorts\Models\Hotel|null $bookingHotel
+ * @var \DevCarl\Extensions\Multiresorts\Models\Hotel|null $bookingHotel
  * @var array{decision:array,review:?array,values:array,errors:string[],notice:?string}|null $review
  * @var string $csrf_token
  */

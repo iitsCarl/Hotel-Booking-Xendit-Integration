@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Reviews\ReviewRules;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Reviews\ReviewRules;
 
 debug_backtrace() || die('Direct access not permitted');
 

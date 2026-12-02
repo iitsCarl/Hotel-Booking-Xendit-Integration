@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Currency;
+namespace DevCarl\Extensions\Multiresorts\Currency;
 
 /**
  * Prices shown in the currency a visitor chooses, as the platforms do: the

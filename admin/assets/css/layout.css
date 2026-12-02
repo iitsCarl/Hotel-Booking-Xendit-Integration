@@ -319,7 +319,7 @@ input[type="checkbox"], input[type="radio"]  {
 }
 .toggle-password::after {
     content: '\e220';
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
 }
 .toggle-password.active::after {
@@ -2181,7 +2181,7 @@ a.btn-slide.right {
 }
 .ui-datepicker-next::before,
 .ui-datepicker-prev::before {
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
 }
 .ui-datepicker-next::before {

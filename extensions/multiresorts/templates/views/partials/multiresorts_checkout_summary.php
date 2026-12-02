@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -9,9 +9,9 @@ debug_backtrace() || die('Direct access not permitted');
  * Summary of the booking being made: hotel, dates, rooms, services, taxes and
  * total. Rendered again when the guest changes the services.
  *
- * @var \Pandao\Extensions\Multiresorts\Models\Hotel $hotel
- * @var \Pandao\Extensions\Multiresorts\Booking\Cart $cart
- * @var \Pandao\Extensions\Multiresorts\Booking\CartQuote $quote
+ * @var \DevCarl\Extensions\Multiresorts\Models\Hotel $hotel
+ * @var \DevCarl\Extensions\Multiresorts\Booking\Cart $cart
+ * @var \DevCarl\Extensions\Multiresorts\Booking\CartQuote $quote
  */
 ?>
     <h2 class="h5 mb-1"><?php echo $e($hotel->title); ?></h2>

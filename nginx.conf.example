@@ -1,4 +1,4 @@
-# Example Nginx configuration for Pandao CMS
+# Example Nginx configuration for DevCarl
 # Place inside your nginx http {} block, or in /opt/homebrew/etc/nginx/servers/ or /etc/nginx/sites-available/
 
 server {

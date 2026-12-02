@@ -1,11 +1,11 @@
 <?php
 
-use Pandao\Extensions\Multiresorts\Demo\DemoMedia;
-use Pandao\Extensions\Multiresorts\Demo\DemoSite;
+use DevCarl\Extensions\Multiresorts\Demo\DemoMedia;
+use DevCarl\Extensions\Multiresorts\Demo\DemoSite;
 
 /**
  * The demo content again, now with the text of the home page ("Create and
- * manage your own website" in Pandao CMS) and its title and description for
+ * manage your own website" in DevCarl CMS) and its title and description for
  * search engines. What 0064 replaced is left as it is: only the samples
  * still installed are replaced.
  */

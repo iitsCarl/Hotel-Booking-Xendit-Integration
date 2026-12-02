@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Models;
+namespace DevCarl\Extensions\Multiresorts\Models;
 
 final class Facility
 {

@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Admin\Services;
+namespace DevCarl\Admin\Services;
 
-use Pandao\Admin\Models\DTO\SettingsFormData;
-use Pandao\Common\Core\Database;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Admin\Models\DTO\SettingsFormData;
+use DevCarl\Common\Core\Database;
+use DevCarl\Common\Utils\UrlUtils;
 
 final class SettingsValidator
 {

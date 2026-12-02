@@ -1,23 +1,23 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Repositories;
+namespace DevCarl\Extensions\Multiresorts\Repositories;
 
 use PDO;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Settings;
-use Pandao\Extensions\Multiresorts\Pricing\StandardTerms;
-use Pandao\Extensions\Multiresorts\Pricing\Activity;
-use Pandao\Extensions\Multiresorts\Pricing\Coupon;
-use Pandao\Extensions\Multiresorts\Pricing\ExtraService;
-use Pandao\Extensions\Multiresorts\Pricing\OccupancyPricing;
-use Pandao\Extensions\Multiresorts\Pricing\Rate;
-use Pandao\Extensions\Multiresorts\Pricing\RatePlan;
-use Pandao\Extensions\Multiresorts\Pricing\Restriction;
-use Pandao\Extensions\Multiresorts\Pricing\RoomSpec;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Pricing\Tax;
-use Pandao\Extensions\Multiresorts\Pricing\TaxOverrides;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\Pricing\StandardTerms;
+use DevCarl\Extensions\Multiresorts\Pricing\Activity;
+use DevCarl\Extensions\Multiresorts\Pricing\Coupon;
+use DevCarl\Extensions\Multiresorts\Pricing\ExtraService;
+use DevCarl\Extensions\Multiresorts\Pricing\OccupancyPricing;
+use DevCarl\Extensions\Multiresorts\Pricing\Rate;
+use DevCarl\Extensions\Multiresorts\Pricing\RatePlan;
+use DevCarl\Extensions\Multiresorts\Pricing\Restriction;
+use DevCarl\Extensions\Multiresorts\Pricing\RoomSpec;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Pricing\Tax;
+use DevCarl\Extensions\Multiresorts\Pricing\TaxOverrides;
 
 /**
  * Loads the pricing rules of a hotel for the price calculator. Dates are

@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Admin\Services;
+namespace DevCarl\Admin\Services;
 
 /**
  * Resolve a short, human-readable label from configurable module rows.

@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Booking\Cart;
-use Pandao\Extensions\Multiresorts\Booking\CheckoutView;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\Cart;
+use DevCarl\Extensions\Multiresorts\Booking\CheckoutView;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
  * Services, activities and promo code chosen on the booking form (POST

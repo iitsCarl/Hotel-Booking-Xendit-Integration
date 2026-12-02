@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Import\Legacy;
+namespace DevCarl\Extensions\Multiresorts\Import\Legacy;
 
 use PDO;
 use RuntimeException;

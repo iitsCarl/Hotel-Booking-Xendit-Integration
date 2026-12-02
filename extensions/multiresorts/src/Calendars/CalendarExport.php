@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * Events of the calendar of one room given to a platform: the stays on this

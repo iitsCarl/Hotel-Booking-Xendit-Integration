@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Controllers;
+namespace DevCarl\Controllers;
 
-use Pandao\Services\SiteContext;
+use DevCarl\Services\SiteContext;
 
 class BlogController extends PageController
 {

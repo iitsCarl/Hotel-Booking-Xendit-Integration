@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
 /**
  * Whether guests can ask a hotel for a stay it cannot sell (every room taken,

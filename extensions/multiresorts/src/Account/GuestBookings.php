@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Account;
+namespace DevCarl\Extensions\Multiresorts\Account;
 
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Payments\PaymentService;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentService;
 
 /**
  * Bookings of a customer area: the stays to come first, in the order of

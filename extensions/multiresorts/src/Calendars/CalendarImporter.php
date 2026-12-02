@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
-use Pandao\Extensions\Multiresorts\Booking\RoomUnits;
-use Pandao\Extensions\Multiresorts\Controllers\CalendarFeed;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\CalendarRepository;
-use Pandao\Extensions\Multiresorts\Repositories\PlanningRepository;
+use DevCarl\Extensions\Multiresorts\Booking\RoomUnits;
+use DevCarl\Extensions\Multiresorts\Controllers\CalendarFeed;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\CalendarRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\PlanningRepository;
 
 /**
  * Reads the feed of a platform and applies it to the room of its calendar,

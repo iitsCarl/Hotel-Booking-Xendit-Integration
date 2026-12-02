@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Rates;
+namespace DevCarl\Extensions\Multiresorts\Admin\Rates;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Pricing\PriceCalculator;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\PricingRepository;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Pricing\PriceCalculator;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\PricingRepository;
 
 /**
  * Rates screen of a hotel (module=rate&view=list), in three tabs: a calendar

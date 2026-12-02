@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Admin\Controllers;
+namespace DevCarl\Admin\Controllers;
 
-use Pandao\Admin\Core\Helpers;
-use Pandao\Admin\Models\ModuleModel;
-use Pandao\Admin\Services\TrashService;
+use DevCarl\Admin\Core\Helpers;
+use DevCarl\Admin\Models\ModuleModel;
+use DevCarl\Admin\Services\TrashService;
 
 class ModuleController extends Controller
 {

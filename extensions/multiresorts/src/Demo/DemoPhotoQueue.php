@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Demo;
+namespace DevCarl\Extensions\Multiresorts\Demo;
 
-use Pandao\Common\Services\OptionStore;
+use DevCarl\Common\Services\OptionStore;
 
 /**
  * Photos of the demo content copied as they are when the extension is

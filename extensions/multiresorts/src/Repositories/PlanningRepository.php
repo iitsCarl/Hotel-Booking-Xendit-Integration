@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Repositories;
+namespace DevCarl\Extensions\Multiresorts\Repositories;
 
 use PDO;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
 
 /**
  * Reads and moves of the booking planning: the rooms of a hotel one by one,

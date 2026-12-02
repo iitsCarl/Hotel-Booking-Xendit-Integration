@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Admin\Services\MediaLibraryService;
-use Pandao\Common\Services\RateLimiter;
+use DevCarl\Admin\Services\MediaLibraryService;
+use DevCarl\Common\Services\RateLimiter;
 
 if (!defined('PMS_ROUTED_HANDLER')) {
     http_response_code(404);

@@ -1,11 +1,11 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
-/** @var \Pandao\Extensions\Multiresorts\Models\Hotel $hotel */
+/** @var \DevCarl\Extensions\Multiresorts\Models\Hotel $hotel */
 $cardImage = $hotel->getMainImage('medium');
 $cardExcerpt = ViewHelper::excerpt($hotel->descr !== '' ? $hotel->descr : $hotel->text, 120);
 // With a searched stay (hotels page), the card shows the price of the stay and links to the rooms.

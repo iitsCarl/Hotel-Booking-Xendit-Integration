@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Bookings;
+namespace DevCarl\Extensions\Multiresorts\Admin\Bookings;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesFormat;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\PlanningRepository;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesFormat;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\PlanningRepository;
 
 /**
  * Booking planning of a hotel (module=booking&view=planning): its rooms one

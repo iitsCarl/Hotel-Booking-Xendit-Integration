@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
 use DOMDocument;
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Common\Core\Extensions\Hooks;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Common\Core\Extensions\Hooks;
 use PDO;
 
 class SitemapService

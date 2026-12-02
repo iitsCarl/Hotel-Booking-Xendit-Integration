@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
-use Pandao\Extensions\Multiresorts\Controllers\CalendarFeed;
+use DevCarl\Extensions\Multiresorts\Controllers\CalendarFeed;
 
 /**
  * Form of a calendar in the administration: the room, the platform, the

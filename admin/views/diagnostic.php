@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Admin\Services\DiagnosticService;
-use Pandao\Common\Core\Extensions\TaskHealth;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Admin\Services\DiagnosticService;
+use DevCarl\Common\Core\Extensions\TaskHealth;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die('Direct access not permitted');
 

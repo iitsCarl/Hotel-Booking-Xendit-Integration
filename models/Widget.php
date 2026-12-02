@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Models;
+namespace DevCarl\Models;
 
-use Pandao\Common\Utils\FileUtils;
-use Pandao\Services\WidgetService;
+use DevCarl\Common\Utils\FileUtils;
+use DevCarl\Services\WidgetService;
 
 class Widget
 {

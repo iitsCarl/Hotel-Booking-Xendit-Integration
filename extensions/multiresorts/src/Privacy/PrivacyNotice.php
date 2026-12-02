@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Privacy;
+namespace DevCarl\Extensions\Multiresorts\Privacy;
 
 /**
  * Sections of the privacy policy about the bookings (hook front.privacy),

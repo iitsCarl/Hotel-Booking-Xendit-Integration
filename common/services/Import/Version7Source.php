@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Common\Services\Import;
+namespace DevCarl\Common\Services\Import;
 
 use PDO;
 use RuntimeException;
 
 /**
- * Read-only access to a Pandao CMS 7 site: its settings, its database and its
+ * Read-only access to a DevCarl CMS 7 site: its settings, its database and its
  * media folder. Nothing of the old site is ever written.
  *
  * The settings are read from config/config.php (common/config.php in older
@@ -17,7 +17,7 @@ use RuntimeException;
  */
 final class Version7Source
 {
-    /** Tables a Pandao CMS site always has. */
+    /** Tables a DevCarl CMS site always has. */
     private const REQUIRED_TABLES = ['pm_lang', 'pm_page', 'pm_text', 'pm_user', 'pm_widget'];
 
     /** @var PDO */
@@ -40,7 +40,7 @@ final class Version7Source
      * Opens the site installed at a path.
      *
      * @throws RuntimeException With the reason as message: no_folder, no_config, no_database,
-     *                          database_unreachable, not_pandao, multiresorts_site, already_version_8, same_site.
+     *                          database_unreachable, not_devcarl, multiresorts_site, already_version_8, same_site.
      */
     public static function open(string $path, string $currentRoot = ''): self
     {
@@ -71,7 +71,7 @@ final class Version7Source
         $source = new self($db, $root, $settings);
         foreach (self::REQUIRED_TABLES as $table) {
             if (!$source->hasTable($table)) {
-                throw new RuntimeException('not_pandao');
+                throw new RuntimeException('not_devcarl');
             }
         }
         // A Panda Multi Resorts site has its own import, which also takes its hotels and bookings.
@@ -103,7 +103,7 @@ final class Version7Source
 
     /**
      * Folders next to this site, and the web folders inside them, that hold a
-     * Pandao CMS site other than this one: the old site is often there.
+     * DevCarl CMS site other than this one: the old site is often there.
      *
      * @return string[] Paths, with a trailing slash.
      */

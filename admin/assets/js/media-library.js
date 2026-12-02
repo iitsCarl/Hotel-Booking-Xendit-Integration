@@ -1,7 +1,7 @@
 (function () {
     'use strict';
 
-    const config = window.PandaoAdmin || {};
+    const config = window.DevCarlAdmin || {};
     const messages = config.messages || {};
 
     function isExternalFileTransfer(dataTransfer) {
@@ -32,7 +32,7 @@
     class MediaLibraryBrowser {
         constructor(root, options) {
             this.root = root;
-            this.root._pandaoMediaBrowser = this;
+            this.root._devcarlMediaBrowser = this;
             this.options = Object.assign({type: 'image', folderId: 0, manage: false, selectable: true, onSelect: null}, options || {});
             this.permissions = Object.assign({add: true, edit: true, delete: true, upload: true}, config.permissions || {});
             this.folderId = Number(this.options.folderId) || 0;
@@ -154,8 +154,8 @@
             this.root.querySelector('.media-library-search-button').disabled = true;
             if (!this.pendingFeedback) this.setStatus(messages.mediaLibraryLoading || 'Loading…');
             request('list', {query: this.search.value, type: this.currentType(), folder_id: this.folderId, usage: this.root.querySelector('.media-library-usage')?.value || 'all'})
-                .then(data => { if (this.root._pandaoMediaBrowser === this && requestId === this.requestId) this.render(data); })
-                .catch(error => { if (this.root._pandaoMediaBrowser === this && requestId === this.requestId) { this.setLoading(false); this.setStatus(error.message, 'danger'); } });
+                .then(data => { if (this.root._devcarlMediaBrowser === this && requestId === this.requestId) this.render(data); })
+                .catch(error => { if (this.root._devcarlMediaBrowser === this && requestId === this.requestId) { this.setLoading(false); this.setStatus(error.message, 'danger'); } });
         }
 
         render(data) {
@@ -523,6 +523,6 @@
         return new Promise(resolve => { resolver = resolve; });
     }
 
-    window.PandaoMediaLibrary = Object.freeze({open: open, mount: (root, options) => new MediaLibraryBrowser(root, options)});
-    document.querySelectorAll('[data-media-library-manager]').forEach(root => window.PandaoMediaLibrary.mount(root, {type: 'all', manage: true, selectable: false, folderId: root.dataset.folderId || 0}));
+    window.DevCarlMediaLibrary = Object.freeze({open: open, mount: (root, options) => new MediaLibraryBrowser(root, options)});
+    document.querySelectorAll('[data-media-library-manager]').forEach(root => window.DevCarlMediaLibrary.mount(root, {type: 'all', manage: true, selectable: false, folderId: root.dataset.folderId || 0}));
 }());

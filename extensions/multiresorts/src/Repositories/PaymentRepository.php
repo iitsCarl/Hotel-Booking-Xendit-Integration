@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Repositories;
+namespace DevCarl\Extensions\Multiresorts\Repositories;
 
 use PDO;
 

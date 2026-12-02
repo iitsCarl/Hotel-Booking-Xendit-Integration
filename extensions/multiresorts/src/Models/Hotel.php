@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Models;
+namespace DevCarl\Extensions\Multiresorts\Models;
 
-use Pandao\Models\ContentItem;
+use DevCarl\Models\ContentItem;
 
 /**
  * Hotel displayed at /{lang}/{hotels-page}/{hotel-alias}, and the property of Panda Resort at /{lang}/{rooms-page}.
@@ -43,7 +43,7 @@ final class Hotel extends ContentItem
     public $minPrice = 0.0;
     /** @var string Address of a YouTube or Vimeo video (see VideoEmbed). */
     public $video = '';
-    /** @var array<int,string> Themes (tags of Pandao CMS): id => name. */
+    /** @var array<int,string> Themes (tags of DevCarl CMS): id => name. */
     public $tags = [];
     /** @var Facility[] */
     public $facilities = [];

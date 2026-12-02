@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Admin\Models\DTO;
+namespace DevCarl\Admin\Models\DTO;
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 final class SettingsFormData
 {

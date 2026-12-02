@@ -72,7 +72,7 @@
                         } ?>
                     </div>
                     <footer class="text-center pb-3 pt-3 text-muted">
-                        &copy; Pandao CMS 2024-<?php echo date('Y'); ?> - All rights reserved
+                        &copy; DevCarl CMS 2024-<?php echo date('Y'); ?> - All rights reserved
                     </footer>
                 </form>
             </div>

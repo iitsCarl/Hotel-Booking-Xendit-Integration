@@ -1,26 +1,26 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Common\Models\UsersModel;
-use Pandao\Common\Services\AuthHandler;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Account\GuestBookings;
-use Pandao\Extensions\Multiresorts\Account\OwnerApplication;
-use Pandao\Extensions\Multiresorts\Account\OwnerDesk;
-use Pandao\Extensions\Multiresorts\Edition;
-use Pandao\Extensions\Multiresorts\Booking\CustomerDetails;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\AccountRepository;
-use Pandao\Extensions\Multiresorts\Repositories\CatalogRepository;
-use Pandao\Extensions\Multiresorts\Repositories\OwnerRequestRepository;
-use Pandao\Extensions\Multiresorts\Settings;
-use Pandao\Extensions\Multiresorts\Models\Hotel;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Models\UsersModel;
+use DevCarl\Common\Services\AuthHandler;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Account\GuestBookings;
+use DevCarl\Extensions\Multiresorts\Account\OwnerApplication;
+use DevCarl\Extensions\Multiresorts\Account\OwnerDesk;
+use DevCarl\Extensions\Multiresorts\Edition;
+use DevCarl\Extensions\Multiresorts\Booking\CustomerDetails;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\AccountRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\CatalogRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\OwnerRequestRepository;
+use DevCarl\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\Models\Hotel;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
- * Customer area, in the "My account" page of Pandao CMS once signed in
+ * Customer area, in the "My account" page of DevCarl CMS once signed in
  * (front.account action): the bookings of the customer, then their details,
  * which fill in their next bookings, and when the settings allow it the
  * application of a hotel owner. The forms are sent to system routes, which

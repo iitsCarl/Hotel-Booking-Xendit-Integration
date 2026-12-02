@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
 /**
  * Class of the fields displayed in the form of a module

@@ -1,43 +1,43 @@
 {
     "front": {
         "home": {
-            "GET": ["Pandao\\Controllers\\HomeController", "view", {"ishome": true}]
+            "GET": ["DevCarl\\Controllers\\HomeController", "view", {"ishome": true}]
         },
         "page": {
-            "GET": ["Pandao\\Controllers\\PageController", "view"]
+            "GET": ["DevCarl\\Controllers\\PageController", "view"]
         },
         "privacy": {
-            "GET": ["Pandao\\Controllers\\PageController", "view"]
+            "GET": ["DevCarl\\Controllers\\PageController", "view"]
         },
         "search": {
-            "GET": ["Pandao\\Controllers\\SearchController", "view"],
-            "POST": ["Pandao\\Controllers\\SearchController", "view"]
+            "GET": ["DevCarl\\Controllers\\SearchController", "view"],
+            "POST": ["DevCarl\\Controllers\\SearchController", "view"]
         },
         "blog": {
-            "GET": ["Pandao\\Controllers\\BlogController", "view"]
+            "GET": ["DevCarl\\Controllers\\BlogController", "view"]
         },
         "article": {
-            "GET": ["Pandao\\Controllers\\PageController", "viewArticle"]
+            "GET": ["DevCarl\\Controllers\\PageController", "viewArticle"]
         },
         "contact": {
-            "GET": ["Pandao\\Controllers\\ContactController", "view"],
-            "POST": ["Pandao\\Controllers\\ContactController", "submitForm"]
+            "GET": ["DevCarl\\Controllers\\ContactController", "view"],
+            "POST": ["DevCarl\\Controllers\\ContactController", "submitForm"]
         },
         "signup": {
-            "GET": ["Pandao\\Controllers\\SignupController", "view"],
-            "POST": ["Pandao\\Controllers\\SignupController", "submitForm"]
+            "GET": ["DevCarl\\Controllers\\SignupController", "view"],
+            "POST": ["DevCarl\\Controllers\\SignupController", "submitForm"]
         }
     },
     "system": {
         "sitemap.xml": {
-            "GET": ["Pandao\\Controllers\\SitemapController", "index"],
-            "HEAD": ["Pandao\\Controllers\\SitemapController", "index"]
+            "GET": ["DevCarl\\Controllers\\SitemapController", "index"],
+            "HEAD": ["DevCarl\\Controllers\\SitemapController", "index"]
         },
         "currency": {
-            "POST": ["Pandao\\Controllers\\CurrencyController", "select"]
+            "POST": ["DevCarl\\Controllers\\CurrencyController", "select"]
         },
         "oauth/office365-callback": {
-            "GET": ["Pandao\\Services\\OAuthCallback", "handle"]
+            "GET": ["DevCarl\\Services\\OAuthCallback", "handle"]
         }
     }
 }

@@ -1,11 +1,11 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 debug_backtrace() || die ("Direct access not permitted");
 
-$siteContext = Pandao\Services\SiteContext::get();
+$siteContext = DevCarl\Services\SiteContext::get();
 $myPage = $siteContext->currentPage;
 
 $grid = (!isset($grid) || !is_numeric($grid)) ? 4 : max(1, min(12, (int) ceil(12 / max(1, (int) $grid))));

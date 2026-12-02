@@ -1,7 +1,7 @@
 (function () {
     'use strict';
 
-    const config = window.PandaoWidgetAdmin || {};
+    const config = window.DevCarlWidgetAdmin || {};
     const messages = config.messages || {};
 
     const onReady = function (callback) {
@@ -265,7 +265,7 @@
         document.addEventListener('autosave:restored', function () { update(false); });
 
         if (window.jQuery) {
-            window.jQuery('.pageflow', form).on('pandao:sync.pageflow.widgetAdmin', function () {
+            window.jQuery('.pageflow', form).on('devcarl:sync.pageflow.widgetAdmin', function () {
                 window.setTimeout(function () { update(false); }, 0);
             });
         }

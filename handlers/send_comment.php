@@ -1,14 +1,14 @@
 <?php
 
-use Pandao\Common\Core\Bootstrap;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\RecaptchaVerifier;
-use Pandao\Common\Services\RateLimiter;
-use Pandao\Common\Utils\MailUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Models\DTO\CommentForm;
-use Pandao\Services\CommentFormValidator;
-use Pandao\Services\SiteContext;
+use DevCarl\Common\Core\Bootstrap;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\RecaptchaVerifier;
+use DevCarl\Common\Services\RateLimiter;
+use DevCarl\Common\Utils\MailUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Models\DTO\CommentForm;
+use DevCarl\Services\CommentFormValidator;
+use DevCarl\Services\SiteContext;
 
 if (!defined('PMS_ROUTED_FRONT_HANDLER')) {
     http_response_code(404);

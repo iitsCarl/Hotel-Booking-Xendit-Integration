@@ -1,6 +1,6 @@
 # Ressources tierces
 
-Pandao CMS embarque des icônes, des polices, des photos et une vidéo créées par d’autres. Toutes peuvent être redistribuées avec un produit vendu ; ce fichier donne leur licence et leur source. Une ressource ajoutée au dépôt y reçoit sa ligne, après vérification de sa licence.
+DevCarl CMS embarque des icônes, des polices, des photos et une vidéo créées par d’autres. Toutes peuvent être redistribuées avec un produit vendu ; ce fichier donne leur licence et leur source. Une ressource ajoutée au dépôt y reçoit sa ligne, après vérification de sa licence.
 
 ## Icônes
 

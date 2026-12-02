@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Common\Utils\DateUtils;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\DateUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\StrUtils;
 
 $escape = static function ($value) {
     return HtmlUtils::escape((string) $value);
@@ -489,8 +489,8 @@ $highlightColorPicker = preg_match('/^#[0-9a-f]{6}$/i', $highlightColor) ? $high
                                 <!-- The content of a version 7 site, imported into this one. -->
                                 <div class="mt-4 row">
                                     <div class="col-lg-9 offset-lg-3 col-xxl-6">
-                                        <p class="mb-2"><?php echo $escape($adminContext->texts['IMPORT_SETTINGS_HELP'] ?? 'Moving from Pandao CMS 7? Import the content of your old site into this one.'); ?></p>
-                                        <a class="btn btn-outline-primary btn-sm" href="module=import"><i class="fa-light fa-fw fa-file-arrow-down" aria-hidden="true"></i> <?php echo $escape($adminContext->texts['IMPORT_TITLE'] ?? 'Import a Pandao CMS 7 site'); ?></a>
+                                        <p class="mb-2"><?php echo $escape($adminContext->texts['IMPORT_SETTINGS_HELP'] ?? 'Moving from DevCarl CMS 7? Import the content of your old site into this one.'); ?></p>
+                                        <a class="btn btn-outline-primary btn-sm" href="module=import"><i class="fa-light fa-fw fa-file-arrow-down" aria-hidden="true"></i> <?php echo $escape($adminContext->texts['IMPORT_TITLE'] ?? 'Import a DevCarl CMS 7 site'); ?></a>
                                     </div>
                                 </div>
                             </div>

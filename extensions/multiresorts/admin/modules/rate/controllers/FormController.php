@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Admin\Modules\Rate\Controllers;
+namespace DevCarl\Admin\Modules\Rate\Controllers;
 
-use Pandao\Admin\Controllers\Controller;
+use DevCarl\Admin\Controllers\Controller;
 
 /**
  * Rate periods are edited from the rates screen: the generic form redirects

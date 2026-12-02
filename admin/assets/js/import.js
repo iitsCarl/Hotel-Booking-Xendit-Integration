@@ -1,5 +1,5 @@
 /*
- * Import of a Pandao CMS 7 site: the page runs the steps one after the other,
+ * Import of a DevCarl CMS 7 site: the page runs the steps one after the other,
  * one request each (a long step answers by slices), shows where it stands,
  * and reloads on the report. A failed step can be resumed; a closed page
  * resumes the import where it stopped. The requests go to the page itself,

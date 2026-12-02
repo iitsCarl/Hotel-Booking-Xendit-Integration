@@ -1,16 +1,16 @@
 <?php
 
 /**
- * Content of the website of Panda Resort installed in place of the samples of Pandao CMS (see
+ * Content of the website of Panda Resort installed in place of the samples of DevCarl CMS (see
  * src/Demo/DemoSite.php): the same structure as demo/site.php, which it replaces in the archive of Panda Resort,
  * for one hotel on the caldera of Santorini. In English and French; other languages take the English text. Photos
- * are keys of demo/photos. The fragments of the samples of Pandao CMS are those of demo/site.php (a test checks it).
+ * are keys of demo/photos. The fragments of the samples of DevCarl CMS are those of demo/site.php (a test checks it).
  */
 return [
     // Text of the home page, below its blocks, and its title and description for search engines.
     'home' => [
-        // A fragment of the sample of Pandao CMS: lorem ipsum before 8.1.1, its English and French texts since.
-        'sample' => ['Suspendisse dictum mi quis lacus iaculis', 'Pandao CMS runs professional websites', 'Pandao CMS fait tourner des sites professionnels'],
+        // A fragment of the sample of DevCarl CMS: lorem ipsum before 8.1.1, its English and French texts since.
+        'sample' => ['Suspendisse dictum mi quis lacus iaculis', 'DevCarl CMS runs professional websites', 'DevCarl CMS fait tourner des sites professionnels'],
         'en' => [
             'subtitle' => 'Welcome',
             'title' => 'A hotel on the edge of the caldera',
@@ -43,7 +43,7 @@ return [
             'fr' => '<h2 class="h1">Réservez en direct, payez moins<br><small>Le meilleur tarif est toujours ici</small></h2><p>Annulation gratuite sur de nombreuses offres, petit-déjeuner compris ou non : assurez-vous la vue dont vous rêvez au meilleur prix.</p>'
         ]
     ],
-    // Widgets of Pandao CMS, found by their type and a fragment of their sample content.
+    // Widgets of DevCarl CMS, found by their type and a fragment of their sample content.
     'widgets' => [
         'about' => [
             'type' => '',
@@ -86,9 +86,9 @@ return [
             'fr' => ['content' => '<h2 style="text-align:center;">Prenez le temps, vous êtes en vacances</h2><p style="text-align:center;">Cours de cuisine, balades dans Oia, dîners au coucher du soleil : ajoutez nos activités à votre séjour, ou réservez-les seules.</p>']
         ]
     ],
-    // Widgets of Pandao CMS that a hotel website has no content for: unpublished.
+    // Widgets of DevCarl CMS that a hotel website has no content for: unpublished.
     'hidden' => [
-        // Advertising banner (banner-min.png in older copies of Pandao CMS, banner-ad.jpg now).
+        // Advertising banner (banner-min.png in older copies of DevCarl CMS, banner-ad.jpg now).
         ['type' => '', 'sample' => 'uploads/66ab91d3d587b/banner-'],
         ['type' => 'video_background', 'sample' => ['Video background is a great way', 'Bring your pages to life', 'Donnez vie à vos pages']]
     ],
@@ -106,7 +106,7 @@ return [
         'PMS_PHONE' => '+44 20 7946 0000',
         'PMS_MOBILE' => '+44 7700 900077'
     ],
-    // Sample articles of Pandao CMS (aliases in any language), rewritten as the blog of the hotel.
+    // Sample articles of DevCarl CMS (aliases in any language), rewritten as the blog of the hotel.
     'sample_articles' => ['my-first-article', 'mon-premier-article', 'lorem-ipsum-dolor-sit-amet-consectetur', 'nullam-molestie-nunc-eu-consequat', 'donec-gravida-eget-velit-eget-pulvinar',
         'manage-your-content', 'gerer-vos-contenus', 'extensions', 'languages', 'langues', 'design'],
     'articles' => [
@@ -203,10 +203,10 @@ return [
             ]
         ]
     ],
-    // Sample page of Pandao CMS, unpublished; its entry of the main menu leads to the blog instead.
+    // Sample page of DevCarl CMS, unpublished; its entry of the main menu leads to the blog instead.
     'sample_page' => [
         'aliases' => ['my-first-page', 'ma-premiere-page', 'features', 'fonctionnalites'],
         'model' => 'page',
-        'texts' => ['Lorem ipsum', 'Pandao CMS gathers what a professional website needs', 'Pandao CMS réunit ce qu’il faut à un site professionnel']
+        'texts' => ['Lorem ipsum', 'DevCarl CMS gathers what a professional website needs', 'DevCarl CMS réunit ce qu’il faut à un site professionnel']
     ]
 ];

@@ -1,13 +1,13 @@
 <?php
-use Pandao\Common\Services\BrandingService;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Services\BrandingService;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 ?>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/corejs-typeahead/1.3.4/typeahead.bundle.min.js" integrity="sha384-peWBzIR34qrcVdzkYr85fMlweNX6Csifb2a+6SMQqOG25NfQUyPJt4z2SPnZSKZ+" crossorigin="anonymous"></script>
 
 <script>
-    window.PandaoAdmin = Object.freeze({
+    window.DevCarlAdmin = Object.freeze({
         baseUrl: <?php echo json_encode(DOCBASE . PMS_ADMIN_FOLDER, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,
         csrfToken: <?php echo json_encode($csrf_token, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,
         module: <?php echo json_encode(MODULE, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,
@@ -106,19 +106,19 @@ use Pandao\Common\Utils\UrlUtils;
 </script>
 <script>
     (function () {
-        const lock = window.PandaoAdmin.editLock;
+        const lock = window.DevCarlAdmin.editLock;
         if (!lock.enabled || lock.itemId <= 0 || lock.token === '') {
             return;
         }
 
-        const endpoint = window.PandaoAdmin.baseUrl + '/xhr/edit_lock';
+        const endpoint = window.DevCarlAdmin.baseUrl + '/xhr/edit_lock';
         const createBody = function (action) {
             const body = new URLSearchParams();
             body.set('lock_action', action);
             body.set('item_id', String(lock.itemId));
             body.set('lock_token', lock.token);
-            body.set('module', window.PandaoAdmin.module);
-            body.set('csrf_token', window.PandaoAdmin.csrfToken);
+            body.set('module', window.DevCarlAdmin.module);
+            body.set('csrf_token', window.DevCarlAdmin.csrfToken);
             return body;
         };
         const heartbeat = function () {
@@ -130,7 +130,7 @@ use Pandao\Common\Utils\UrlUtils;
             }).then(function (response) {
                 if (!response.ok) {
                     window.clearInterval(interval);
-                    document.dispatchEvent(new CustomEvent('pandao:edit-lock-lost'));
+                    document.dispatchEvent(new CustomEvent('devcarl:edit-lock-lost'));
                 }
             }).catch(function () {});
         };
@@ -144,13 +144,13 @@ use Pandao\Common\Utils\UrlUtils;
 </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-        const config = window.PandaoAdmin.autosave;
+        const config = window.DevCarlAdmin.autosave;
         const form = document.getElementById('form');
         if (!config.enabled || !form || config.itemKey === '') {
             return;
         }
 
-        const endpoint = window.PandaoAdmin.baseUrl + '/xhr/autosave';
+        const endpoint = window.DevCarlAdmin.baseUrl + '/xhr/autosave';
         const status = document.getElementById('autosave-status');
         const recovery = document.getElementById('autosave-recovery');
         const excludedNames = new Set(['csrf_token', 'id', 'action', 'lock_token']);
@@ -162,9 +162,9 @@ use Pandao\Common\Utils\UrlUtils;
         let hasRemoteDraft = config.draft !== null;
         let restoring = false;
 
-        document.addEventListener('pandao:edit-lock-lost', function () {
+        document.addEventListener('devcarl:edit-lock-lost', function () {
             window.clearTimeout(saveTimer);
-            setStatus(window.PandaoAdmin.messages.autosaveFailed, true);
+            setStatus(window.DevCarlAdmin.messages.autosaveFailed, true);
         });
 
         const format = function (template, values) {
@@ -180,14 +180,14 @@ use Pandao\Common\Utils\UrlUtils;
             status.classList.toggle('text-muted', !failed);
         };
         const syncEditors = function () {
-            if (window.PandaoEditors instanceof Map) {
-                window.PandaoEditors.forEach(function (editor, id) {
+            if (window.DevCarlEditors instanceof Map) {
+                window.DevCarlEditors.forEach(function (editor, id) {
                     const textarea = document.getElementById(id);
                     if (textarea) textarea.value = editor.getData();
                 });
             }
             if (window.jQuery) {
-                window.jQuery('.pageflow').trigger('pandao:sync.pageflow');
+                window.jQuery('.pageflow').trigger('devcarl:sync.pageflow');
             }
         };
         const capture = function () {
@@ -217,11 +217,11 @@ use Pandao\Common\Utils\UrlUtils;
         const request = function (action, values) {
             const body = new URLSearchParams();
             body.set('autosave_action', action);
-            body.set('module', window.PandaoAdmin.module);
-            body.set('item_id', String(window.PandaoAdmin.editLock.itemId));
+            body.set('module', window.DevCarlAdmin.module);
+            body.set('item_id', String(window.DevCarlAdmin.editLock.itemId));
             body.set('item_key', config.itemKey);
-            body.set('lock_token', window.PandaoAdmin.editLock.token);
-            body.set('csrf_token', window.PandaoAdmin.csrfToken);
+            body.set('lock_token', window.DevCarlAdmin.editLock.token);
+            body.set('csrf_token', window.DevCarlAdmin.csrfToken);
             Object.keys(values || {}).forEach(function (key) { body.set(key, values[key]); });
             return fetch(endpoint, {
                 method: 'POST',
@@ -251,7 +251,7 @@ use Pandao\Common\Utils\UrlUtils;
                 return;
             }
             saving = true;
-            setStatus(window.PandaoAdmin.messages.autosaveSaving);
+            setStatus(window.DevCarlAdmin.messages.autosaveSaving);
             try {
                 await request('save', {
                     payload: payload,
@@ -259,11 +259,11 @@ use Pandao\Common\Utils\UrlUtils;
                     schema_hash: config.schemaHash
                 });
                 hasRemoteDraft = true;
-                setStatus(format(window.PandaoAdmin.messages.autosaveSaved, [
+                setStatus(format(window.DevCarlAdmin.messages.autosaveSaved, [
                     new Intl.DateTimeFormat(undefined, {hour: '2-digit', minute: '2-digit'}).format(new Date())
                 ]));
             } catch (error) {
-                setStatus(window.PandaoAdmin.messages.autosaveFailed, true);
+                setStatus(window.DevCarlAdmin.messages.autosaveFailed, true);
             } finally {
                 saving = false;
                 if (pending) {
@@ -308,13 +308,13 @@ use Pandao\Common\Utils\UrlUtils;
                     }
                 });
             });
-            if (window.PandaoEditors instanceof Map) {
-                window.PandaoEditors.forEach(function (editor, id) {
+            if (window.DevCarlEditors instanceof Map) {
+                window.DevCarlEditors.forEach(function (editor, id) {
                     const textarea = document.getElementById(id);
                     if (textarea) editor.setData(textarea.value);
                 });
             }
-            if (window.jQuery) window.jQuery('.pageflow').trigger('pandao:restore.pageflow');
+            if (window.jQuery) window.jQuery('.pageflow').trigger('devcarl:restore.pageflow');
             restoring = false;
             if (recovery) recovery.remove();
             schedule();
@@ -327,12 +327,12 @@ use Pandao\Common\Utils\UrlUtils;
                 const owner = config.draft.owner || '';
                 const date = new Intl.DateTimeFormat(undefined, {dateStyle: 'short', timeStyle: 'short'})
                     .format(new Date(Number(config.draft.updated_at) * 1000));
-                let message = format(window.PandaoAdmin.messages.autosaveAvailable, [owner, date]);
+                let message = format(window.DevCarlAdmin.messages.autosaveAvailable, [owner, date]);
                 if (config.draft.schema_hash !== config.schemaHash) {
-                    message += window.PandaoAdmin.messages.autosaveSchemaChanged;
+                    message += window.DevCarlAdmin.messages.autosaveSchemaChanged;
                 }
                 if (config.draft.base_hash !== baselineHash) {
-                    message += window.PandaoAdmin.messages.autosaveContentChanged;
+                    message += window.DevCarlAdmin.messages.autosaveContentChanged;
                 }
                 const messageNode = document.getElementById('autosave-recovery-message');
                 if (messageNode) messageNode.textContent = message;
@@ -340,7 +340,7 @@ use Pandao\Common\Utils\UrlUtils;
                     restore(config.draft.payload);
                 });
                 document.getElementById('autosave-discard')?.addEventListener('click', function () {
-                    discard().catch(function () { setStatus(window.PandaoAdmin.messages.autosaveFailed, true); });
+                    discard().catch(function () { setStatus(window.DevCarlAdmin.messages.autosaveFailed, true); });
                 });
             }
             form.addEventListener('input', schedule);
@@ -395,14 +395,14 @@ if(EDITOR_TYPE == 'builder') {
                 return;
             }
             $('.pageflow').pageflow($.extend(<?php echo json_encode($pageflowOptions, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_SLASHES); ?>, {
-                uploadUrl: window.PandaoAdmin.baseUrl + '/xhr/pflow_media_uploader',
-                mediaLibrary: window.PandaoMediaLibrary,
-                csrfToken: window.PandaoAdmin.csrfToken,
-                module: window.PandaoAdmin.module
+                uploadUrl: window.DevCarlAdmin.baseUrl + '/xhr/pflow_media_uploader',
+                mediaLibrary: window.DevCarlMediaLibrary,
+                csrfToken: window.DevCarlAdmin.csrfToken,
+                module: window.DevCarlAdmin.module
             }));
             // A form sent by jQuery skips the listeners of the browser: the text being typed is written first.
             $('#form').on('submit.pageflow', function () {
-                $('.pageflow').trigger('pandao:sync.pageflow');
+                $('.pageflow').trigger('devcarl:sync.pageflow');
             });
         });
     </script>
@@ -527,8 +527,8 @@ if(EDITOR_TYPE == 'builder') {
         
         $('select[name="multiple_actions_file"]').on('change', function(){
             const action = $(this).val();
-            if ((action === 'delete_multi_file' && confirm(window.PandaoAdmin.messages.delete))
-            || (action !== 'delete_multi_file' && confirm(window.PandaoAdmin.messages.action))) {
+            if ((action === 'delete_multi_file' && confirm(window.DevCarlAdmin.messages.delete))
+            || (action !== 'delete_multi_file' && confirm(window.DevCarlAdmin.messages.action))) {
                 const form = $('#form');
                 form.find('input[data-dynamic-action]').remove();
                 $('<input>', {
@@ -537,7 +537,7 @@ if(EDITOR_TYPE == 'builder') {
                     value: action,
                     'data-dynamic-action': '1'
                 }).appendTo(form);
-                form.attr('action', 'module=' + encodeURIComponent(window.PandaoAdmin.module) + '&view=form').trigger('submit');
+                form.attr('action', 'module=' + encodeURIComponent(window.DevCarlAdmin.module) + '&view=form').trigger('submit');
             }
         });
         $('.btn-slide').on('click', function(){
@@ -687,7 +687,7 @@ if(NB_FILES > 0 && ($adminContext->editAllowed || $adminContext->addAllowed)){ ?
                 
                 var id_list = $(this).attr('id');
                 var lang = Number(String(id_list).replace(/^files_list_/, ''));
-                if (!Number.isInteger(lang) || lang < 0 || window.PandaoAdmin.itemId <= 0) return;
+                if (!Number.isInteger(lang) || lang < 0 || window.DevCarlAdmin.itemId <= 0) return;
                 
                 dragsort.makeListSortable(document.getElementById(id_list), saveOrder);
                 
@@ -704,11 +704,11 @@ if(NB_FILES > 0 && ($adminContext->editAllowed || $adminContext->addAllowed)){ ?
                             url: '<?php echo DOCBASE . PMS_ADMIN_FOLDER; ?>/xhr/order_medias',
                             data: {
                                 list: list,
-                                module: window.PandaoAdmin.module,
-                                item_id: window.PandaoAdmin.itemId,
+                                module: window.DevCarlAdmin.module,
+                                item_id: window.DevCarlAdmin.itemId,
                                 lang: lang,
                                 prefix: 'file',
-                                csrf_token: window.PandaoAdmin.csrfToken
+                                csrf_token: window.DevCarlAdmin.csrfToken
                             }
                         });
                     })
@@ -721,10 +721,10 @@ if(NB_FILES > 0 && ($adminContext->editAllowed || $adminContext->addAllowed)){ ?
                     type: 'POST',
                     url: '<?php echo DOCBASE . PMS_ADMIN_FOLDER; ?>/xhr/clear_tmp',
                     data: {
-                        dir: window.PandaoAdmin.module,
-                        module: window.PandaoAdmin.module,
-                        token: window.PandaoAdmin.uploadToken,
-                        csrf_token: window.PandaoAdmin.csrfToken
+                        dir: window.DevCarlAdmin.module,
+                        module: window.DevCarlAdmin.module,
+                        token: window.DevCarlAdmin.uploadToken,
+                        csrf_token: window.DevCarlAdmin.csrfToken
                     },
                     success: function(data){
                         
@@ -762,25 +762,25 @@ if(NB_FILES > 0 && ($adminContext->editAllowed || $adminContext->addAllowed)){ ?
                 const input = this;
                 const file = input.files && input.files[0];
                 if (!file) return;
-                if (!window.confirm(window.PandaoAdmin.messages.mediaReplace + ' ?')) {
+                if (!window.confirm(window.DevCarlAdmin.messages.mediaReplace + ' ?')) {
                     input.value = '';
                     return;
                 }
 
                 const button = $(input).siblings('.module-media-replace').first();
                 const formData = new FormData();
-                formData.append('csrf_token', window.PandaoAdmin.csrfToken);
-                formData.append('module', window.PandaoAdmin.module);
-                formData.append('item_id', String(input.dataset.itemId || window.PandaoAdmin.itemId));
+                formData.append('csrf_token', window.DevCarlAdmin.csrfToken);
+                formData.append('module', window.DevCarlAdmin.module);
+                formData.append('item_id', String(input.dataset.itemId || window.DevCarlAdmin.itemId));
                 formData.append('file_id', String(input.dataset.fileId || ''));
                 formData.append('lang', String(input.dataset.lang || '0'));
                 formData.append('upload', file);
 
                 button.prop('disabled', true);
-                showModuleMediaFeedback(input, 'warning', window.PandaoAdmin.messages.mediaReplacing + ' ' + file.name);
+                showModuleMediaFeedback(input, 'warning', window.DevCarlAdmin.messages.mediaReplacing + ' ' + file.name);
                 $.ajax({
                     type: 'POST',
-                    url: window.PandaoAdmin.baseUrl + '/xhr/module_media_replace',
+                    url: window.DevCarlAdmin.baseUrl + '/xhr/module_media_replace',
                     data: formData,
                     processData: false,
                     contentType: false,
@@ -806,13 +806,13 @@ if(NB_FILES > 0 && ($adminContext->editAllowed || $adminContext->addAllowed)){ ?
                         'success',
                         response && response.message
                             ? response.message
-                            : window.PandaoAdmin.messages.mediaReplaced
+                            : window.DevCarlAdmin.messages.mediaReplaced
                     );
                 }).fail(function (xhr) {
                     const response = xhr.responseJSON;
                     const message = response && response.error && response.error.message
                         ? response.error.message
-                        : window.PandaoAdmin.messages.mediaReplaceFailed;
+                        : window.DevCarlAdmin.messages.mediaReplaceFailed;
                     showModuleMediaFeedback(input, 'danger', message);
                 }).always(function () {
                     input.value = '';
@@ -834,15 +834,15 @@ if(NB_FILES > 0 && ($adminContext->editAllowed || $adminContext->addAllowed)){ ?
                 
                 $('#'+id).uploadifive({
                     'formData'         : {
-                        'csrf_token' : window.PandaoAdmin.csrfToken,
-                        'token' : window.PandaoAdmin.uploadToken,
-                        'module' : window.PandaoAdmin.module,
-                        'dir' : window.PandaoAdmin.module,
-                        'item_id' : window.PandaoAdmin.itemId,
+                        'csrf_token' : window.DevCarlAdmin.csrfToken,
+                        'token' : window.DevCarlAdmin.uploadToken,
+                        'module' : window.DevCarlAdmin.module,
+                        'dir' : window.DevCarlAdmin.module,
+                        'item_id' : window.DevCarlAdmin.itemId,
                         'lang' : lang
                     },
                     'headers' : { 'X-Requested-With' : 'XMLHttpRequest' },
-                    'buttonText'     : window.PandaoAdmin.messages.chooseFileHtml,
+                    'buttonText'     : window.DevCarlAdmin.messages.chooseFileHtml,
                     'fileTypeDesc'     : 'Files',
                     'fileTypeExts'     : '<?php foreach (array_keys($adminContext->allowableExts) as $file_ext) echo "*." . $file_ext . ";*." . mb_strtoupper($file_ext, "UTF-8") . ";"; ?>',
                     'multi'            : (max_file > 1),

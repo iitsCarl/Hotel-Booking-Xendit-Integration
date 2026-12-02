@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\DbUtils;
 
 if (!defined('PMS_ROUTED_HANDLER')) {
     http_response_code(404);

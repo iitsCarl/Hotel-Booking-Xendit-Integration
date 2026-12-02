@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\DateUtils;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\DateUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -402,7 +402,7 @@ $moduleThemes = [
                     </div>
                 </section>
             <?php endif; ?>
-            <?php Pandao\Common\Core\Extensions\Hooks::dispatch('admin.dashboard', $adminContext); ?>
+            <?php DevCarl\Common\Core\Extensions\Hooks::dispatch('admin.dashboard', $adminContext); ?>
         </main>
     </div>
 </div>

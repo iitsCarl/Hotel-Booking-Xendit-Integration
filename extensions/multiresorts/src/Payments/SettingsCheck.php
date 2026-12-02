@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Payments;
+namespace DevCarl\Extensions\Multiresorts\Payments;
 
 /**
  * Checks of the payment settings that concern several fields: the keys of a
@@ -13,7 +13,7 @@ final class SettingsCheck
     }
 
     /**
-     * Settings validator declared to Pandao CMS, also used for the hotels.
+     * Settings validator declared to DevCarl CMS, also used for the hotels.
      *
      * @param array<string,mixed> $values
      * @return array<string,string> Field => "[TEXT_KEY]".

@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Booking\RoomUnits;
-use Pandao\Extensions\Multiresorts\Calendars\CalendarExport;
-use Pandao\Extensions\Multiresorts\Calendars\IcalWriter;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\CalendarRepository;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\RoomUnits;
+use DevCarl\Extensions\Multiresorts\Calendars\CalendarExport;
+use DevCarl\Extensions\Multiresorts\Calendars\IcalWriter;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\CalendarRepository;
 
 /**
  * Feed of a room read by a platform (system route, without session): its

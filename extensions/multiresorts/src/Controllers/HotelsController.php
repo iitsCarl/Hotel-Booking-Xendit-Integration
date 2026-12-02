@@ -1,27 +1,27 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\DemoVisitors;
-use Pandao\Common\Services\RateLimiter;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Controllers\PageController;
-use Pandao\Extensions\Multiresorts\Booking\BookingRecaptcha;
-use Pandao\Extensions\Multiresorts\Booking\AvailabilityRequests;
-use Pandao\Extensions\Multiresorts\Booking\Cart;
-use Pandao\Extensions\Multiresorts\Booking\CustomerDetails;
-use Pandao\Extensions\Multiresorts\Booking\SearchRequest;
-use Pandao\Extensions\Multiresorts\Booking\SelectionService;
-use Pandao\Extensions\Multiresorts\Booking\SelectionSummary;
-use Pandao\Extensions\Multiresorts\Edition;
-use Pandao\Extensions\Multiresorts\Pricing\AvailabilityCalendar;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\ActivityRepository;
-use Pandao\Extensions\Multiresorts\Repositories\CatalogRepository;
-use Pandao\Extensions\Multiresorts\Repositories\ReviewRepository;
-use Pandao\Extensions\Multiresorts\Settings;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\DemoVisitors;
+use DevCarl\Common\Services\RateLimiter;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Controllers\PageController;
+use DevCarl\Extensions\Multiresorts\Booking\BookingRecaptcha;
+use DevCarl\Extensions\Multiresorts\Booking\AvailabilityRequests;
+use DevCarl\Extensions\Multiresorts\Booking\Cart;
+use DevCarl\Extensions\Multiresorts\Booking\CustomerDetails;
+use DevCarl\Extensions\Multiresorts\Booking\SearchRequest;
+use DevCarl\Extensions\Multiresorts\Booking\SelectionService;
+use DevCarl\Extensions\Multiresorts\Booking\SelectionSummary;
+use DevCarl\Extensions\Multiresorts\Edition;
+use DevCarl\Extensions\Multiresorts\Pricing\AvailabilityCalendar;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\ActivityRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\CatalogRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\ReviewRepository;
+use DevCarl\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
  * Hotels page (page model multiresorts_hotels) and hotel pages (article model
@@ -180,7 +180,7 @@ final class HotelsController extends PageController
     /**
      * Published reviews of a hotel, the latest first, by page (?reviews=2).
      *
-     * @param \Pandao\Extensions\Multiresorts\Models\Hotel $hotel
+     * @param \DevCarl\Extensions\Multiresorts\Models\Hotel $hotel
      * @return array{list:array,page:int,pages:int,unverified:bool}
      */
     private function reviews($hotel): array
@@ -297,7 +297,7 @@ final class HotelsController extends PageController
     /**
      * Themes of hotels, by name, each once.
      *
-     * @param array<int,\Pandao\Extensions\Multiresorts\Models\Hotel> $hotels
+     * @param array<int,\DevCarl\Extensions\Multiresorts\Models\Hotel> $hotels
      * @return array<int,string> Tag id => name.
      */
     public static function themes(array $hotels): array

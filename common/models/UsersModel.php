@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Common\Models;
+namespace DevCarl\Common\Models;
 
-use Pandao\Common\Utils\AuthUtils;
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\AuthUtils;
+use DevCarl\Common\Utils\DbUtils;
 
 class UsersModel
 {

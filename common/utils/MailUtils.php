@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Common\Utils;
+namespace DevCarl\Common\Utils;
 
-use Pandao\Common\Services\BrandingService;
-use Pandao\Common\Services\MicrosoftOAuthTokenProvider;
-use Pandao\Admin\Models\SettingsModel;
+use DevCarl\Common\Services\BrandingService;
+use DevCarl\Common\Services\MicrosoftOAuthTokenProvider;
+use DevCarl\Admin\Models\SettingsModel;
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 use League\OAuth2\Client\Provider\GenericProvider;

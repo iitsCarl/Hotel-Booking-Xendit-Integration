@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Core\Extensions;
+namespace DevCarl\Common\Core\Extensions;
 
 /**
  * Failure raised while reading, loading or migrating an extension.

@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Common\Core\Extensions;
+namespace DevCarl\Common\Core\Extensions;
 
-use Pandao\Common\Services\OptionStore;
+use DevCarl\Common\Services\OptionStore;
 
 /**
  * Runs the scheduled tasks declared by the loaded extensions whose interval
@@ -107,7 +107,7 @@ final class CronRunner
     }
 
     /**
-     * Note a run started by the cron of the server ("php bin/pandao cron"),
+     * Note a run started by the cron of the server ("php bin/devcarl cron"),
      * with the PHP that runs it, which the host may set apart from the site's.
      */
     public function recordCommandLine(int $now): void

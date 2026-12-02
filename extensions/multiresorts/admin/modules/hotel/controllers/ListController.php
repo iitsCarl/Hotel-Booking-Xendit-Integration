@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Admin\Modules\Hotel\Controllers;
+namespace DevCarl\Admin\Modules\Hotel\Controllers;
 
-use Pandao\Extensions\Multiresorts\Admin\PropertyList;
-use Pandao\Extensions\Multiresorts\Admin\SingleProperty;
-use Pandao\Extensions\Multiresorts\Edition;
+use DevCarl\Extensions\Multiresorts\Admin\PropertyList;
+use DevCarl\Extensions\Multiresorts\Admin\SingleProperty;
+use DevCarl\Extensions\Multiresorts\Edition;
 
 /**
  * The list of the properties, in Multi Resorts. Panda Resort has one: "My property" opens its form, or the form of

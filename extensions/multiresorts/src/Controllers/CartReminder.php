@@ -1,16 +1,16 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Booking\BookingService;
-use Pandao\Extensions\Multiresorts\Booking\Cart;
-use Pandao\Extensions\Multiresorts\Booking\CartReminderData;
-use Pandao\Extensions\Multiresorts\Booking\SearchRequest;
-use Pandao\Extensions\Multiresorts\Models\Hotel;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\CatalogRepository;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\BookingService;
+use DevCarl\Extensions\Multiresorts\Booking\Cart;
+use DevCarl\Extensions\Multiresorts\Booking\CartReminderData;
+use DevCarl\Extensions\Multiresorts\Booking\SearchRequest;
+use DevCarl\Extensions\Multiresorts\Models\Hotel;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\CatalogRepository;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
  * "Complete your booking": a visitor who chose rooms and went on to another

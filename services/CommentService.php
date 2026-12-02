@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Common\Services\DemoVisitors;
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Common\Services\DemoVisitors;
+use DevCarl\Common\Utils\DbUtils;
 
 class CommentService
 {

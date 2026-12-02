@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Reviews;
+namespace DevCarl\Extensions\Multiresorts\Reviews;
 
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\BookingRepository;
-use Pandao\Extensions\Multiresorts\Repositories\ReviewRepository;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\BookingRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\ReviewRepository;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
- * Scheduled task (php bin/pandao cron): the guests of the stays that ended
+ * Scheduled task (php bin/devcarl cron): the guests of the stays that ended
  * in the last days are invited once, by e-mail and in the day, to review
  * their stay, where the site and their hotel ask for reviews.
  */

@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\IconCatalog;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\IconCatalog;
 
 /**
  * Styles and scripts added to the administration (admin.head action): the
@@ -20,7 +20,7 @@ final class AdminAssets
 
     public static function head($adminContext): void
     {
-        // The dashboard, a page of Pandao CMS without module: the start of the catalogue comes first.
+        // The dashboard, a page of DevCarl CMS without module: the start of the catalogue comes first.
         if (!defined('MODULE') && ($_GET['module'] ?? '') === 'dashboard') {
             echo '<script src="' . HtmlUtils::escape(UrlUtils::extensionAsset('multiresorts', 'js/admin-dashboard.js')) . '" defer></script>' . "\n";
             return;

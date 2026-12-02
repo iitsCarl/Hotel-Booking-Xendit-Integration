@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
 use PDO;
-use Pandao\Common\Utils\MailUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Models\Hotel;
-use Pandao\Extensions\Multiresorts\Payments\PaymentMethod;
-use Pandao\Extensions\Multiresorts\Payments\PaymentService;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Common\Utils\MailUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Models\Hotel;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentMethod;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentService;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * E-mails of a booking, from the templates of the E-mails module in the

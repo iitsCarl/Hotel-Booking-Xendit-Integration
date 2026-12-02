@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Utils;
+namespace DevCarl\Common\Utils;
 
 /**
  * Class FileUtils
@@ -417,7 +417,7 @@ class FileUtils
 
     private static function temporaryImagePath($directory)
     {
-        $path = @tempnam($directory, '.pandao-img-');
+        $path = @tempnam($directory, '.devcarl-img-');
         return is_string($path) && $path !== '' ? $path : false;
     }
 
@@ -439,7 +439,7 @@ class FileUtils
                 }
                 $finalPaths[$final] = true;
                 if (is_file($final) || is_link($final)) {
-                    $backup = $final . '.pandao-backup-' . bin2hex(random_bytes(6));
+                    $backup = $final . '.devcarl-backup-' . bin2hex(random_bytes(6));
                     if (!@rename($final, $backup)) {
                         throw new \RuntimeException('Unable to back up the existing image output.');
                     }

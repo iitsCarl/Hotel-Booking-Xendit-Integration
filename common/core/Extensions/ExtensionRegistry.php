@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Core\Extensions;
+namespace DevCarl\Common\Core\Extensions;
 
 /**
  * Declarations collected from the register() method of the loaded extensions.
@@ -287,7 +287,7 @@ final class ExtensionRegistry
     }
 
     /**
-     * Task run by "php bin/pandao cron" at most every $intervalMinutes. The
+     * Task run by "php bin/devcarl cron" at most every $intervalMinutes. The
      * handler is instantiated with the database connection and called without
      * arguments. The label names the task on the diagnostic screen, in the
      * words of the users (plain text or "[TEXT_KEY]" of the admin texts).

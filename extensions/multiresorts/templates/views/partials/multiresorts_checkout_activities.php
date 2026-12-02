@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Booking\SelectionSummary;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\SelectionSummary;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -11,9 +11,9 @@ debug_backtrace() || die('Direct access not permitted');
  * during the stay, and the participants. The activities added are listed
  * with their price. Rendered again after each change.
  *
- * @var array<int,array{activity:\Pandao\Extensions\Multiresorts\Pricing\Activity,slots:array}> $activitiesOffered
+ * @var array<int,array{activity:\DevCarl\Extensions\Multiresorts\Pricing\Activity,slots:array}> $activitiesOffered
  * @var array{adults:int,children:int} $activitiesParty
- * @var \Pandao\Extensions\Multiresorts\Booking\CartQuote $quote
+ * @var \DevCarl\Extensions\Multiresorts\Booking\CartQuote $quote
  */
 $duration = static function (int $minutes): string {
     return ViewHelper::duration($minutes);

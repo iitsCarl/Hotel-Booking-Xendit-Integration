@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
 /**
  * Class of the filters displayed in the search engine in the listing of a module

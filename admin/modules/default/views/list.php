@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Admin\Models\ModuleModel;
-use Pandao\Common\Utils\DateUtils;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Admin\Models\ModuleModel;
+use DevCarl\Common\Utils\DateUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 // The list of the pages chooses the home page of the site, a single one.
 $homePageList = 'pm_' . MODULE === ModuleModel::HOME_PAGE_TABLE;
@@ -113,7 +113,7 @@ if (NB_FILES > 0 && !empty($items)) {
                     </a>
                     <?php
                 }
-                $contentHeaderActions = (string) Pandao\Common\Core\Extensions\Hooks::filter(
+                $contentHeaderActions = (string) DevCarl\Common\Core\Extensions\Hooks::filter(
                     'admin.list_actions',
                     (string) ob_get_clean(),
                     MODULE,

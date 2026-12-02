@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\StrUtils;
 
 /**
  * Pages of the activities: an alias for each activity that has none (from its

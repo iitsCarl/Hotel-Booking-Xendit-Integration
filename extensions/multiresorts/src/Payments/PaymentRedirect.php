@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Payments;
+namespace DevCarl\Extensions\Multiresorts\Payments;
 
 /**
  * Way to the payment page of a provider (Stripe, PayPal) after a form.
  *
- * The policy of Pandao CMS (form-action 'self') also covers the redirects of
+ * The policy of DevCarl CMS (form-action 'self') also covers the redirects of
  * a form: a POST answered by a redirect to another site is blocked by the
  * browser, and the guest stays on the page with a booking waiting for its
  * payment. The POST therefore redirects to the booking page of the site,

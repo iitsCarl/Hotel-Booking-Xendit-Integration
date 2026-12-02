@@ -1,16 +1,16 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Repositories\BookingRepository;
-use Pandao\Extensions\Multiresorts\Repositories\ReviewRepository;
-use Pandao\Extensions\Multiresorts\Reviews\ReviewMailer;
-use Pandao\Extensions\Multiresorts\Reviews\ReviewRules;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Repositories\BookingRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\ReviewRepository;
+use DevCarl\Extensions\Multiresorts\Reviews\ReviewMailer;
+use DevCarl\Extensions\Multiresorts\Reviews\ReviewRules;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * Reviews of the hotels of the user (module=hotel_review&view=list): those

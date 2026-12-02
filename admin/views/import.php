@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -63,7 +63,7 @@ $counts = static function (array $values) use ($countLabels): string {
     <div class="row">
         <main class="col-md-9 ms-sm-auto col-lg-10 px-md-5">
             <?php
-            $contentHeaderTitle = $text('IMPORT_TITLE', 'Import a Pandao CMS 7 site');
+            $contentHeaderTitle = $text('IMPORT_TITLE', 'Import a DevCarl CMS 7 site');
             $contentHeaderIcon = 'file-arrow-down';
             require __DIR__ . '/partials/content_header.php';
             ?>
@@ -74,7 +74,7 @@ $counts = static function (array $values) use ($countLabels): string {
                 <div class="alert alert-danger alert-dismissible fade show" role="alert"></div>
             </div>
 
-            <p class="mb-4"><?php echo HtmlUtils::escape($text('IMPORT_INTRO', 'Bring the content of your Pandao CMS 7 site into this site: its languages, pages, articles, menus, widgets, slides, media, comments, messages, accounts, texts, e-mails, logos and settings, with their addresses. Your old site is only read: it keeps working until you point your domain to this one.')); ?></p>
+            <p class="mb-4"><?php echo HtmlUtils::escape($text('IMPORT_INTRO', 'Bring the content of your DevCarl CMS 7 site into this site: its languages, pages, articles, menus, widgets, slides, media, comments, messages, accounts, texts, e-mails, logos and settings, with their addresses. Your old site is only read: it keeps working until you point your domain to this one.')); ?></p>
 
             <?php if (is_array($importState)) { ?>
                 <section class="card admin-panel-card mb-4" data-import-run data-url="module=import" data-token="<?php echo HtmlUtils::escape($csrf_token); ?>"

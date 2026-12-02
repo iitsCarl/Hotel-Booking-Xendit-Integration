@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts;
+namespace DevCarl\Extensions\Multiresorts;
 
 /**
  * Icons offered for the facilities of hotels and rooms, by group (text

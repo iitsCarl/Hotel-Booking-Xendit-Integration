@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Core\Extensions;
+namespace DevCarl\Common\Core\Extensions;
 
 /**
  * Health of the scheduled tasks, for the diagnostic screen and the
@@ -166,7 +166,7 @@ final class TaskHealth
     {
         $php = self::phpBinary($commandLinePhp, $siteBinary, $binDir, $exists);
 
-        return self::quote($php) . ' ' . self::quote(rtrim(str_replace('\\', '/', $siteRoot), '/') . '/bin/pandao') . ' cron';
+        return self::quote($php) . ' ' . self::quote(rtrim(str_replace('\\', '/', $siteRoot), '/') . '/bin/devcarl') . ' cron';
     }
 
     /**

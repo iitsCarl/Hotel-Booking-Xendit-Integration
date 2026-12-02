@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Admin\Modules\Availability_request\Controllers;
+namespace DevCarl\Admin\Modules\Availability_request\Controllers;
 
-use Pandao\Extensions\Multiresorts\Admin\AvailabilityRequestsScreen;
+use DevCarl\Extensions\Multiresorts\Admin\AvailabilityRequestsScreen;
 
 /**
  * A request is answered from its screen; it has no form.

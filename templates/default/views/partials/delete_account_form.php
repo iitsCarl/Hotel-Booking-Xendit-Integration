@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 /**
  * Deletion of the account by the customer (right to erasure), confirmed by

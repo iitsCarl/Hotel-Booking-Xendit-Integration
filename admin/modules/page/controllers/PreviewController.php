@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Admin\Modules\Page\Controllers;
+namespace DevCarl\Admin\Modules\Page\Controllers;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Admin\Core\Helpers;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Admin\Core\Helpers;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\HtmlUtils;
 use PDO;
 
 class PreviewController extends ModuleController

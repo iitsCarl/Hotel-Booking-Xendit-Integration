@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Currency;
+namespace DevCarl\Extensions\Multiresorts\Currency;
 
-use Pandao\Extensions\Multiresorts\Payments\HttpClient;
-use Pandao\Extensions\Multiresorts\Payments\PaymentException;
+use DevCarl\Extensions\Multiresorts\Payments\HttpClient;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentException;
 
 /**
- * Scheduled task (php bin/pandao cron): the reference rates of the European
+ * Scheduled task (php bin/devcarl cron): the reference rates of the European
  * Central Bank, read every few hours when the site has more than one
  * currency. The Bank publishes them once a working day; a failed reading
  * keeps the rates read before, and is told on the diagnostic screen.

@@ -1,9 +1,9 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Payments\PaymentMethod;
-use Pandao\Extensions\Multiresorts\Repositories\PaymentRepository;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentMethod;
+use DevCarl\Extensions\Multiresorts\Repositories\PaymentRepository;
 
 debug_backtrace() || die('Direct access not permitted');
 

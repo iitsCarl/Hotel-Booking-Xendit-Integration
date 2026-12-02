@@ -1,15 +1,15 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Import\Legacy;
+namespace DevCarl\Extensions\Multiresorts\Import\Legacy;
 
-use Pandao\Common\Services\OptionStore;
-use Pandao\Common\Utils\AuthUtils;
-use Pandao\Extensions\Multiresorts\Calendars\CalendarPlatform;
-use Pandao\Extensions\Multiresorts\Demo\NewSite;
-use Pandao\Extensions\Multiresorts\Edition;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\BookingRepository;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Common\Services\OptionStore;
+use DevCarl\Common\Utils\AuthUtils;
+use DevCarl\Extensions\Multiresorts\Calendars\CalendarPlatform;
+use DevCarl\Extensions\Multiresorts\Demo\NewSite;
+use DevCarl\Extensions\Multiresorts\Edition;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\BookingRepository;
+use DevCarl\Extensions\Multiresorts\Settings;
 use PDO;
 use RuntimeException;
 
@@ -30,7 +30,7 @@ final class LegacyImporter
     /** Option (scope multiresorts) keeping what each step imported and its notes. */
     public const REPORT = 'import_report';
 
-    /** Settings of Pandao CMS the old site had under the same name (config/config.php). */
+    /** Settings of DevCarl CMS the old site had under the same name (config/config.php). */
     private const CORE_SETTINGS = ['SITE_TITLE', 'TIME_ZONE', 'DATE_FORMAT', 'TIME_FORMAT', 'CURRENCY_ENABLED', 'CURRENCY_POS', 'LANG_ENABLED',
         'ADMIN_LANG_FILE', 'ENABLE_COOKIES_NOTICE', 'OWNER', 'EMAIL', 'ADDRESS', 'PHONE', 'MOBILE', 'FAX', 'SENDER_EMAIL', 'SENDER_NAME',
         'USE_SMTP', 'SMTP_SECURITY', 'SMTP_AUTH', 'SMTP_HOST', 'SMTP_USER', 'SMTP_PASS', 'SMTP_PORT', 'GMAPS_API_KEY'];
@@ -221,7 +221,7 @@ final class LegacyImporter
     /**
      * Why this site cannot receive the old one, or null. The import replaces
      * the content of the site: it only goes into a new site (NewSite, its
-     * home page still the sample of Pandao CMS or the demo), and a site that
+     * home page still the sample of DevCarl CMS or the demo), and a site that
      * took bookings of its own is not new either. Panda Resort manages one
      * property: an old site of several hotels goes into Panda Multi Resorts.
      * An import already started goes on, whatever the site shows since.
@@ -1383,7 +1383,7 @@ final class LegacyImporter
 
     /**
      * Settings of the old site: its payment settings and its availability
-     * requests as those of the extension, then the settings of Pandao CMS
+     * requests as those of the extension, then the settings of DevCarl CMS
      * it had under the same name, written to config/config.php. Secrets go
      * from a file to the other and are never shown.
      */

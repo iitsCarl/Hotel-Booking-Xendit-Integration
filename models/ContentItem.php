@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Models;
+namespace DevCarl\Models;
 
 /**
  * Content resolved by an extension under a page, at /{lang}/{page-alias}/{item-alias}.

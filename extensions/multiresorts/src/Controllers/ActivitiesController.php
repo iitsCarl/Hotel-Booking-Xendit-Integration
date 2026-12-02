@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Controllers\PageController;
-use Pandao\Extensions\Multiresorts\Booking\Cart;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\ActivityRepository;
-use Pandao\Extensions\Multiresorts\Repositories\CatalogRepository;
-use Pandao\Extensions\Multiresorts\Repositories\PricingRepository;
+use DevCarl\Controllers\PageController;
+use DevCarl\Extensions\Multiresorts\Booking\Cart;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\ActivityRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\CatalogRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\PricingRepository;
 
 /**
  * Activities page (page model multiresorts_activities) and activity pages

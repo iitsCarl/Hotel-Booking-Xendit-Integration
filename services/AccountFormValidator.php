@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Models\DTO\SignupForm;
+use DevCarl\Models\DTO\SignupForm;
 
 final class AccountFormValidator
 {

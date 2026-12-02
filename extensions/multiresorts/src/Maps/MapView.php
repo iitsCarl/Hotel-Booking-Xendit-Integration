@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Maps;
+namespace DevCarl\Extensions\Multiresorts\Maps;
 
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Core\Services\AssetsManager;
-use Pandao\Extensions\Multiresorts\Booking\SearchRequest;
-use Pandao\Extensions\Multiresorts\Models\Hotel;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Core\Services\AssetsManager;
+use DevCarl\Extensions\Multiresorts\Booking\SearchRequest;
+use DevCarl\Extensions\Multiresorts\Models\Hotel;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
  * What the maps of the front pages show, handed to public/js/map.js as JSON.

@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Common\Utils\FileUtils;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\FileUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\StrUtils;
 use PDO;
 
 class MediaModel

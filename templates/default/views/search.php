@@ -1,8 +1,8 @@
 <?php
 //-----------------------------------
 // Search page: its form, then the pages and articles that answer the query
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 $searchLabel = (string) ($siteContext->texts['SEARCH'] ?? 'Search');
 

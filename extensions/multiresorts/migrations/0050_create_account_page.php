@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Create the "My account" page (model signup of Pandao CMS: sign-up, log-in,
+ * Create the "My account" page (model signup of DevCarl CMS: sign-up, log-in,
  * forgotten password, then the customer area) in every language, unless a
  * page already uses that model, and add it at the end of the main menu. Search
  * engines do not index it; the entry stays editable in the Menus module.

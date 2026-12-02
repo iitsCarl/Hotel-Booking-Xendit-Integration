@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 ?>
 <section id="page">

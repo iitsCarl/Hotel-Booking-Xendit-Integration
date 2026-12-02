@@ -1,10 +1,10 @@
 <?php
 
-use Pandao\Extensions\Multiresorts\Demo\DemoMedia;
-use Pandao\Extensions\Multiresorts\Demo\DemoSite;
+use DevCarl\Extensions\Multiresorts\Demo\DemoMedia;
+use DevCarl\Extensions\Multiresorts\Demo\DemoSite;
 
 /**
- * A hotel website in place of the samples of Pandao CMS: slides of hotels,
+ * A hotel website in place of the samples of DevCarl CMS: slides of hotels,
  * blocks of the home page, text of the footer, travel articles in the blog,
  * the sample page out of the menu (src/Demo/DemoSite.php, content in
  * demo/site.php, photos under CC0 in demo/photos). Only the samples left as

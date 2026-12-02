@@ -1,18 +1,18 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Setup;
+namespace DevCarl\Extensions\Multiresorts\Setup;
 
-use Pandao\Common\Services\OptionStore;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Extensions\Multiresorts\Demo\NewSite;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Common\Services\OptionStore;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Extensions\Multiresorts\Demo\NewSite;
+use DevCarl\Extensions\Multiresorts\Settings;
 use PDO;
 
 /**
  * On a site that has its own content (Demo\NewSite), nothing of the extension
  * shows before a property is published. Installed there for the first time,
  * the extension puts the pages it created and its widgets out of sight (not
- * published): Pandao CMS then leaves their entries out of the menus and
+ * published): DevCarl CMS then leaves their entries out of the menus and
  * their addresses out of the sitemap, and the home page keeps its blocks.
  *
  * The first property published brings everything back, without screens to go
@@ -30,7 +30,7 @@ final class WaitingContent
     /** Option (scope multiresorts): what waits, ['pages' => [id => page model], 'widgets' => [id => widget type]]. */
     public const OPTION = 'waiting_content';
 
-    /** State of a page or widget that Pandao CMS lists as not published. */
+    /** State of a page or widget that DevCarl CMS lists as not published. */
     private const NOT_PUBLISHED = 2;
 
     /** @var PDO|false */
@@ -152,7 +152,7 @@ final class WaitingContent
 
     /**
      * What the first installation put on the site and a visitor would see:
-     * the pages of the models of the extension, the pages of Pandao CMS it
+     * the pages of the models of the extension, the pages of DevCarl CMS it
      * created for its customers (My account, privacy policy of a site that
      * had none), from the time of its first migration, and its widgets.
      *

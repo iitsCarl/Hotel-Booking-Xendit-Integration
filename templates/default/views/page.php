@@ -2,9 +2,9 @@
 //-----------------------------------
 // CSS / JS used in this model
 
-use Pandao\Common\Utils\FileUtils;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\FileUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 //-----------------------------------
 // Page model ?>

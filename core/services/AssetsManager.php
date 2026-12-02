@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Core\Services;
+namespace DevCarl\Core\Services;
 
 class AssetsManager
 {

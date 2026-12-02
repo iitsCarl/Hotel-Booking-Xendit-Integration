@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Payments;
+namespace DevCarl\Extensions\Multiresorts\Payments;
 
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
- * Scheduled task (php bin/pandao cron): the guests whose booking waits for
+ * Scheduled task (php bin/devcarl cron): the guests whose booking waits for
  * its payment are reminded once while there is time to pay (unless the
  * settings say not to), and the bookings left unpaid after their deadline are
  * cancelled, their rooms released and the guests told.

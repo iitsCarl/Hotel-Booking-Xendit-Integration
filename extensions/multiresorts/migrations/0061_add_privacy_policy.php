@@ -3,8 +3,8 @@
 /**
  * Privacy: the texts of the online bookings in the privacy policy (hook
  * front.privacy), the message of the forms refused on the public demo, and,
- * for a site installed before Pandao CMS had one, the privacy policy page
- * (page model "privacy") with the template of Pandao CMS, in the footer
+ * for a site installed before DevCarl CMS had one, the privacy policy page
+ * (page model "privacy") with the template of DevCarl CMS, in the footer
  * menu. Existing texts, pages and menu entries are left untouched; other
  * languages use the English text.
  */

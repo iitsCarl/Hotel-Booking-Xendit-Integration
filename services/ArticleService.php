@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Models\Article;
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Models\Article;
+use DevCarl\Common\Utils\DbUtils;
 use PDO;
 
 class ArticleService

@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Admin\Modules\Legacy_import\Controllers;
+namespace DevCarl\Admin\Modules\Legacy_import\Controllers;
 
-use Pandao\Extensions\Multiresorts\Admin\ImportScreen;
+use DevCarl\Extensions\Multiresorts\Admin\ImportScreen;
 
 /**
  * The import has no form: its screen does everything.

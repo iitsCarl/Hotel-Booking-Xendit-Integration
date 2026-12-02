@@ -1,6 +1,6 @@
 <?php
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Core\Services\AssetsManager;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Core\Services\AssetsManager;
 debug_backtrace() || die('Direct access not permitted');
 
 $template = defined('PMS_TEMPLATE') && preg_match('/^[a-z0-9_-]+$/i', PMS_TEMPLATE)

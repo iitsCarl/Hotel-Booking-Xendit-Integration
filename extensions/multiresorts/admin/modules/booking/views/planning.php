@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Admin\Bookings\Planning;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Admin\Bookings\Planning;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 debug_backtrace() || die('Direct access not permitted');
 

@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Demo;
+namespace DevCarl\Extensions\Multiresorts\Demo;
 
-use Pandao\Common\Utils\FileUtils;
+use DevCarl\Common\Utils\FileUtils;
 use PDO;
 
 /**
@@ -104,7 +104,7 @@ final class DemoMedia
 
     /**
      * Remove the photos of an item. The files of the demo are deleted; the
-     * others (samples shipped with Pandao CMS) stay on disk, unused, unless
+     * others (samples shipped with DevCarl CMS) stay on disk, unused, unless
      * $allFiles (the demo site replacing photos it has no licence for).
      */
     public function detach(string $module, int $itemId, bool $allFiles = false): void
@@ -135,7 +135,7 @@ final class DemoMedia
 
     /**
      * Sizes of the images of a module, from the config.xml of the extension
-     * or of Pandao CMS.
+     * or of DevCarl CMS.
      *
      * @return array<string,array{int,int}>
      */

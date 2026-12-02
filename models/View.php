@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Models;
+namespace DevCarl\Models;
 
 class View
 {

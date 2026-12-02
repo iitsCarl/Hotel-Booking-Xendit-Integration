@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Extensions\Multiresorts\Demo\DemoCatalog;
-use Pandao\Extensions\Multiresorts\Demo\DemoMedia;
+use DevCarl\Extensions\Multiresorts\Demo\DemoCatalog;
+use DevCarl\Extensions\Multiresorts\Demo\DemoMedia;
 
 /**
  * The catalogue of the demo on a site without any hotel nor destination

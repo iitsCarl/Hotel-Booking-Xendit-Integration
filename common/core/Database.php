@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Core;
+namespace DevCarl\Common\Core;
 
 use \PDO;
 use \PDOException;

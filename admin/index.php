@@ -4,8 +4,8 @@ if (is_file('../config/config.php')) require_once '../config/config.php';
 if(!defined('PMS_ADMIN_FOLDER')) define('PMS_ADMIN_FOLDER', 'admin');
 require_once '../common/core/Autoloader.php';
 
-use Pandao\Admin\Core\AdminBootstrap;
-use Pandao\Admin\Core\Router;
+use DevCarl\Admin\Core\AdminBootstrap;
+use DevCarl\Admin\Core\Router;
 
 define('ADMIN', true);
 

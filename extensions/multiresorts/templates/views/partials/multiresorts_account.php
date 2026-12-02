@@ -1,13 +1,13 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Account\GuestBookings;
-use Pandao\Extensions\Multiresorts\Account\OwnerApplication;
-use Pandao\Extensions\Multiresorts\Booking\CustomerDetails;
-use Pandao\Extensions\Multiresorts\Booking\SelectionSummary;
-use Pandao\Extensions\Multiresorts\Controllers\BookingController;
-use Pandao\Extensions\Multiresorts\Payments\PaymentService;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Account\GuestBookings;
+use DevCarl\Extensions\Multiresorts\Account\OwnerApplication;
+use DevCarl\Extensions\Multiresorts\Booking\CustomerDetails;
+use DevCarl\Extensions\Multiresorts\Booking\SelectionSummary;
+use DevCarl\Extensions\Multiresorts\Controllers\BookingController;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentService;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 

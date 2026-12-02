@@ -67,17 +67,17 @@ foreach ($items as $item) {
 $mediaIds = array_values($mediaIds);
 
 $table = 'pm_' . PMS_HANDLER_MODULE . '_file';
-if (!\Pandao\Common\Utils\DbUtils::dbTableExists($this->pms_db, $table)) {
+if (!\DevCarl\Common\Utils\DbUtils::dbTableExists($this->pms_db, $table)) {
     $respondError(400, 'Invalid media scope.');
     return;
 }
-$hasLanguage = \Pandao\Common\Utils\DbUtils::dbColumnExists(
+$hasLanguage = \DevCarl\Common\Utils\DbUtils::dbColumnExists(
     $this->pms_db,
     $table,
     'lang'
 );
 
-$quotedTable = \Pandao\Common\Utils\DbUtils::quoteIdentifier($table);
+$quotedTable = \DevCarl\Common\Utils\DbUtils::quoteIdentifier($table);
 $scopeSql = '`id_item` = :scope_item_id AND `file` != \'\' AND `type` IN (\'image\', \'other\')';
 $scopeParams = [':scope_item_id' => (int) $itemId];
 if ($hasLanguage) {

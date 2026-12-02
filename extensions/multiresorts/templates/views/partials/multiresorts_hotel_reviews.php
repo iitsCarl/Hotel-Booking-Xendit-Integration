@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Reviews\ReviewRules;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Reviews\ReviewRules;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -12,7 +12,7 @@ debug_backtrace() || die('Direct access not permitted');
  * collected and checked (information owed to the readers of online reviews).
  * Themes may override this partial.
  *
- * @var \Pandao\Extensions\Multiresorts\Models\Hotel $hotel
+ * @var \DevCarl\Extensions\Multiresorts\Models\Hotel $hotel
  * @var array{list:array,page:int,pages:int,unverified:bool} $reviews
  */
 $e = static function ($value): string {

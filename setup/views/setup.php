@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 $escape = static function ($value) {
     return HtmlUtils::escape((string) $value);
@@ -21,7 +21,7 @@ $jsonFlags = JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_
                                 <img src="assets/images/logo-admin.png" alt="Logo" class="me-5 mt-4">
                             </div>
                             <div class="mt-4">
-                                <h1>Welcome to Pandao CMS</h1>
+                                <h1>Welcome to DevCarl CMS</h1>
                                 <p>Fill fields with your information. It will take only a few seconds. You can always modify these parameters later.</p>
                             </div>
                         </div>
@@ -135,7 +135,7 @@ $jsonFlags = JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_
                     </div>
                     
                     <footer class="text-center pb-3 pt-3 text-muted">
-                        &copy; Pandao CMS 2024-<?php echo date('Y'); ?> - All rights reserved
+                        &copy; DevCarl CMS 2024-<?php echo date('Y'); ?> - All rights reserved
                     </footer>
                 </div>
             </form>

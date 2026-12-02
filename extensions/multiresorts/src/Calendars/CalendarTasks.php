@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
-use Pandao\Extensions\Multiresorts\Repositories\CalendarRepository;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\Repositories\CalendarRepository;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * Scheduled task reading the platform calendars that are due. The tasks of

@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Controllers;
+namespace DevCarl\Controllers;
 
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Services\SiteContext;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Services\SiteContext;
 
 class ArticleListController extends Controller
 {

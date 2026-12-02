@@ -1,11 +1,11 @@
 <?php
 
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die ("Direct access not permitted");
 
-$siteContext = Pandao\Services\SiteContext::get();
+$siteContext = DevCarl\Services\SiteContext::get();
 $myPage = $siteContext->currentPage;
 $articles = $myPage->getSingleFeaturedHomeArticle();
 

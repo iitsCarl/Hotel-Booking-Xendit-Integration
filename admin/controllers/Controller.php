@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Admin\Controllers;
+namespace DevCarl\Admin\Controllers;
 
-use Pandao\Admin\Models\AdminContext;
-use Pandao\Admin\Core\Helpers;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\UploadService;
-use Pandao\Common\Utils\FileUtils;
+use DevCarl\Admin\Models\AdminContext;
+use DevCarl\Admin\Core\Helpers;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\UploadService;
+use DevCarl\Common\Utils\FileUtils;
 
 class Controller
 {
@@ -74,7 +74,7 @@ class Controller
                 break;
                 case 'diagnostic' : $title = $adminContext->texts['DIAGNOSTIC'] ?? 'Diagnostic';
                 break;
-                case 'import' : $title = $adminContext->texts['IMPORT_TITLE'] ?? 'Import a Pandao CMS 7 site';
+                case 'import' : $title = $adminContext->texts['IMPORT_TITLE'] ?? 'Import a DevCarl CMS 7 site';
                 break;
                 case 'extensions' :
                 case 'extension_settings' : $title = $adminContext->texts['EXTENSIONS'] ?? 'Extensions';

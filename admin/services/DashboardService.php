@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Admin\Services;
+namespace DevCarl\Admin\Services;
 
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\DbUtils;
 use PDO;
-use Pandao\Common\Services\Ownership;
+use DevCarl\Common\Services\Ownership;
 
 /**
  * Build the administration dashboard from modules already authorised by

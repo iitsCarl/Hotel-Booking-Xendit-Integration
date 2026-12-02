@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Setup;
+namespace DevCarl\Extensions\Multiresorts\Setup;
 
 /**
  * The card of the dashboard that starts the catalogue of a site: while it has

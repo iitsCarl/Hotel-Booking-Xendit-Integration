@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Core\Extensions;
+namespace DevCarl\Common\Core\Extensions;
 
 /**
  * Settings of an extension, declared with ExtensionRegistry::settings(): tabs

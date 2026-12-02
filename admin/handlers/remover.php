@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\PathUtils;
+use DevCarl\Common\Utils\PathUtils;
 
 if (!defined('PMS_ROUTED_HANDLER')) {
     http_response_code(404);

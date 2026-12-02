@@ -1,10 +1,10 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Booking\CartLine;
-use Pandao\Extensions\Multiresorts\Booking\SelectionSummary;
-use Pandao\Extensions\Multiresorts\Pricing\RoomQuote;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\CartLine;
+use DevCarl\Extensions\Multiresorts\Booking\SelectionSummary;
+use DevCarl\Extensions\Multiresorts\Pricing\RoomQuote;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -13,8 +13,8 @@ debug_backtrace() || die('Direct access not permitted');
  * price. With a stay ($roomRow): its offers, the number of rooms chosen for
  * each and the guests of each room (see multiresorts_room_selection.php).
  *
- * @var \Pandao\Extensions\Multiresorts\Models\Room $room
- * @var array{room:\Pandao\Extensions\Multiresorts\Pricing\RoomSpec,quote:RoomQuote,fit:array,hostsAll:bool}|null $roomRow
+ * @var \DevCarl\Extensions\Multiresorts\Models\Room $room
+ * @var array{room:\DevCarl\Extensions\Multiresorts\Pricing\RoomSpec,quote:RoomQuote,fit:array,hostsAll:bool}|null $roomRow
  */
 $roomPhotos = [];
 foreach ($room->images ?? [] as $image) {
@@ -42,7 +42,7 @@ if ($roomQuote !== null) {
 $normalize = static function (string $text): string {
     return rtrim((string) preg_replace('/\s+/u', ' ', mb_strtolower(trim($text))), ' .!');
 };
-$maxUnits = $roomQuote !== null ? min($roomQuote->availableUnits, \Pandao\Extensions\Multiresorts\Booking\RoomSelection::MAX_UNITS) : 0;
+$maxUnits = $roomQuote !== null ? min($roomQuote->availableUnits, \DevCarl\Extensions\Multiresorts\Booking\RoomSelection::MAX_UNITS) : 0;
 ?>
 <article class="mr-room-card<?php echo $roomRow !== null && !$roomBookable ? ' is-unavailable' : ''; ?>" id="room-<?php echo HtmlUtils::escape($room->alias); ?>"
     data-mr-room="<?php echo (int) $room->id; ?>" data-max-adults="<?php echo max(1, (int) $room->maxAdults); ?>" data-max-children="<?php echo max(0, (int) $room->maxChildren); ?>" data-max-people="<?php echo max(1, (int) $room->maxPeople); ?>" data-units="<?php echo (int) $maxUnits; ?>">

@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Repositories;
+namespace DevCarl\Extensions\Multiresorts\Repositories;
 
 use PDO;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Extensions\Multiresorts\Models\HotelActivity;
-use Pandao\Services\SiteContext;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Extensions\Multiresorts\Models\HotelActivity;
+use DevCarl\Services\SiteContext;
 
 /**
  * Published activities of the Activities pages, in the language of the page:

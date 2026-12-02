@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -407,7 +407,7 @@ if (count($ratesHotels) > 1) {
                         $formId = 'mr-profile-' . ($isHotel ? 'hotel' : (int) $profile['room']);
                         ?>
                         <div class="col-xl-6">
-                            <form class="card h-100 mr-profile<?php echo $isHotel ? ' border-primary' : ''; ?>" data-mr-profile data-room="<?php echo $isHotel ? '' : (int) $profile['room']; ?>" data-children="<?php echo $e(json_encode(\Pandao\Extensions\Multiresorts\Admin\Rates\RatesScreen::brackets($values['children']))); ?>" novalidate>
+                            <form class="card h-100 mr-profile<?php echo $isHotel ? ' border-primary' : ''; ?>" data-mr-profile data-room="<?php echo $isHotel ? '' : (int) $profile['room']; ?>" data-children="<?php echo $e(json_encode(\DevCarl\Extensions\Multiresorts\Admin\Rates\RatesScreen::brackets($values['children']))); ?>" novalidate>
                                 <div class="card-header bg-transparent d-flex align-items-center gap-2">
                                     <i class="fa-light fa-fw fa-<?php echo $profile['icon']; ?> text-primary" aria-hidden="true"></i>
                                     <strong><?php echo $e($profile['title']); ?></strong>

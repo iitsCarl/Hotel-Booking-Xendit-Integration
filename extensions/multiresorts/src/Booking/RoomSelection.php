@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\RoomSpec;
+use DevCarl\Extensions\Multiresorts\Pricing\RoomSpec;
 
 /**
  * Rooms chosen for a stay and who sleeps in each: the part of the searched

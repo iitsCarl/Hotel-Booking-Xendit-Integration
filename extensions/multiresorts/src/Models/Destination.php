@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Models;
+namespace DevCarl\Extensions\Multiresorts\Models;
 
-use Pandao\Models\ContentItem;
+use DevCarl\Models\ContentItem;
 
 /**
  * Destination displayed at /{lang}/{destinations-page}/{destination-alias}.

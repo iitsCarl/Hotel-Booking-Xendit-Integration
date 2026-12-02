@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Models\DTO\CommentForm;
+use DevCarl\Models\DTO\CommentForm;
 
 final class CommentFormValidator
 {

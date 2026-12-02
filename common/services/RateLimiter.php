@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Services;
+namespace DevCarl\Common\Services;
 
 /**
  * Limiter for form abuse and credential stuffing.

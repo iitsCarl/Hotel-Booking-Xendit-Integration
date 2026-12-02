@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Import\Legacy;
+namespace DevCarl\Extensions\Multiresorts\Import\Legacy;
 
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * Prices of one room of the legacy Panda Multi Resorts, converted to the

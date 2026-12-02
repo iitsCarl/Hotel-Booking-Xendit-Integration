@@ -1,10 +1,10 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die ('Direct access not permitted');
 
-$siteContext = Pandao\Services\SiteContext::get();
+$siteContext = DevCarl\Services\SiteContext::get();
 $articles = $siteContext->getArticles([
     'limit' => 4,
     'sort' => 'latest'

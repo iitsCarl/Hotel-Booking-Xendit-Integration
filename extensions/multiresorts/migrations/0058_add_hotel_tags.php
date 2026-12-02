@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Themes of a hotel (beach, spa, family…): tags of the Tags module of Pandao
+ * Themes of a hotel (beach, spa, family…): tags of the Tags module of DevCarl
  * CMS, as the legacy had them, offered as a filter on the hotels page. Front
  * texts of the filter; languages other than French use the English text.
  */

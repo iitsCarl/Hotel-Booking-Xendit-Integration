@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Admin\Services\EditLockService;
-use Pandao\Admin\Services\TrashService;
+use DevCarl\Admin\Services\EditLockService;
+use DevCarl\Admin\Services\TrashService;
 
 if (!defined('PMS_ROUTED_HANDLER')) {
     http_response_code(404);

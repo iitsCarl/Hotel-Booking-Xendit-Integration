@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Core\Services\AssetsManager;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Core\Services\AssetsManager;
 
 debug_backtrace() || die ("Direct access not permitted");
 
@@ -34,7 +34,7 @@ if ($firstSlide && !empty($firstSlide['path']) && !$youtubeIdFromUrl($firstSlide
 if (!empty($slides)) { ?>
 	
     <section class="hero-wrapper hero-1 band">
-        <?php $slideshowTexts = Pandao\Services\SiteContext::get()->texts; ?>
+        <?php $slideshowTexts = DevCarl\Services\SiteContext::get()->texts; ?>
         <div class="hero-slider-active owl-carousel" data-prev="<?php echo HtmlUtils::escape($slideshowTexts['PREV'] ?? 'Prev'); ?>" data-next="<?php echo HtmlUtils::escape($slideshowTexts['NEXT'] ?? 'Next'); ?>">
 
             <?php

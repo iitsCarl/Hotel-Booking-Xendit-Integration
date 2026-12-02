@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -11,7 +11,7 @@ debug_backtrace() || die('Direct access not permitted');
  * included. The script sends each change and the summary follows; without
  * script, the button updates the total.
  *
- * @var \Pandao\Extensions\Multiresorts\Pricing\ExtraService[] $extrasOffered
+ * @var \DevCarl\Extensions\Multiresorts\Pricing\ExtraService[] $extrasOffered
  * @var array<int,int> $extrasChosen Service id => quantity.
  * @var string[] $extrasNights
  * @var array $extrasRooms

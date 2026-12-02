@@ -1,19 +1,19 @@
 <?php
 
-namespace Pandao\Core;
+namespace DevCarl\Core;
 
-use Pandao\Controllers\ArticleListController;
-use Pandao\Services\SiteContext;
-use Pandao\Models\Page;
-use Pandao\Models\ContentItem;
-use Pandao\Common\Core\Bootstrap;
-use Pandao\Common\Core\Extensions\ExtensionException;
-use Pandao\Common\Core\Extensions\ExtensionManager;
-use Pandao\Common\Services\AuthHandler;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\RedirectService;
-use Pandao\Common\Services\SiteUpdateNotice;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Controllers\ArticleListController;
+use DevCarl\Services\SiteContext;
+use DevCarl\Models\Page;
+use DevCarl\Models\ContentItem;
+use DevCarl\Common\Core\Bootstrap;
+use DevCarl\Common\Core\Extensions\ExtensionException;
+use DevCarl\Common\Core\Extensions\ExtensionManager;
+use DevCarl\Common\Services\AuthHandler;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\RedirectService;
+use DevCarl\Common\Services\SiteUpdateNotice;
+use DevCarl\Common\Utils\UrlUtils;
 
 class Router
 {

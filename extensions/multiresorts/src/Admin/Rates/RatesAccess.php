@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Rates;
+namespace DevCarl\Extensions\Multiresorts\Admin\Rates;
 
 use PDO;
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\DbUtils;
 
 /**
  * Hotels whose prices the current administration user may read and change:

@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Widgets;
+namespace DevCarl\Extensions\Multiresorts\Widgets;
 
-use Pandao\Extensions\Multiresorts\Models\Destination;
-use Pandao\Extensions\Multiresorts\Models\Hotel;
-use Pandao\Extensions\Multiresorts\Models\Room;
-use Pandao\Extensions\Multiresorts\Repositories\CatalogRepository;
+use DevCarl\Extensions\Multiresorts\Models\Destination;
+use DevCarl\Extensions\Multiresorts\Models\Hotel;
+use DevCarl\Extensions\Multiresorts\Models\Room;
+use DevCarl\Extensions\Multiresorts\Repositories\CatalogRepository;
 
 /**
  * Content of the widgets of the extension (templates/widgets/), in the

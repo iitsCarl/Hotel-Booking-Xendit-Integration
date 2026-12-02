@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Core\Extensions;
+namespace DevCarl\Common\Core\Extensions;
 
 /**
  * Version constraints of extension manifests: comparisons separated by commas,

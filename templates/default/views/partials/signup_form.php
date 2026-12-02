@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Services\AccountFormValidator;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Services\AccountFormValidator;
 
 if(!empty($myPage->text)){ ?>
     <div class="clearfix mb20"><?php echo $myPage->text; ?></div>

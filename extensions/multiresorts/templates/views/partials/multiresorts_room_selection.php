@@ -1,10 +1,10 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -15,8 +15,8 @@ debug_backtrace() || die('Direct access not permitted');
  * sends every change to the server, which prices the rooms again.
  *
  * @var array{rooms:array,units:array,summary:array} $selection
- * @var \Pandao\Extensions\Multiresorts\Models\Hotel $hotel
- * @var \Pandao\Extensions\Multiresorts\Booking\SearchRequest $search
+ * @var \DevCarl\Extensions\Multiresorts\Models\Hotel $hotel
+ * @var \DevCarl\Extensions\Multiresorts\Booking\SearchRequest $search
  */
 $summary = $selection['summary'];
 $roomsById = [];

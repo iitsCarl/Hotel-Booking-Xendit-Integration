@@ -1,9 +1,9 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\ViewHelper;
-use Pandao\Extensions\Multiresorts\Widgets\WidgetData;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Extensions\Multiresorts\Widgets\WidgetData;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -13,7 +13,7 @@ debug_backtrace() || die('Direct access not permitted');
  * leading to its place on the page of its hotel. The name of the hotel is
  * shown when the rooms belong to several. A theme may replace this file.
  *
- * @var \Pandao\Models\Widget $widget
+ * @var \DevCarl\Models\Widget $widget
  * @var \PDO $db
  */
 $featured = (new WidgetData($db))->rooms();

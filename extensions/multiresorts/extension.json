@@ -4,7 +4,7 @@
     "description": "Booking engine for a hotel, resort or guest house: rooms, rates, availabilities, online booking and payments.",
     "version": "9.4.1",
     "requires": {
-        "pandao": "^8.0",
+        "devcarl": "^8.0",
         "php": ">=8.2"
     },
     "multilingual": true,

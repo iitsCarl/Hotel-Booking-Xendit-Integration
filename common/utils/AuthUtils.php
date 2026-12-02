@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Utils;
+namespace DevCarl\Common\Utils;
 
 /**
  * Class AuthUtils
@@ -135,7 +135,7 @@ class AuthUtils
 
     /**
      * Stored form of an unsalted MD5 password hash imported from an older
-     * site (Pandao CMS 7 and its products): the MD5 wrapped in password_hash().
+     * site (DevCarl CMS 7 and its products): the MD5 wrapped in password_hash().
      *
      * @param string $md5 The 32 hexadecimal characters of the old hash.
      * @return string|null Null when the value is not an MD5 hash.

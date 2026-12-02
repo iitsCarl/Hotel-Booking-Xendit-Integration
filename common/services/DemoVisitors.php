@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Common\Services;
+namespace DevCarl\Common\Services;
 
 use PDO;
 
 /**
  * Public demo (PMS_DEMO): what its visitors create on the site (bookings,
- * messages, comments…) is noted, and `php bin/pandao demo:reset`, run every
+ * messages, comments…) is noted, and `php bin/devcarl demo:reset`, run every
  * night, removes it, with the drafts left in the administration by the public
  * account. Nothing is noted on another site, for a request of the site's own
  * address (PMS_DEMO at 0), nor from the command line.

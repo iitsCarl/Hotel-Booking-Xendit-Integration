@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
 use PDO;
-use Pandao\Common\Utils\MailUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\MailUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 /**
  * E-mails telling the hotel what needs it about its platform calendars: a

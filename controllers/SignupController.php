@@ -1,18 +1,18 @@
 <?php
 
-namespace Pandao\Controllers;
+namespace DevCarl\Controllers;
 
-use Pandao\Models\DTO\SignupForm;
-use Pandao\Common\Utils\MailUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Common\Models\UsersModel;
-use Pandao\Services\SiteContext;
-use Pandao\Services\AccountFormValidator;
-use Pandao\Common\Core\Extensions\Hooks;
-use Pandao\Common\Services\AuthHandler;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\RateLimiter;
-use Pandao\Common\Services\RecaptchaVerifier;
+use DevCarl\Models\DTO\SignupForm;
+use DevCarl\Common\Utils\MailUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Common\Models\UsersModel;
+use DevCarl\Services\SiteContext;
+use DevCarl\Services\AccountFormValidator;
+use DevCarl\Common\Core\Extensions\Hooks;
+use DevCarl\Common\Services\AuthHandler;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\RateLimiter;
+use DevCarl\Common\Services\RecaptchaVerifier;
 
 class SignupController extends PageController
 {

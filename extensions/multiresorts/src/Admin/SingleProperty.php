@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
 use PDO;
 
@@ -27,8 +27,8 @@ final class SingleProperty
     public static function id(PDO $db): int
     {
         $trash = '';
-        if (class_exists(\Pandao\Common\Utils\DbUtils::class)) {
-            $exclusion = \Pandao\Common\Utils\DbUtils::dbTrashExclusion($db, 'hotel', 'pm_hotel');
+        if (class_exists(\DevCarl\Common\Utils\DbUtils::class)) {
+            $exclusion = \DevCarl\Common\Utils\DbUtils::dbTrashExclusion($db, 'hotel', 'pm_hotel');
             $trash = $exclusion !== '' ? ' WHERE ' . $exclusion : '';
         }
         $id = $db->query('SELECT MIN(id) FROM pm_hotel' . $trash);

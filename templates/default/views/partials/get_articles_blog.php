@@ -1,9 +1,9 @@
 <?php
 
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Common\Utils\DateUtils;
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Common\Utils\DateUtils;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 $html = '';
 

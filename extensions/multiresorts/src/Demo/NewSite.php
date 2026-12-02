@@ -1,17 +1,17 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Demo;
+namespace DevCarl\Extensions\Multiresorts\Demo;
 
 use PDO;
 
 /**
  * Whether the extension is installed on a new site or on a site that has its
  * own content. The demo dresses only a new site: one whose home page still
- * holds the sample text of Pandao CMS, or already the text of the demo, in
+ * holds the sample text of DevCarl CMS, or already the text of the demo, in
  * every language. A site whose home page was written by its owner keeps
  * everything as it is: no catalogue, brand or contact details of the demo,
  * and no sample rewritten (decision of the user, 2 October 2026, for the
- * extension sold alone as an add-on of Pandao CMS). The import of a legacy
+ * extension sold alone as an add-on of DevCarl CMS). The import of a legacy
  * site, which replaces the content, only goes into a new site either.
  */
 final class NewSite
@@ -44,11 +44,11 @@ final class NewSite
     }
 
     /**
-     * Each language of the home page holds the sample of Pandao CMS or the
+     * Each language of the home page holds the sample of DevCarl CMS or the
      * text of the demo: changed in one of them, the site is its owner's.
      *
      * @param array<int,array<string,mixed>> $rows Rows of the home page (id, lang, text), one per language.
-     * @param array $home The home page of demo/site.php: the fragments of the samples of Pandao CMS, the texts of the demo.
+     * @param array $home The home page of demo/site.php: the fragments of the samples of DevCarl CMS, the texts of the demo.
      */
     public static function fromHome(array $rows, array $home): bool
     {

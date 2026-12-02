@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Core\Services;
+namespace DevCarl\Core\Services;
 
 /**
  * Shared data registry kept as a front-extension point for custom widgets.

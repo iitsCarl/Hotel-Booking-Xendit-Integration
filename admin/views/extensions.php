@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Common\Core\Extensions\ExtensionManager;
-use Pandao\Common\Core\Version;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Core\Extensions\ExtensionManager;
+use DevCarl\Common\Core\Version;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -22,7 +22,7 @@ $statuses = [
     ExtensionManager::STATUS_FILES_MISSING => ['EXTENSION_STATUS_FILES_MISSING', 'Files missing', 'bg-danger'],
     ExtensionManager::STATUS_INCOMPATIBLE => ['EXTENSION_STATUS_INCOMPATIBLE', 'Incompatible', 'bg-danger']
 ];
-$platforms = ['pandao' => 'Pandao CMS', 'php' => 'PHP'];
+$platforms = ['devcarl' => 'DevCarl CMS', 'php' => 'PHP'];
 $disableConfirm = $text('EXTENSION_DISABLE_CONFIRM', 'Disable this extension? Its data is kept.');
 ?>
 
@@ -33,7 +33,7 @@ $disableConfirm = $text('EXTENSION_DISABLE_CONFIRM', 'Disable this extension? It
             $contentHeaderTitle = $text('EXTENSIONS', 'Extensions');
             $contentHeaderIcon = 'puzzle-piece';
             $contentHeaderSubtitle = '<p class="text-muted mb-0">'
-                . HtmlUtils::escape('Pandao CMS ' . Version::CORE . ' · PHP ' . PHP_VERSION)
+                . HtmlUtils::escape('DevCarl CMS ' . Version::CORE . ' · PHP ' . PHP_VERSION)
                 . '</p>';
             require __DIR__ . '/partials/content_header.php';
             ?>

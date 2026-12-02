@@ -1,22 +1,22 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Bookings;
+namespace DevCarl\Extensions\Multiresorts\Admin\Bookings;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesFormat;
-use Pandao\Extensions\Multiresorts\Booking\BookingMailer;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Booking\RoomUnits;
-use Pandao\Extensions\Multiresorts\Calendars\CalendarInput;
-use Pandao\Extensions\Multiresorts\Payments\PaymentMethod;
-use Pandao\Extensions\Multiresorts\Payments\PaymentService;
-use Pandao\Extensions\Multiresorts\Repositories\BookingRepository;
-use Pandao\Extensions\Multiresorts\Repositories\CalendarRepository;
-use Pandao\Extensions\Multiresorts\Repositories\PaymentRepository;
-use Pandao\Extensions\Multiresorts\Repositories\PlanningRepository;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesFormat;
+use DevCarl\Extensions\Multiresorts\Booking\BookingMailer;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Booking\RoomUnits;
+use DevCarl\Extensions\Multiresorts\Calendars\CalendarInput;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentMethod;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentService;
+use DevCarl\Extensions\Multiresorts\Repositories\BookingRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\CalendarRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\PaymentRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\PlanningRepository;
 
 /**
  * Booking sheet of the administration (module=booking&view=form&id=…): the

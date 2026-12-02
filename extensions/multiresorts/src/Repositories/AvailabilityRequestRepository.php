@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Repositories;
+namespace DevCarl\Extensions\Multiresorts\Repositories;
 
 use PDO;
-use Pandao\Extensions\Multiresorts\Booking\AvailabilityRequests;
+use DevCarl\Extensions\Multiresorts\Booking\AvailabilityRequests;
 
 /**
  * Requests of guests for a stay that cannot be booked

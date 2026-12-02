@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Reviews;
+namespace DevCarl\Extensions\Multiresorts\Reviews;
 
-use Pandao\Common\Utils\MailUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Booking\BookingMailer;
+use DevCarl\Common\Utils\MailUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\BookingMailer;
 
 /**
  * E-mails of the reviews, from the templates of the E-mails module in the

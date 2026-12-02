@@ -1,11 +1,11 @@
 <?php
 
-use Pandao\Common\Utils\DateUtils;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\DateUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die ('Direct access not permitted');
 
-$siteContext = Pandao\Services\SiteContext::get();
+$siteContext = DevCarl\Services\SiteContext::get();
 $myPage = $siteContext->currentPage;
 
 $months = $siteContext->getArticlesCountByMonth();

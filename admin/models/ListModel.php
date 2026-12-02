@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
-use Pandao\Admin\Core\Helpers;
-use Pandao\Common\Services\Ownership;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Common\Utils\DateUtils;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Admin\Core\Helpers;
+use DevCarl\Common\Services\Ownership;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\DateUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 class ListModel
 {

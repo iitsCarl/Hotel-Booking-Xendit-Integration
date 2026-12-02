@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Models\Widget;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Core\Services\AssetsManager;
+use DevCarl\Models\Widget;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Core\Services\AssetsManager;
 use PDO;
 
 class WidgetService

@@ -1,6 +1,6 @@
 <?php
 
-use Pandao\Extensions\Multiresorts\Setup\EditionSite;
+use DevCarl\Extensions\Multiresorts\Setup\EditionSite;
 
 /**
  * The site in the words of the edition (src/Setup/EditionSite.php): Panda Resort names the page of the hotels

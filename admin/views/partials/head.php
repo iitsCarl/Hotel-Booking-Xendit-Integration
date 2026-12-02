@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Common\Services\BrandingService;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Common\Services\BrandingService;
 
 debug_backtrace() || die('Direct access not permitted');
 $branding = BrandingService::current();
@@ -21,7 +21,7 @@ $adminMessages = [
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>
-    Pandao CMS
+    DevCarl CMS
     <?php
     echo HtmlUtils::escape(TITLE_ELEMENT);
     if (defined('PMS_SITE_TITLE')) echo ' | ' . HtmlUtils::escape(PMS_SITE_TITLE); ?>
@@ -121,5 +121,5 @@ foreach($assets_js as $js) { ?>
         });
     })
 </script>
-<?php Pandao\Common\Core\Extensions\Hooks::dispatch('admin.head', $adminContext); ?>
+<?php DevCarl\Common\Core\Extensions\Hooks::dispatch('admin.head', $adminContext); ?>
 <?php if(!isset($headModulePath)) echo '</head>';

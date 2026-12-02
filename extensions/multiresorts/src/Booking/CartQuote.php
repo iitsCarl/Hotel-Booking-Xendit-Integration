@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\Coupon;
-use Pandao\Extensions\Multiresorts\Pricing\ExtraService;
-use Pandao\Extensions\Multiresorts\Pricing\Tax;
+use DevCarl\Extensions\Multiresorts\Pricing\Coupon;
+use DevCarl\Extensions\Multiresorts\Pricing\ExtraService;
+use DevCarl\Extensions\Multiresorts\Pricing\Tax;
 
 /**
  * Prices of a booking cart, in cents: rooms (VAT included), taxes and fees
@@ -29,7 +29,7 @@ final class CartQuote
     public $extras;
     /** @var int Services, VAT included. */
     public $extrasAmount = 0;
-    /** @var array<int,array{item:array,activity:?\Pandao\Extensions\Multiresorts\Pricing\Activity,slot:?array,amount:int,vat:int,error:?string}> See ActivitiesCalculator::lines(). */
+    /** @var array<int,array{item:array,activity:?\DevCarl\Extensions\Multiresorts\Pricing\Activity,slot:?array,amount:int,vat:int,error:?string}> See ActivitiesCalculator::lines(). */
     public $activities;
     /** @var int Activities, VAT included. */
     public $activitiesAmount = 0;

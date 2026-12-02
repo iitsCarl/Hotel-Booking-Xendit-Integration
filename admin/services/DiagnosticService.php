@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Admin\Services;
+namespace DevCarl\Admin\Services;
 
-use Pandao\Common\Core\Extensions\CronFallback;
-use Pandao\Common\Core\Extensions\CronRunner;
-use Pandao\Common\Core\Extensions\ExtensionManager;
-use Pandao\Common\Core\Extensions\Hooks;
-use Pandao\Common\Core\Extensions\TaskHealth;
-use Pandao\Common\Core\Version;
-use Pandao\Common\Services\OptionStore;
+use DevCarl\Common\Core\Extensions\CronFallback;
+use DevCarl\Common\Core\Extensions\CronRunner;
+use DevCarl\Common\Core\Extensions\ExtensionManager;
+use DevCarl\Common\Core\Extensions\Hooks;
+use DevCarl\Common\Core\Extensions\TaskHealth;
+use DevCarl\Common\Core\Version;
+use DevCarl\Common\Services\OptionStore;
 use PDO;
 
 /**
@@ -115,7 +115,7 @@ final class DiagnosticService
 
     public function versions(): array
     {
-        $items = [['label' => 'Pandao CMS', 'value' => Version::CORE, 'status' => TaskHealth::OK]];
+        $items = [['label' => 'DevCarl CMS', 'value' => Version::CORE, 'status' => TaskHealth::OK]];
         foreach ($this->extensions !== null ? $this->extensions->listExtensions() : [] as $name => $extension) {
             $manifest = $extension['manifest'];
             $title = $manifest !== null ? (string) $manifest->title : (string) $name;
@@ -136,7 +136,7 @@ final class DiagnosticService
                     break;
                 case ExtensionManager::STATUS_INCOMPATIBLE:
                     $items[] = ['label' => $title, 'value' => $version, 'status' => TaskHealth::ERROR,
-                        'detail' => $this->text('DIAG_EXT_INCOMPATIBLE', 'This extension does not support the installed version of Pandao CMS or PHP.')];
+                        'detail' => $this->text('DIAG_EXT_INCOMPATIBLE', 'This extension does not support the installed version of DevCarl CMS or PHP.')];
                     break;
                 default:
                     $items[] = ['label' => $title, 'value' => $version, 'status' => TaskHealth::ERROR,

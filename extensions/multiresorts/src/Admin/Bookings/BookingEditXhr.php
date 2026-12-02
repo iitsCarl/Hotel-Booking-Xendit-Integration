@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Bookings;
+namespace DevCarl\Extensions\Multiresorts\Admin\Bookings;
 
-use Pandao\Admin\Models\AdminContext;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesFormat;
-use Pandao\Extensions\Multiresorts\Booking\BookingEditor;
-use Pandao\Extensions\Multiresorts\Booking\BookingEditService;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Repositories\BookingRepository;
+use DevCarl\Admin\Models\AdminContext;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesFormat;
+use DevCarl\Extensions\Multiresorts\Booking\BookingEditor;
+use DevCarl\Extensions\Multiresorts\Booking\BookingEditService;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Repositories\BookingRepository;
 
 /**
  * Amounts of the booking form while the hotel edits it (POST

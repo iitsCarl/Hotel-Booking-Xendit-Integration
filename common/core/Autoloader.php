@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao;
+namespace DevCarl;
 
 /**
  * Autoloader class for automatically including PHP files based on class names and namespaces.
@@ -51,10 +51,10 @@ class Autoloader
     }
 
     /**
-     * Map an additional namespace prefix, relative to "Pandao\", to a directory.
+     * Map an additional namespace prefix, relative to "DevCarl\", to a directory.
      * Used by the extension manager to expose the sources of enabled extensions.
      *
-     * @param string $prefix Namespace prefix without the "Pandao\" root, e.g. "Extensions\Hello\".
+     * @param string $prefix Namespace prefix without the "DevCarl\" root, e.g. "Extensions\Hello\".
      * @param string $baseDir Directory containing the classes of this prefix.
      * @return void
      */
@@ -85,7 +85,7 @@ class Autoloader
 
     /**
      * Autoload function that loads the appropriate PHP file based on the class name and namespace.
-     * Removes the "Pandao" namespace from the class name and looks for the file in the corresponding directory.
+     * Removes the "DevCarl" namespace from the class name and looks for the file in the corresponding directory.
      *
      * @param string $class The fully qualified class name.
      * @return void

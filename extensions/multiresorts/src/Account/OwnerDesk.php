@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Account;
+namespace DevCarl\Extensions\Multiresorts\Account;
 
-use Pandao\Common\Models\UsersModel;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Mail\TemplateMailer;
-use Pandao\Extensions\Multiresorts\Repositories\OwnerRequestRepository;
+use DevCarl\Common\Models\UsersModel;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Mail\TemplateMailer;
+use DevCarl\Extensions\Multiresorts\Repositories\OwnerRequestRepository;
 
 /**
  * Applications of hotel owners: sent from the customer area (the site is

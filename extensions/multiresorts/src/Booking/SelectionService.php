@@ -1,11 +1,11 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\AvailabilityCalendar;
-use Pandao\Extensions\Multiresorts\Pricing\RoomQuote;
-use Pandao\Extensions\Multiresorts\Pricing\RoomSpec;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Pricing\AvailabilityCalendar;
+use DevCarl\Extensions\Multiresorts\Pricing\RoomQuote;
+use DevCarl\Extensions\Multiresorts\Pricing\RoomSpec;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * Room choice on a hotel page: the room types quoted for the searched party,

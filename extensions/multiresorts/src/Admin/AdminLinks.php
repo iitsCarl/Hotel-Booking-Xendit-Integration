@@ -1,25 +1,25 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\OptionStore;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Demo\NewSite;
-use Pandao\Extensions\Multiresorts\Edition;
-use Pandao\Extensions\Multiresorts\Import\Legacy\ImportReport;
-use Pandao\Extensions\Multiresorts\Import\Legacy\LegacyImporter;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\AvailabilityRequestRepository;
-use Pandao\Extensions\Multiresorts\Repositories\CalendarRepository;
-use Pandao\Extensions\Multiresorts\Repositories\OwnerRequestRepository;
-use Pandao\Extensions\Multiresorts\Repositories\ReviewRepository;
-use Pandao\Extensions\Multiresorts\Settings;
-use Pandao\Extensions\Multiresorts\Setup\CatalogStart;
-use Pandao\Extensions\Multiresorts\Setup\WaitingContent;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\OptionStore;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Demo\NewSite;
+use DevCarl\Extensions\Multiresorts\Edition;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\ImportReport;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\LegacyImporter;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\AvailabilityRequestRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\CalendarRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\OwnerRequestRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\ReviewRepository;
+use DevCarl\Extensions\Multiresorts\Settings;
+use DevCarl\Extensions\Multiresorts\Setup\CatalogStart;
+use DevCarl\Extensions\Multiresorts\Setup\WaitingContent;
 
 /**
  * Links to the Multi Resorts screens in the administration: a button to the

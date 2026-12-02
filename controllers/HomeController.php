@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Controllers;
+namespace DevCarl\Controllers;
 
 class HomeController extends PageController
 {

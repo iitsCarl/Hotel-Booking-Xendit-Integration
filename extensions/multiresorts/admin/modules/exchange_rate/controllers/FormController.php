@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Admin\Modules\Exchange_rate\Controllers;
+namespace DevCarl\Admin\Modules\Exchange_rate\Controllers;
 
-use Pandao\Extensions\Multiresorts\Admin\ExchangeRatesScreen;
+use DevCarl\Extensions\Multiresorts\Admin\ExchangeRatesScreen;
 
 /**
  * A rate is typed on the screen of the rates; it has no form.

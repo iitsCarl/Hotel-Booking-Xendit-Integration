@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Models\DTO\DynamicFormSubmission;
+use DevCarl\Models\DTO\DynamicFormSubmission;
 
 final class DynamicFormValidator
 {

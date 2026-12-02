@@ -1,7 +1,7 @@
 <?php
-use Pandao\Common\Services\BrandingService;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Services\BrandingService;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 $branding = BrandingService::current();
 $brandingCss = $branding->getCssVariables();

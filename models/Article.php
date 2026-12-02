@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Models;
+namespace DevCarl\Models;
 
-use Pandao\Common\Utils\FileUtils;
-use Pandao\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\FileUtils;
+use DevCarl\Common\Utils\StrUtils;
 
 class Article extends Content
 {

@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Models\DTO\ContactForm;
+use DevCarl\Models\DTO\ContactForm;
 
 final class ContactFormValidator
 {

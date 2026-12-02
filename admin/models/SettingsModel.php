@@ -1,9 +1,9 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
-use Pandao\Common\Core\Database;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Common\Core\Database;
+use DevCarl\Common\Utils\UrlUtils;
 
 class SettingsModel
 {

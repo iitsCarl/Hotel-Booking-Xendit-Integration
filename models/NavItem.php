@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Models;
+namespace DevCarl\Models;
 
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 class NavItem
 {

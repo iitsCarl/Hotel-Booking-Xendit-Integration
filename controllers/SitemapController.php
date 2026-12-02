@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Controllers;
+namespace DevCarl\Controllers;
 
-use Pandao\Services\SitemapService;
+use DevCarl\Services\SitemapService;
 
 class SitemapController
 {

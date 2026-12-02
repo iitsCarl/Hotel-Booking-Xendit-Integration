@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Admin\Services\SeoService;
-use Pandao\Common\Services\RateLimiter;
+use DevCarl\Admin\Services\SeoService;
+use DevCarl\Common\Services\RateLimiter;
 
 if (!defined('PMS_ROUTED_HANDLER')) {
     http_response_code(404);

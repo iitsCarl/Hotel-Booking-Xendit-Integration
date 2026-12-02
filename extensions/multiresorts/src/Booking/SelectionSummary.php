@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
  * Summary of the rooms chosen on a hotel page, shown beside the rooms and

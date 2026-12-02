@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Extensions\Multiresorts\Demo\DemoMedia;
-use Pandao\Extensions\Multiresorts\Demo\DemoSite;
+use DevCarl\Extensions\Multiresorts\Demo\DemoMedia;
+use DevCarl\Extensions\Multiresorts\Demo\DemoSite;
 
 /**
  * The demo again, now with the class suffix of its home widgets (mt-5) and

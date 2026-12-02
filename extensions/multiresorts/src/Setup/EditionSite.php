@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Setup;
+namespace DevCarl\Extensions\Multiresorts\Setup;
 
-use Pandao\Common\Services\OptionStore;
-use Pandao\Extensions\Multiresorts\Edition;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Common\Services\OptionStore;
+use DevCarl\Extensions\Multiresorts\Edition;
+use DevCarl\Extensions\Multiresorts\Settings;
 use PDO;
 
 /**
@@ -53,7 +53,7 @@ final class EditionSite
         Edition::RESORT => ['fr' => ['Nos chambres et suites', 'Séjournez chez nous'], '*' => ['Our rooms and suites', 'Stay with us']]
     ];
 
-    /** State of a page that Pandao CMS lists as not published. */
+    /** State of a page that DevCarl CMS lists as not published. */
     private const NOT_PUBLISHED = 2;
 
     /** @var PDO|false */

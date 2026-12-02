@@ -1,9 +1,9 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Admin\Bookings\BookingEditScreen;
-use Pandao\Extensions\Multiresorts\Booking\BookingEditor;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Admin\Bookings\BookingEditScreen;
+use DevCarl\Extensions\Multiresorts\Booking\BookingEditor;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
 
 debug_backtrace() || die('Direct access not permitted');
 

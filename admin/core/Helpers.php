@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Admin\Core;
+namespace DevCarl\Admin\Core;
 
 class Helpers
 {

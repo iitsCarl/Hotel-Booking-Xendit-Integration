@@ -1,16 +1,16 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Controllers;
+namespace DevCarl\Extensions\Multiresorts\Controllers;
 
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Booking\BookingRecaptcha;
-use Pandao\Extensions\Multiresorts\Payments\PaymentMethod;
-use Pandao\Extensions\Multiresorts\Privacy\PrivacyNotice;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\BookingRecaptcha;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentMethod;
+use DevCarl\Extensions\Multiresorts\Privacy\PrivacyNotice;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * The online bookings in the privacy policy of the site (hook front.privacy
- * of Pandao CMS), after what the site does, once a property is published.
+ * of DevCarl CMS), after what the site does, once a property is published.
  */
 final class PrivacySection
 {

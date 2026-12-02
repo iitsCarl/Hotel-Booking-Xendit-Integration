@@ -1,8 +1,8 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\Calendars\CalendarPlatform;
-use Pandao\Extensions\Multiresorts\Edition;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\Calendars\CalendarPlatform;
+use DevCarl\Extensions\Multiresorts\Edition;
 
 debug_backtrace() || die('Direct access not permitted');
 

@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Common\Services\RecaptchaVerifier;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Common\Services\RecaptchaVerifier;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * reCAPTCHA v3 on the booking form and on the request of a guest for a full
- * hotel, with the keys of the site settings (Pandao CMS) and the setting of
+ * hotel, with the keys of the site settings (DevCarl CMS) and the setting of
  * the extension that allows it. The page of the form gets a token from Google
  * (public/js/multiresorts.js), the server checks it here.
  *

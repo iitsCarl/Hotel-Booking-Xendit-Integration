@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Booking\AvailabilityRequests;
-use Pandao\Extensions\Multiresorts\Repositories\AvailabilityRequestRepository;
-use Pandao\Extensions\Multiresorts\Booking\RequestPolicy;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Booking\AvailabilityRequests;
+use DevCarl\Extensions\Multiresorts\Repositories\AvailabilityRequestRepository;
+use DevCarl\Extensions\Multiresorts\Booking\RequestPolicy;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * Requests of the guests for stays that could not be booked

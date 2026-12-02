@@ -1,7 +1,7 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -9,7 +9,7 @@ debug_backtrace() || die('Direct access not permitted');
  * Card of an activity (Activities page, hotel page): its photo, its duration
  * and capacity, and its price from.
  *
- * @var \Pandao\Extensions\Multiresorts\Models\HotelActivity $activityItem
+ * @var \DevCarl\Extensions\Multiresorts\Models\HotelActivity $activityItem
  * @var string $today
  * @var bool $activityHotels Whether the card names the hotels offering the activity.
  */

@@ -1,14 +1,14 @@
 <?php
 
-namespace Pandao\Admin\Controllers;
+namespace DevCarl\Admin\Controllers;
 
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Services\Import\Version7Importer;
-use Pandao\Common\Services\Import\Version7Source;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Services\Import\Version7Importer;
+use DevCarl\Common\Services\Import\Version7Source;
 use RuntimeException;
 
 /**
- * Import of a Pandao CMS 7 site, for the administrators: the folder of the
+ * Import of a DevCarl CMS 7 site, for the administrators: the folder of the
  * old site, what it holds, then the steps of the import, run one after the
  * other by the page (a step, or a slice of a long one, per request), and its
  * report. The old site is only read.
@@ -110,12 +110,12 @@ class ImportController extends Controller
         $messages = [
             'no_folder' => ['IMPORT_ERROR_NO_FOLDER', 'This folder does not exist on the server.'],
             'same_site' => ['IMPORT_ERROR_SAME_SITE', 'This folder is that of this site: give the folder of your version 7 site.'],
-            'no_config' => ['IMPORT_ERROR_NO_CONFIG', 'No Pandao CMS configuration file (config/config.php) in this folder.'],
+            'no_config' => ['IMPORT_ERROR_NO_CONFIG', 'No DevCarl CMS configuration file (config/config.php) in this folder.'],
             'no_database' => ['IMPORT_ERROR_NO_DATABASE', 'The configuration file of this site names no database.'],
             'database_unreachable' => ['IMPORT_ERROR_DATABASE', 'The database of this site cannot be reached with the access written in its configuration file.'],
-            'not_pandao' => ['IMPORT_ERROR_NOT_PANDAO', 'The database of this site is not that of a Pandao CMS site.'],
+            'not_devcarl' => ['IMPORT_ERROR_NOT_DEVCARL', 'The database of this site is not that of a DevCarl CMS site.'],
             'multiresorts_site' => ['IMPORT_ERROR_MULTIRESORTS', 'This is a Panda Multi Resorts site: import it with the import of Panda Multi Resorts, which also takes its hotels and bookings.'],
-            'already_version_8' => ['IMPORT_ERROR_VERSION_8', 'This site already runs version 8 of Pandao CMS.'],
+            'already_version_8' => ['IMPORT_ERROR_VERSION_8', 'This site already runs version 8 of DevCarl CMS.'],
             'busy' => ['IMPORT_ERROR_BUSY', 'The import is already running in another window.'],
             'no_import' => ['IMPORT_ERROR_NO_IMPORT', 'No import is running.'],
             'no_language' => ['IMPORT_ERROR_NO_LANGUAGE', 'The old site has no language.'],

@@ -158,7 +158,7 @@ header ul {
     display: block;
     position: absolute;
     inset-inline-start: -18px;
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     color: var(--highlight-color);
     font-weight: normal;
 }
@@ -274,7 +274,7 @@ blockquote {
 }
 .toggle-password::after {
     content: '\e220';
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
 }
 .toggle-password.active::after {
@@ -383,7 +383,7 @@ figure.image:not(.img-container) img {
     transition-property: opacity, left, right !important;
     position: absolute;
     opacity: 0;
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
 }
 .btn:hover::before {
@@ -983,7 +983,7 @@ header.header-2 .main-menu ul > li > a, header.header-2 .header-right-elements >
 .mean-container .mean-nav ul li a.mean-expand::before {
     position: absolute;
     content: "\e3d4";
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
     left: 50%;
     top: 50%;
@@ -999,7 +999,7 @@ header.header-2 .main-menu ul > li > a, header.header-2 .header-right-elements >
 }
 .mean-container .mean-nav ul li a.mean-expand.mean-clicked::before {
     content: "\e32a";
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
 }
 .mean-container .mean-nav ul li li a {
@@ -1385,7 +1385,7 @@ header.header-2 .main-menu ul > li > a, header.header-2 .header-right-elements >
 .page-banner-wrap .breadcrumb li+li::before {
     color: #fff;
     content: "\e13a";
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
     font-size: 14px;
     float: inline-start;
@@ -1793,7 +1793,7 @@ article.over:hover {
 .single-testimonial-carousel::before {
     content: '\e660';
     display: block;
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
     color: var(--main-color);
     opacity: .17;
@@ -2023,7 +2023,7 @@ figure.pflow-iframe {
     top: 0;
     inset-inline-start: 0;
     content: "\e182";
-    font-family: "Pandao Icons";
+    font-family: "DevCarl Icons";
     font-weight: normal;
     color: #222;
 }

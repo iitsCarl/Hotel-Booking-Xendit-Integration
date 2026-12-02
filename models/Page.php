@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Models;
+namespace DevCarl\Models;
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Common\Utils\FileUtils;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\FileUtils;
 
 class Page extends Content
 {

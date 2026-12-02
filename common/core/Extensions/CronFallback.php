@@ -1,15 +1,15 @@
 <?php
 
-namespace Pandao\Common\Core\Extensions;
+namespace DevCarl\Common\Core\Extensions;
 
-use Pandao\Common\Services\OptionStore;
+use DevCarl\Common\Services\OptionStore;
 
 /**
  * Fallback of the cron of the server, as WP-Cron does: shared hostings often
  * have no cron, and the scheduled tasks of the extensions would then never
  * run. When no run of the tasks has started for LATE_AFTER seconds, the next
  * request runs the due tasks once its response is sent (PHP-FPM only, so
- * that no visitor waits for them), under the lock of "bin/pandao cron".
+ * that no visitor waits for them), under the lock of "bin/devcarl cron".
  *
  * A working cron keeps the last run fresh, so the fallback never starts.
  * PMS_CRON_FALLBACK set to false in config.php turns it off.
@@ -26,13 +26,13 @@ final class CronFallback
     public const MISSING_AFTER = 86400;
 
     /**
-     * Lock file shared by "bin/pandao cron" and the fallback.
+     * Lock file shared by "bin/devcarl cron" and the fallback.
      */
     public static function lockFile(): string
     {
         $root = str_replace('\\', '/', realpath(SYSBASE) ?: SYSBASE);
 
-        return sys_get_temp_dir() . '/pandao-cron-' . md5(rtrim($root, '/') . '/') . '.lock';
+        return sys_get_temp_dir() . '/devcarl-cron-' . md5(rtrim($root, '/') . '/') . '.lock';
     }
 
     public static function isDue(ExtensionRegistry $registry, OptionStore $options, int $now): bool

@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin;
+namespace DevCarl\Extensions\Multiresorts\Admin;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
-use Pandao\Extensions\Multiresorts\Currency\ExchangeRateStore;
-use Pandao\Extensions\Multiresorts\Currency\ExchangeRates;
-use Pandao\Extensions\Multiresorts\Currency\ExchangeTasks;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Extensions\Multiresorts\Currency\ExchangeRateStore;
+use DevCarl\Extensions\Multiresorts\Currency\ExchangeRates;
+use DevCarl\Extensions\Multiresorts\Currency\ExchangeTasks;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * Exchange rates of the currencies of the site (module=exchange_rate): the

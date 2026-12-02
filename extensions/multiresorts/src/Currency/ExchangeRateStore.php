@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Currency;
+namespace DevCarl\Extensions\Multiresorts\Currency;
 
-use Pandao\Common\Services\OptionStore;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Extensions\Multiresorts\Settings;
+use DevCarl\Common\Services\OptionStore;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Extensions\Multiresorts\Settings;
 
 /**
  * Exchange rates of the site, in the options of the extension: those of

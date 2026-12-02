@@ -19,11 +19,11 @@ if (!defined('PMS_ADMIN_FOLDER')) {
 }
 define('SYSBASE', $root . '/');
 require $root . '/common/core/Autoloader.php';
-Pandao\Autoloader::addNamespace('Extensions\\Multiresorts\\', dirname(__DIR__) . '/src/');
+DevCarl\Autoloader::addNamespace('Extensions\\Multiresorts\\', dirname(__DIR__) . '/src/');
 
-use Pandao\Extensions\Multiresorts\Import\Legacy\ImportWriter;
-use Pandao\Extensions\Multiresorts\Import\Legacy\LegacyImporter;
-use Pandao\Extensions\Multiresorts\Import\Legacy\LegacySource;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\ImportWriter;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\LegacyImporter;
+use DevCarl\Extensions\Multiresorts\Import\Legacy\LegacySource;
 
 $path = $argv[1] ?? '';
 $options = array_slice($argv, 2);

@@ -1,16 +1,16 @@
 <?php
 
-namespace Pandao\Common\Services\Import;
+namespace DevCarl\Common\Services\Import;
 
-use Pandao\Admin\Models\SettingsModel;
-use Pandao\Common\Services\OptionStore;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Admin\Models\SettingsModel;
+use DevCarl\Common\Services\OptionStore;
+use DevCarl\Common\Utils\UrlUtils;
 use PDO;
 use RuntimeException;
 use Throwable;
 
 /**
- * Import of a Pandao CMS 7 site into this site, installed beside it, step by
+ * Import of a DevCarl CMS 7 site into this site, installed beside it, step by
  * step: the content (languages, pages, articles, menus, widgets, slides,
  * media library, comments, messages, texts, e-mails), the accounts, the
  * files of the media, the logos, then the settings. The old site is only
@@ -36,7 +36,7 @@ final class Version7Importer
     public const STEPS = ['content', 'users', 'files', 'settings', 'finish'];
     /** Seconds of work of a call of a long step, under the time limit of a shared host. */
     private const SLICE = 8;
-    private const LOCK = 'pandao_import_v7';
+    private const LOCK = 'devcarl_import_v7';
 
     /** Tables of content the import replaces, in the order of their writing. */
     private const CONTENT_TABLES = [
@@ -302,7 +302,7 @@ final class Version7Importer
         } catch (Throwable $exception) {
             $this->db->rollBack();
             $this->db->exec('SET FOREIGN_KEY_CHECKS = 1');
-            error_log('Import of a Pandao CMS 7 site, content: ' . $exception->getMessage());
+            error_log('Import of a DevCarl CMS 7 site, content: ' . $exception->getMessage());
             throw new RuntimeException('content_failed');
         }
 

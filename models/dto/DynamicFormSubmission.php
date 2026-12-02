@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Models\DTO;
+namespace DevCarl\Models\DTO;
 
 final class DynamicFormSubmission
 {

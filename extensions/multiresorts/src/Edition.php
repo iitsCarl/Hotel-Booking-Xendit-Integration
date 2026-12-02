@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts;
+namespace DevCarl\Extensions\Multiresorts;
 
 /**
  * The edition of the extension, given by its manifest: Panda Multi Resorts, for several properties, or Panda
  * Resort, for a single one ("edition": "resort" in extension.json).
  *
- * One code serves both. The edition decides what the extension declares to Pandao CMS (Extension::register()),
+ * One code serves both. The edition decides what the extension declares to DevCarl CMS (Extension::register()),
  * and the archive of Panda Resort leaves out the files of what it does not declare. A site of Panda Resort becomes
  * a site of Multi Resorts when the files of the Multi Resorts add-on are uploaded over it: their manifest, without
  * the key, makes it Multi Resorts, with the same tables and data.

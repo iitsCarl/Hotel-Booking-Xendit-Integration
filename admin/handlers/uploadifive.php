@@ -1,10 +1,10 @@
 <?php
 
-use Pandao\Admin\Models\AdminContext;
-use Pandao\Common\Services\RateLimiter;
-use Pandao\Common\Services\UploadService;
-use Pandao\Common\Utils\DbUtils;
-use Pandao\Common\Utils\FileUtils;
+use DevCarl\Admin\Models\AdminContext;
+use DevCarl\Common\Services\RateLimiter;
+use DevCarl\Common\Services\UploadService;
+use DevCarl\Common\Utils\DbUtils;
+use DevCarl\Common\Utils\FileUtils;
 
 if (!defined('PMS_ROUTED_HANDLER')) {
     http_response_code(404);

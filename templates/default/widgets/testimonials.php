@@ -1,11 +1,11 @@
 <?php
 
-use Pandao\Common\Utils\StrUtils;
-use Pandao\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\StrUtils;
+use DevCarl\Common\Utils\HtmlUtils;
 
 debug_backtrace() || die("Direct access not permitted");
 
-$siteContext = Pandao\Services\SiteContext::get();
+$siteContext = DevCarl\Services\SiteContext::get();
 $comments = $siteContext->currentPage->itemComments;
 $filledStar = '<svg class="testimonial-star" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" focusable="false" style="vertical-align:-0.125em">'
     . '<path d="M12 2.5l2.94 5.96 6.58.96-4.76 4.64 1.12 6.55L12 17.52l-5.88 3.09 1.12-6.55L2.48 9.42l6.58-.96z"/></svg>';

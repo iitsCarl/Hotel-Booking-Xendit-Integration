@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Admin\Models;
+namespace DevCarl\Admin\Models;
 
-use Pandao\Admin\Core\Helpers;
-use Pandao\Admin\Models\Module;
-use Pandao\Common\Core\Extensions\ExtensionManager;
-use Pandao\Common\Utils\DbUtils;
+use DevCarl\Admin\Core\Helpers;
+use DevCarl\Admin\Models\Module;
+use DevCarl\Common\Core\Extensions\ExtensionManager;
+use DevCarl\Common\Utils\DbUtils;
 use \DOMDocument;
-use Pandao\Common\Services\Ownership;
+use DevCarl\Common\Services\Ownership;
 
 class AdminContext
 {
@@ -51,7 +51,7 @@ class AdminContext
      * @var array<string,array{title:string,version:string,installed:string}>
      */
     public $pendingUpdates = [];
-    /** @var \Pandao\Common\Core\Extensions\Extension[] Loaded extensions, whose admin/ directory adds modules and texts. */
+    /** @var \DevCarl\Common\Core\Extensions\Extension[] Loaded extensions, whose admin/ directory adds modules and texts. */
     private $extensions = [];
     /** @var array<string,string> Module name => directory of the module found first. */
     private $scannedModules = [];

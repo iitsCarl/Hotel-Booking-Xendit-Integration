@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Bookings;
+namespace DevCarl\Extensions\Multiresorts\Admin\Bookings;
 
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Booking\RoomUnits;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Booking\RoomUnits;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
 
 /**
  * The booking planning of a hotel over some days: one line per room of each

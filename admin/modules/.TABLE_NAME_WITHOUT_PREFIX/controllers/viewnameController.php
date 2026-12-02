@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Admin\Modules\MODULE_NAME\Controllers;
+namespace DevCarl\Admin\Modules\MODULE_NAME\Controllers;
 
-use Pandao\Admin\Controllers\ModuleController;
+use DevCarl\Admin\Controllers\ModuleController;
 
 class ViewNameController extends ModuleController
 {

@@ -1,9 +1,9 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Maps\HotelMap;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Maps\HotelMap;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -16,7 +16,7 @@ ViewHelper::addScript();
  * the guests of a stay), and the hotels to book a stay at, since the
  * activity is also added to a stay at the options step.
  *
- * @var \Pandao\Extensions\Multiresorts\Models\HotelActivity $myItem
+ * @var \DevCarl\Extensions\Multiresorts\Models\HotelActivity $myItem
  * @var array<int,array{date:string,slots:array<int,array{time:string,left:int}>}> $upcoming
  * @var string $today
  * @var array{path:string,hotel:string} $stayLink Where to book a stay (CatalogRepository::stayLink()).

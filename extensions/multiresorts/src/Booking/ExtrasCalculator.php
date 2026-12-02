@@ -1,8 +1,8 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\ExtraService;
+use DevCarl\Extensions\Multiresorts\Pricing\ExtraService;
 
 /**
  * Services of a stay: the mandatory ones, always counted, and those the

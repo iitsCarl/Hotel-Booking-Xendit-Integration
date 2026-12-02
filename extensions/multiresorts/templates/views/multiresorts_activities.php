@@ -1,15 +1,15 @@
 <?php
 
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 debug_backtrace() || die('Direct access not permitted');
 
 ViewHelper::addStyles();
 
 /**
- * @var \Pandao\Extensions\Multiresorts\Models\HotelActivity[] $activities
+ * @var \DevCarl\Extensions\Multiresorts\Models\HotelActivity[] $activities
  * @var string $today
  */
 ?>

@@ -1,22 +1,22 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Admin\Bookings;
+namespace DevCarl\Extensions\Multiresorts\Admin\Bookings;
 
-use Pandao\Admin\Controllers\ModuleController;
-use Pandao\Common\Services\Csrf;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesAccess;
-use Pandao\Extensions\Multiresorts\Admin\Rates\RatesFormat;
-use Pandao\Extensions\Multiresorts\Booking\AvailabilityRequests;
-use Pandao\Extensions\Multiresorts\Booking\BookingEditor;
-use Pandao\Extensions\Multiresorts\Booking\BookingEditService;
-use Pandao\Extensions\Multiresorts\Booking\BookingMailer;
-use Pandao\Extensions\Multiresorts\Booking\BookingStatus;
-use Pandao\Extensions\Multiresorts\Payments\PaymentMethod;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Repositories\AvailabilityRequestRepository;
-use Pandao\Extensions\Multiresorts\Repositories\BookingRepository;
+use DevCarl\Admin\Controllers\ModuleController;
+use DevCarl\Common\Services\Csrf;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesAccess;
+use DevCarl\Extensions\Multiresorts\Admin\Rates\RatesFormat;
+use DevCarl\Extensions\Multiresorts\Booking\AvailabilityRequests;
+use DevCarl\Extensions\Multiresorts\Booking\BookingEditor;
+use DevCarl\Extensions\Multiresorts\Booking\BookingEditService;
+use DevCarl\Extensions\Multiresorts\Booking\BookingMailer;
+use DevCarl\Extensions\Multiresorts\Booking\BookingStatus;
+use DevCarl\Extensions\Multiresorts\Payments\PaymentMethod;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Repositories\AvailabilityRequestRepository;
+use DevCarl\Extensions\Multiresorts\Repositories\BookingRepository;
 
 /**
  * Booking made or changed by the hotel (module=booking&view=edit): a guest

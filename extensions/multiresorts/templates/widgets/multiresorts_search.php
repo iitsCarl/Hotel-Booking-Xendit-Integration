@@ -1,9 +1,9 @@
 <?php
 
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Booking\SearchRequest;
-use Pandao\Extensions\Multiresorts\Pricing\Stay;
-use Pandao\Extensions\Multiresorts\Widgets\WidgetData;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Booking\SearchRequest;
+use DevCarl\Extensions\Multiresorts\Pricing\Stay;
+use DevCarl\Extensions\Multiresorts\Widgets\WidgetData;
 
 debug_backtrace() || die('Direct access not permitted');
 
@@ -14,7 +14,7 @@ debug_backtrace() || die('Direct access not permitted');
  * (multiresorts.css). With a single hotel, it leads to its rooms. A theme may
  * replace this file.
  *
- * @var \Pandao\Models\Widget $widget
+ * @var \DevCarl\Models\Widget $widget
  * @var \PDO $db
  */
 $searchData = (new WidgetData($db))->search();

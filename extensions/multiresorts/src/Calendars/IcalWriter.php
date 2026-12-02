@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Calendars;
+namespace DevCarl\Extensions\Multiresorts\Calendars;
 
 /**
  * Writes the calendar of a room for the platforms: one all-day event per
@@ -35,7 +35,7 @@ final class IcalWriter
         $lines = [
             'BEGIN:VCALENDAR',
             'VERSION:2.0',
-            'PRODID:-//Pandao//Panda Multi Resorts//EN',
+            'PRODID:-//DevCarl//Panda Multi Resorts//EN',
             'CALSCALE:GREGORIAN',
             'METHOD:PUBLISH',
             'X-WR-CALNAME:' . self::escape($name)

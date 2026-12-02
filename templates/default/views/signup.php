@@ -2,10 +2,10 @@
 //-----------------------------------
 // CSS / JS used in this model
 
-use Pandao\Core\Services\AssetsManager;
-use Pandao\Common\Services\AuthHandler;
-use Pandao\Common\Utils\HtmlUtils;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Core\Services\AssetsManager;
+use DevCarl\Common\Services\AuthHandler;
+use DevCarl\Common\Utils\HtmlUtils;
+use DevCarl\Common\Utils\UrlUtils;
 
 AssetsManager::addCss(DOCBASE . 'common/js/plugins/validate-password/css/jquery.validate-password.css');
 AssetsManager::addJs(DOCBASE . 'common/js/plugins/validate-password/js/jquery.validate-password.min.js');
@@ -42,7 +42,7 @@ AssetsManager::addJs(DOCBASE . 'common/js/plugins/validate-password/js/jquery.va
                 <div class="alert alert-danger clearfix"><?php echo HtmlUtils::escape($msg_error); ?></div>
             <?php } ?>
             <?php
-            Pandao\Common\Core\Extensions\Hooks::dispatch('front.account', $myPage, $siteContext);
+            DevCarl\Common\Core\Extensions\Hooks::dispatch('front.account', $myPage, $siteContext);
             $myPage->renderWidgets('main_restricted');
             // Right to erasure: a customer deletes his account himself.
             if ((($_SESSION['user']['type'] ?? '') === 'registered')) {

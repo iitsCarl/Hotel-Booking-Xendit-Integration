@@ -1,6 +1,6 @@
 /**
  * Dashboard of the administration: the card that starts the catalogue of a site without property
- * (AdminLinks::catalogStart()) comes first, under the messages of the screen. Pandao CMS writes the
+ * (AdminLinks::catalogStart()) comes first, under the messages of the screen. DevCarl CMS writes the
  * blocks of the extensions at the end of its dashboard, where an administrator who has just enabled
  * the extension would not look.
  */

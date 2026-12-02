@@ -1,13 +1,13 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Extensions\Multiresorts\Pricing\ExtraService;
-use Pandao\Extensions\Multiresorts\Pricing\Rate;
-use Pandao\Extensions\Multiresorts\Pricing\RatePlan;
-use Pandao\Extensions\Multiresorts\Pricing\Restriction;
-use Pandao\Extensions\Multiresorts\Pricing\RoomSpec;
-use Pandao\Extensions\Multiresorts\Pricing\Tax;
+use DevCarl\Extensions\Multiresorts\Pricing\ExtraService;
+use DevCarl\Extensions\Multiresorts\Pricing\Rate;
+use DevCarl\Extensions\Multiresorts\Pricing\RatePlan;
+use DevCarl\Extensions\Multiresorts\Pricing\Restriction;
+use DevCarl\Extensions\Multiresorts\Pricing\RoomSpec;
+use DevCarl\Extensions\Multiresorts\Pricing\Tax;
 
 /**
  * Pricing rules and availability of a hotel over a stay.
@@ -30,7 +30,7 @@ final class SearchContext
     public $availability;
     /** @var ExtraService[] */
     public $extras;
-    /** @var array<int,\Pandao\Extensions\Multiresorts\Pricing\Activity> Activities of the hotel, by id. */
+    /** @var array<int,\DevCarl\Extensions\Multiresorts\Pricing\Activity> Activities of the hotel, by id. */
     public $activities;
     /** @var array<int,array<string,int>> Activity id => "Y-m-d H:i" => participants booked. */
     public $activitiesBooked;
@@ -39,7 +39,7 @@ final class SearchContext
 
     /**
      * @param ExtraService[] $extras Services of the hotel.
-     * @param array<int,\Pandao\Extensions\Multiresorts\Pricing\Activity> $activities
+     * @param array<int,\DevCarl\Extensions\Multiresorts\Pricing\Activity> $activities
      * @param array<int,array<string,int>> $activitiesBooked
      */
     public function __construct(int $hotelId, array $rooms, array $rates, array $restrictions, array $plans, array $taxes, array $availability, array $extras = [], array $activities = [], array $activitiesBooked = [])

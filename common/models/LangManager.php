@@ -1,6 +1,6 @@
 <?php
 
-namespace Pandao\Common\Models;
+namespace DevCarl\Common\Models;
 
 class LangManager
 {

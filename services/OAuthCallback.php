@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Services;
+namespace DevCarl\Services;
 
-use Pandao\Admin\Models\SettingsModel;
-use Pandao\Common\Services\AuthHandler;
-use Pandao\Common\Utils\UrlUtils;
+use DevCarl\Admin\Models\SettingsModel;
+use DevCarl\Common\Services\AuthHandler;
+use DevCarl\Common\Utils\UrlUtils;
 use League\OAuth2\Client\Provider\GenericProvider;
 
 class OAuthCallback

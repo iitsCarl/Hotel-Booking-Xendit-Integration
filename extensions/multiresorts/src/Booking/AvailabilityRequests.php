@@ -1,12 +1,12 @@
 <?php
 
-namespace Pandao\Extensions\Multiresorts\Booking;
+namespace DevCarl\Extensions\Multiresorts\Booking;
 
-use Pandao\Common\Utils\UrlUtils;
-use Pandao\Extensions\Multiresorts\Mail\TemplateMailer;
-use Pandao\Extensions\Multiresorts\Models\Hotel;
-use Pandao\Extensions\Multiresorts\Repositories\AvailabilityRequestRepository;
-use Pandao\Extensions\Multiresorts\ViewHelper;
+use DevCarl\Common\Utils\UrlUtils;
+use DevCarl\Extensions\Multiresorts\Mail\TemplateMailer;
+use DevCarl\Extensions\Multiresorts\Models\Hotel;
+use DevCarl\Extensions\Multiresorts\Repositories\AvailabilityRequestRepository;
+use DevCarl\Extensions\Multiresorts\ViewHelper;
 
 /**
  * Request of a guest for a stay the hotel cannot sell (full, or not for sale

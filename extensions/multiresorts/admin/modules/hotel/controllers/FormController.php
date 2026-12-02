@@ -1,10 +1,10 @@
 <?php
 
-namespace Pandao\Admin\Modules\Hotel\Controllers;
+namespace DevCarl\Admin\Modules\Hotel\Controllers;
 
-use Pandao\Extensions\Multiresorts\Admin\PropertyForm;
-use Pandao\Extensions\Multiresorts\Admin\SingleProperty;
-use Pandao\Extensions\Multiresorts\Edition;
+use DevCarl\Extensions\Multiresorts\Admin\PropertyForm;
+use DevCarl\Extensions\Multiresorts\Admin\SingleProperty;
+use DevCarl\Extensions\Multiresorts\Edition;
 
 /**
  * The form of a property. Panda Resort sells one: a second one is refused, its form opens the existing property and
@@ -30,7 +30,7 @@ class FormController extends PropertyForm
 
     /**
      * Once the property exists, its form offers neither a new one nor a copy. "My property" opens it, without a list
-     * to go back to: neither "Back to list" nor "Save and exit", with a Pandao CMS that has AdminContext::$listAllowed
+     * to go back to: neither "Back to list" nor "Save and exit", with a DevCarl CMS that has AdminContext::$listAllowed
      * (after 8.2.1).
      */
     protected function beforeRender(int $property): void
